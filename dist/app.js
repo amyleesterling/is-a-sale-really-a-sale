@@ -18,5 +18,9 @@ function render(){
  byId('heading').textContent=logView?'Price log':'Product watchlist';
  for(const [id,active] of [['watch',!logView],['log',logView]])byId(id).classList.toggle('active',active)
 }
-byId('rows').onclick=e=>{const btn=e.target.closest('[data-id]');if(!btn)return;const p=products[btn.dataset.id];byId('detail').innerHTML='<small>'+esc(p.store)+'</small><h2>'+esc(p.name)+'</h2><p>'+esc(p.variant)+'</p><h3>Price history</h3>'+ (history(p).map(o=>'<p>'+esc(o.date)+' · <b>'+fmt(o.price)+'</b>'+(typeof o.reference==='number'?' · Listed reference '+fmt(o.reference):'')+(o.note?'<br>'+esc(o.note):'')+'</p>').join('')||'<p>Awaiting a verified price.</p>')+'<p>A listed reference is the retailer’s comparison price. Changes are measured between recorded prices for this variant.</p><a target="_blank" rel="noopener" href="'+esc(p.url)+'">Visit retailer ↗</a>';document.querySelector('dialog').showModal()};
+function selectionInfo(product) {
+ if (!product.selection) return '';
+ return '<p>'+esc(product.selection)+' · <a href="'+esc(product.selectionSource)+'" target="_blank" rel="noopener">Selection source ↗</a></p>';
+}
+byId('rows').onclick=e=>{const btn=e.target.closest('[data-id]');if(!btn)return;const p=products[btn.dataset.id];byId('detail').innerHTML='<small>'+esc(p.store)+'</small><h2>'+esc(p.name)+'</h2><p>'+esc(p.variant)+'</p>'+selectionInfo(p)+'<h3>Price history</h3>'+ (history(p).map(o=>'<p>'+esc(o.date)+' · <b>'+fmt(o.price)+'</b>'+(typeof o.reference==='number'?' · Listed reference '+fmt(o.reference):'')+(o.note?'<br>'+esc(o.note):'')+'</p>').join('')||'<p>Awaiting a verified price.</p>')+'<p>A listed reference is the retailer’s comparison price. Changes are measured between recorded prices for this variant.</p><a target="_blank" rel="noopener" href="'+esc(p.url)+'">Visit retailer ↗</a>';document.querySelector('dialog').showModal()};
 byId('close').onclick=()=>document.querySelector('dialog').close();byId('watch').onclick=()=>{logView=false;render()};byId('log').onclick=()=>{logView=true;render()};byId('query').oninput=byId('stores').onchange=render;render();
