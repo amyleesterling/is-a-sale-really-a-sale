@@ -14,6 +14,12 @@ const products = [
         "price": 299.0,
         "reference": 299.0,
         "source": "https://www.lenox.com/products/lenox-village-spice-jars-set-of-24?variant=41675261411425"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 299.0,
+        "reference": 299.0,
+        "source": "https://www.lenox.com/products/lenox-village-spice-jars-set-of-24.js"
       }
     ]
   },
@@ -32,6 +38,12 @@ const products = [
         "price": 59.95,
         "reference": 86.0,
         "source": "https://www.lenox.com/products/poppies-on-blue-kitten-cookie-jar?variant=45192503722081"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 59.95,
+        "reference": 86.0,
+        "source": "https://www.lenox.com/products/poppies-on-blue-kitten-cookie-jar.js"
       }
     ]
   },
@@ -50,6 +62,12 @@ const products = [
         "price": 179.95,
         "reference": 257.0,
         "source": "https://www.lenox.com/products/butlers-pantry-gourmet-12-piece-dinnerware-set?variant=44534607970401"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 179.95,
+        "reference": 257.0,
+        "source": "https://www.lenox.com/products/butlers-pantry-gourmet-12-piece-dinnerware-set.js"
       }
     ]
   },
@@ -68,6 +86,12 @@ const products = [
         "price": 20.26,
         "reference": 22.0,
         "source": "https://www.lenox.com/products/2026-lenox-village-christmas-ornament?variant=42309596315745"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 20.26,
+        "reference": 22.0,
+        "source": "https://www.lenox.com/products/2026-lenox-village-christmas-ornament.js"
       }
     ]
   },
@@ -86,6 +110,12 @@ const products = [
         "price": 259.0,
         "reference": null,
         "source": "https://www.softminkyblankets.com/products/ultra-sorbet-sand?variant=41960839675990"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 259.0,
+        "reference": null,
+        "source": "https://www.softminkyblankets.com/products/ultra-sorbet-sand.js"
       }
     ]
   },
@@ -104,6 +134,12 @@ const products = [
         "price": 259.0,
         "reference": null,
         "source": "https://www.softminkyblankets.com/products/ultra-sorbet-navy?variant=41960840724566"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 259.0,
+        "reference": null,
+        "source": "https://www.softminkyblankets.com/products/ultra-sorbet-navy.js"
       }
     ]
   },
@@ -122,6 +158,12 @@ const products = [
         "price": 259.0,
         "reference": null,
         "source": "https://www.softminkyblankets.com/products/cream-hugs?variant=31624321433686"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 259.0,
+        "reference": null,
+        "source": "https://www.softminkyblankets.com/products/cream-hugs.js"
       }
     ]
   },
@@ -140,6 +182,12 @@ const products = [
         "price": 259.0,
         "reference": null,
         "source": "https://www.softminkyblankets.com/products/hugs-spotted-fawn?variant=40826301415510"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 259.0,
+        "reference": null,
+        "source": "https://www.softminkyblankets.com/products/hugs-spotted-fawn.js"
       }
     ]
   },
@@ -161,6 +209,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T12:37:39+00:00",
+        "price": 179.0,
+        "reference": 179.0,
+        "source": "https://www.garnethill.com/ProductsDetailsJSONView?productsIDsConcatsOtderItemsIds=14909&storeId=10054"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 179.0,
         "reference": 179.0,
         "source": "https://www.garnethill.com/ProductsDetailsJSONView?productsIDsConcatsOtderItemsIds=14909&storeId=10054"
@@ -188,6 +242,12 @@ const products = [
         "price": 229.0,
         "reference": 229.0,
         "source": "https://www.garnethill.com/ProductsDetailsJSONView?productsIDsConcatsOtderItemsIds=644325&storeId=10054"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 229.0,
+        "reference": 229.0,
+        "source": "https://www.garnethill.com/ProductsDetailsJSONView?productsIDsConcatsOtderItemsIds=644325&storeId=10054"
       }
     ]
   },
@@ -212,6 +272,12 @@ const products = [
         "price": 229.0,
         "reference": 229.0,
         "source": "https://www.garnethill.com/ProductsDetailsJSONView?productsIDsConcatsOtderItemsIds=714857&storeId=10054"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 229.0,
+        "reference": 229.0,
+        "source": "https://www.garnethill.com/ProductsDetailsJSONView?productsIDsConcatsOtderItemsIds=714857&storeId=10054"
       }
     ]
   },
@@ -231,6 +297,12 @@ const products = [
         "reference": 49,
         "source": "https://www.hannaandersson.com/pajamas-kids/84828-33P.html",
         "note": "The retailer page and shopper screenshot both show these prices. Size 4 (100 cm) availability was unverified."
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 24.5,
+        "reference": 49.0,
+        "source": "https://www.hannaandersson.com/pajamas-kids/84828-33P.html"
       }
     ]
   },
@@ -254,7 +326,14 @@ const products = [
     "url": "https://www.hannaandersson.com/dress-shop/84840-6QF.html",
     "observed": null,
     "image": null,
-    "history": []
+    "history": [
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 20.0,
+        "reference": 40.0,
+        "source": "https://www.hannaandersson.com/dress-shop/84840-6QF.html"
+      }
+    ]
   },
   {
     "store": "Hanna Andersson",
@@ -272,6 +351,12 @@ const products = [
         "reference": 69,
         "source": "https://www.hannaandersson.com/dress-shop/80859-A96.html",
         "note": "The retailer page showed these prices. The shopper screenshot confirms the 50% promotion; the cookie banner covers the dollar prices. Size 4 (100 cm) availability was unverified."
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 34.5,
+        "reference": 69.0,
+        "source": "https://www.hannaandersson.com/dress-shop/80859-A96.html"
       }
     ]
   },
@@ -292,6 +377,12 @@ const products = [
         "price": 319.96,
         "reference": 399.95,
         "source": "https://fellowproducts.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 319.96,
+        "reference": 399.95,
+        "source": "https://fellowproducts.com/products/aiden-precision-coffee-maker.js"
       }
     ]
   },
@@ -312,6 +403,12 @@ const products = [
         "price": 35.0,
         "reference": null,
         "source": "https://riflepaperco.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 35.0,
+        "reference": null,
+        "source": "https://riflepaperco.com/products/16-oz-coffee-mug-garden-party.js"
       }
     ]
   },
@@ -332,6 +429,12 @@ const products = [
         "price": 99.99,
         "reference": 149.95,
         "source": "https://ember.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 99.99,
+        "reference": 149.95,
+        "source": "https://ember.com/products/ember-mug-2.js"
       }
     ]
   },
@@ -352,6 +455,12 @@ const products = [
         "price": 26.0,
         "reference": null,
         "source": "https://darntough.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 26.0,
+        "reference": null,
+        "source": "https://darntough.com/products/mens-merino-wool-hiker-micro-crew-cushioned-midweight-hiking-socks.js"
       }
     ]
   },
@@ -372,6 +481,12 @@ const products = [
         "price": 84.0,
         "reference": 105.0,
         "source": "https://materialkitchen.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 84.0,
+        "reference": 105.0,
+        "source": "https://materialkitchen.com/products/the-8-knife.js"
       }
     ]
   },
@@ -392,6 +507,12 @@ const products = [
         "price": 159.0,
         "reference": null,
         "source": "https://www.brooklinen.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 159.0,
+        "reference": null,
+        "source": "https://www.brooklinen.com/products/classic-core-sheet-set.js"
       }
     ]
   },
@@ -452,6 +573,12 @@ const products = [
         "price": 180.0,
         "reference": null,
         "source": "https://smithey.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 180.0,
+        "reference": null,
+        "source": "https://smithey.com/products/no-10-cast-iron-skillet.js"
       }
     ]
   },
@@ -472,6 +599,12 @@ const products = [
         "price": 199.0,
         "reference": 294.0,
         "source": "https://fromourplace.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 199.0,
+        "reference": 294.0,
+        "source": "https://fromourplace.com/products/always-pan-duo.js"
       }
     ]
   },
@@ -492,6 +625,12 @@ const products = [
         "price": 35.5,
         "reference": 59.5,
         "source": "https://www.primary.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 35.5,
+        "reference": 59.5,
+        "source": "https://www.primary.com/products/baby-cotton-cardigan-in-fair-isle.js"
       }
     ]
   },
@@ -512,6 +651,12 @@ const products = [
         "price": 36.0,
         "reference": null,
         "source": "https://littlesleepies.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 36.0,
+        "reference": null,
+        "source": "https://littlesleepies.com/products/around-the-world-zippy.js"
       }
     ]
   },
@@ -532,6 +677,12 @@ const products = [
         "price": 40.0,
         "reference": 58.0,
         "source": "https://www.marinelayer.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 40.0,
+        "reference": 58.0,
+        "source": "https://www.marinelayer.com/products/air-crew-tee-8.js"
       }
     ]
   },
@@ -552,6 +703,12 @@ const products = [
         "price": 88.0,
         "reference": null,
         "source": "https://fahertybrand.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 88.0,
+        "reference": null,
+        "source": "https://fahertybrand.com/products/legend-sweater-shirt-navy-twill-1.js"
       }
     ]
   },
@@ -572,6 +729,12 @@ const products = [
         "price": 60.0,
         "reference": 98.0,
         "source": "https://www.american-giant.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 98.0,
+        "reference": null,
+        "source": "https://www.american-giant.com/products/womens-thermal-hoodie.js"
       }
     ]
   },
@@ -592,6 +755,12 @@ const products = [
         "price": 76.0,
         "reference": 128.0,
         "source": "https://matethelabel.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 76.0,
+        "reference": 128.0,
+        "source": "https://matethelabel.com/products/mens-fleece-crew-neck-sweatshirt-bone.js"
       }
     ]
   },
@@ -611,6 +780,12 @@ const products = [
         "reference": 139,
         "source": "https://www.hannaandersson.com/adult-department-women/83643-1BE.html",
         "note": "Shopper screenshot confirms the print, selling price, crossed-out price and 50% promotion before size selection."
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 69.5,
+        "reference": 139.0,
+        "source": "https://www.hannaandersson.com/adult-department-women/83643-1BE.html"
       }
     ]
   },
@@ -630,6 +805,12 @@ const products = [
         "reference": 149,
         "source": "https://www.hannaandersson.com/adult-department-women/83613-2BV.html",
         "note": "Shopper screenshot confirms the print, selling price, crossed-out price and 50% promotion before size selection."
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 74.5,
+        "reference": 149.0,
+        "source": "https://www.hannaandersson.com/adult-department-women/83613-2BV.html"
       }
     ]
   },
@@ -670,6 +851,12 @@ const products = [
         "price": 38.0,
         "reference": null,
         "source": "https://mackweldon.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://mackweldon.com/products/18-hour-jersey-crew-neck-undershirt.js"
       }
     ]
   },
@@ -690,6 +877,12 @@ const products = [
         "price": 68.0,
         "reference": null,
         "source": "https://thenormalbrand.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 68.0,
+        "reference": null,
+        "source": "https://thenormalbrand.com/products/active-puremeso-everyday-polo-in-lake-blue.js"
       }
     ]
   },
@@ -710,6 +903,12 @@ const products = [
         "price": 105.0,
         "reference": null,
         "source": "https://stateandliberty.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 105.0,
+        "reference": null,
+        "source": "https://stateandliberty.com/products/the-springer-solid-white.js"
       }
     ]
   },
@@ -730,6 +929,12 @@ const products = [
         "price": 72.0,
         "reference": 98.0,
         "source": "https://www.jambys.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 72.0,
+        "reference": 98.0,
+        "source": "https://www.jambys.com/products/black-black-house-hoodie.js"
       }
     ]
   },
@@ -750,6 +955,12 @@ const products = [
         "price": 199.0,
         "reference": null,
         "source": "https://thursdayboots.com/collections/all/products.json?sort_by=best-selling&limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 199.0,
+        "reference": null,
+        "source": "https://thursdayboots.com/products/mens-captain-boot-arizona-adobe.js"
       }
     ]
   },
@@ -768,6 +979,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:05:32+00:00",
+        "price": 97.0,
+        "reference": 130.0,
+        "source": "https://www.awaytravel.com/products/active-backpack-26l-jet-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 97.0,
         "reference": 130.0,
         "source": "https://www.awaytravel.com/products/active-backpack-26l-jet-black.js"
@@ -792,6 +1009,12 @@ const products = [
         "price": 129.0,
         "reference": 155.0,
         "source": "https://rothys.com/products/womens-almond-toe-ballet-flat-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 129.0,
+        "reference": 155.0,
+        "source": "https://rothys.com/products/womens-almond-toe-ballet-flat-black.js"
       }
     ]
   },
@@ -810,6 +1033,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:05:33+00:00",
+        "price": 15.6,
+        "reference": 52.0,
+        "source": "https://www.allbirds.com/products/allbirds-slipper.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 15.6,
         "reference": 52.0,
         "source": "https://www.allbirds.com/products/allbirds-slipper.js"
@@ -834,6 +1063,12 @@ const products = [
         "price": 154.0,
         "reference": 199.0,
         "source": "https://hexclad.com/products/12-hexclad-wok-w-lid.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 154.0,
+        "reference": 199.0,
+        "source": "https://hexclad.com/products/12-hexclad-wok-w-lid.js"
       }
     ]
   },
@@ -852,6 +1087,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:05:33+00:00",
+        "price": 199.0,
+        "reference": null,
+        "source": "https://www.bearaby.com/products/the-napper.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 199.0,
         "reference": null,
         "source": "https://www.bearaby.com/products/the-napper.js"
@@ -876,6 +1117,12 @@ const products = [
         "price": 35.0,
         "reference": null,
         "source": "https://hismileteeth.com/products/whitening-strips.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 35.0,
+        "reference": null,
+        "source": "https://hismileteeth.com/products/whitening-strips.js"
       }
     ]
   },
@@ -894,6 +1141,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 119.0,
+        "reference": 238.0,
+        "source": "https://www.taylorstitch.com/products/airman-jacket-in-organic-khaki-foundation-twill-2605.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 119.0,
         "reference": 238.0,
         "source": "https://www.taylorstitch.com/products/airman-jacket-in-organic-khaki-foundation-twill-2605.js"
@@ -918,6 +1171,12 @@ const products = [
         "price": 28.0,
         "reference": 40.0,
         "source": "https://www.tentree.com/products/womens-high-rise-organic-cotton-legging.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 28.0,
+        "reference": 40.0,
+        "source": "https://www.tentree.com/products/womens-high-rise-organic-cotton-legging.js"
       }
     ]
   },
@@ -936,6 +1195,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:23+00:00",
+        "price": 34.97,
+        "reference": 42.0,
+        "source": "https://www.parksproject.us/products/big-sur-bridges-puff-print-pocket-tee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 34.97,
         "reference": 42.0,
         "source": "https://www.parksproject.us/products/big-sur-bridges-puff-print-pocket-tee.js"
@@ -960,6 +1225,12 @@ const products = [
         "price": 29.25,
         "reference": 45.0,
         "source": "https://portlandgear.com/products/all-american-slogan-tee-vintage.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 29.25,
+        "reference": 45.0,
+        "source": "https://portlandgear.com/products/all-american-slogan-tee-vintage.js"
       }
     ]
   },
@@ -978,6 +1249,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:23+00:00",
+        "price": 92.0,
+        "reference": null,
+        "source": "https://www.oiselle.com/products/boom-bra.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 92.0,
         "reference": null,
         "source": "https://www.oiselle.com/products/boom-bra.js"
@@ -1002,6 +1279,12 @@ const products = [
         "price": 14.99,
         "reference": 64.0,
         "source": "https://www.32degrees.com/products/mens-4-pack-active-mesh-boxer-brief.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 14.99,
+        "reference": 64.0,
+        "source": "https://www.32degrees.com/products/mens-4-pack-active-mesh-boxer-brief.js"
       }
     ]
   },
@@ -1020,6 +1303,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:23+00:00",
+        "price": 84.0,
+        "reference": null,
+        "source": "https://jungmaven.com/products/hemp-shirt-tee-short-sleeve-baja-off.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 84.0,
         "reference": null,
         "source": "https://jungmaven.com/products/hemp-shirt-tee-short-sleeve-baja-off.js"
@@ -1044,6 +1333,12 @@ const products = [
         "price": 99.0,
         "reference": 135.0,
         "source": "https://freshcleantees.com/products/all-black-performance-polo-3-pack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 99.0,
+        "reference": 135.0,
+        "source": "https://freshcleantees.com/products/all-black-performance-polo-3-pack.js"
       }
     ]
   },
@@ -1062,6 +1357,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:23+00:00",
+        "price": 95.0,
+        "reference": null,
+        "source": "https://kith.com/products/khma030200-001.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 95.0,
         "reference": null,
         "source": "https://kith.com/products/khma030200-001.js"
@@ -1086,6 +1387,12 @@ const products = [
         "price": 832.0,
         "reference": null,
         "source": "https://bdgastore.com/products/14oz-denim-5p-okabellbo-speakeasy-dixieremake.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 832.0,
+        "reference": null,
+        "source": "https://bdgastore.com/products/14oz-denim-5p-okabellbo-speakeasy-dixieremake.js"
       }
     ]
   },
@@ -1104,6 +1411,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:23+00:00",
+        "price": 129.0,
+        "reference": null,
+        "source": "https://undefeated.com/products/bape-1st-camo-baby-milo-tee-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 129.0,
         "reference": null,
         "source": "https://undefeated.com/products/bape-1st-camo-baby-milo-tee-black.js"
@@ -1128,6 +1441,12 @@ const products = [
         "price": 135.0,
         "reference": 400.0,
         "source": "https://cncpts.com/products/3-paradis-fluffy-knit-ls-polo-redwhite.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 135.0,
+        "reference": 400.0,
+        "source": "https://cncpts.com/products/3-paradis-fluffy-knit-ls-polo-redwhite.js"
       }
     ]
   },
@@ -1146,6 +1465,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:23+00:00",
+        "price": 170.0,
+        "reference": null,
+        "source": "https://www.socialstatuspgh.com/products/38a-shorts-dble-knee-5.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 170.0,
         "reference": null,
         "source": "https://www.socialstatuspgh.com/products/38a-shorts-dble-knee-5.js"
@@ -1170,6 +1495,12 @@ const products = [
         "price": 115.0,
         "reference": null,
         "source": "https://www.a-ma-maniere.com/products/human-made-wht-2916-graphic-tee-10.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 115.0,
+        "reference": null,
+        "source": "https://www.a-ma-maniere.com/products/human-made-wht-2916-graphic-tee-10.js"
       }
     ]
   },
@@ -1191,6 +1522,12 @@ const products = [
         "price": 675.0,
         "reference": 675.0,
         "source": "https://feature.com/products/maison-margiela-sneakers-p5036-white.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 540.0,
+        "reference": 675.0,
+        "source": "https://feature.com/products/maison-margiela-sneakers-p5036-white.js"
       }
     ]
   },
@@ -1209,6 +1546,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:23+00:00",
+        "price": 120.0,
+        "reference": null,
+        "source": "https://extrabutterny.com/products/47-x-new-york-yankees-coop-world-series-navy-encased-applique-foundation-crewneck-bcws17pmxofo718282ny.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 120.0,
         "reference": null,
         "source": "https://extrabutterny.com/products/47-x-new-york-yankees-coop-world-series-navy-encased-applique-foundation-crewneck-bcws17pmxofo718282ny.js"
@@ -1233,6 +1576,12 @@ const products = [
         "price": 119.0,
         "reference": null,
         "source": "https://sneakerpolitics.com/products/a-bathing-ape-1st-camo-busy-works-tee-black-green-1.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 119.0,
+        "reference": null,
+        "source": "https://sneakerpolitics.com/products/a-bathing-ape-1st-camo-busy-works-tee-black-green-1.js"
       }
     ]
   },
@@ -1251,6 +1600,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:23+00:00",
+        "price": 10.0,
+        "reference": 35.0,
+        "source": "https://teddyfresh.com/products/me-when-vods-tee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 10.0,
         "reference": 35.0,
         "source": "https://teddyfresh.com/products/me-when-vods-tee.js"
@@ -1275,6 +1630,12 @@ const products = [
         "price": 65.0,
         "reference": null,
         "source": "https://www.bbcicecream.com/products/7-mercer-street-ss-tee-120-10-617-white.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 65.0,
+        "reference": null,
+        "source": "https://www.bbcicecream.com/products/7-mercer-street-ss-tee-120-10-617-white.js"
       }
     ]
   },
@@ -1293,6 +1654,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 80.0,
+        "reference": null,
+        "source": "https://hufworldwide.com/products/89-coaches-jacket-jk00500.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 80.0,
         "reference": null,
         "source": "https://hufworldwide.com/products/89-coaches-jacket-jk00500.js"
@@ -1317,6 +1684,12 @@ const products = [
         "price": 59.5,
         "reference": 85.0,
         "source": "https://primitiveskate.com/products/5-pocket-denim-pant-ho25.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 59.5,
+        "reference": 85.0,
+        "source": "https://primitiveskate.com/products/5-pocket-denim-pant-ho25.js"
       }
     ]
   },
@@ -1335,6 +1708,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 69.0,
+        "reference": null,
+        "source": "https://www.brixton.com/products/bowery-l-s-flannel-black-charcoal.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 69.0,
         "reference": null,
         "source": "https://www.brixton.com/products/bowery-l-s-flannel-black-charcoal.js"
@@ -1359,6 +1738,12 @@ const products = [
         "price": 26.0,
         "reference": 37.0,
         "source": "https://obeyclothing.com/products/obey-3d-classic-t-shirt-vintage-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 26.0,
+        "reference": 37.0,
+        "source": "https://obeyclothing.com/products/obey-3d-classic-t-shirt-vintage-black.js"
       }
     ]
   },
@@ -1377,6 +1762,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 75.0,
+        "reference": null,
+        "source": "https://www.rvca.com/products/rvca-americana-2-chino-pant-rvca-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 75.0,
         "reference": null,
         "source": "https://www.rvca.com/products/rvca-americana-2-chino-pant-rvca-black.js"
@@ -1401,6 +1792,12 @@ const products = [
         "price": 28.0,
         "reference": null,
         "source": "https://www.volcom.com/products/volcom-mens-blaquedout-sst-navy-heather.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 28.0,
+        "reference": null,
+        "source": "https://www.volcom.com/products/volcom-mens-blaquedout-sst-navy-heather.js"
       }
     ]
   },
@@ -1419,6 +1816,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 99.95,
+        "reference": 99.95,
+        "source": "https://www.billabong.com/products/surftrek-touring-pant-24a111600-blk.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 99.95,
         "reference": 99.95,
         "source": "https://www.billabong.com/products/surftrek-touring-pant-24a111600-blk.js"
@@ -1443,6 +1846,12 @@ const products = [
         "price": 199.95,
         "reference": null,
         "source": "https://www.roxy.com/products/roxy-bleeker-pant-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 199.95,
+        "reference": null,
+        "source": "https://www.roxy.com/products/roxy-bleeker-pant-black.js"
       }
     ]
   },
@@ -1461,6 +1870,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 389.95,
+        "reference": null,
+        "source": "https://www.quiksilver.com/products/highline-32-cz-25aw213500.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 389.95,
         "reference": null,
         "source": "https://www.quiksilver.com/products/highline-32-cz-25aw213500.js"
@@ -1485,6 +1900,12 @@ const products = [
         "price": 15.4,
         "reference": 22.0,
         "source": "https://www.dcshoes.com/products/dc-shoes-dc-star-filled-ss-boy-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 15.4,
+        "reference": 22.0,
+        "source": "https://www.dcshoes.com/products/dc-shoes-dc-star-filled-ss-boy-black.js"
       }
     ]
   },
@@ -1503,6 +1924,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 78.75,
+        "reference": 105.0,
+        "source": "https://howlerbros.com/products/crosscut-deluxe-snapshirt-fowl-play-off-white-dobby.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 78.75,
         "reference": 105.0,
         "source": "https://howlerbros.com/products/crosscut-deluxe-snapshirt-fowl-play-off-white-dobby.js"
@@ -1527,6 +1954,12 @@ const products = [
         "price": 53.0,
         "reference": 89.0,
         "source": "https://topodesigns.com/products/alpine-high-label-hoodie-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 53.0,
+        "reference": 89.0,
+        "source": "https://topodesigns.com/products/alpine-high-label-hoodie-black.js"
       }
     ]
   },
@@ -1545,6 +1978,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 55.3,
+        "reference": 79.0,
+        "source": "https://duckcamp.com/products/ms-coastal-seersucker-shirt-short-sleeve.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 55.3,
         "reference": 79.0,
         "source": "https://duckcamp.com/products/ms-coastal-seersucker-shirt-short-sleeve.js"
@@ -1569,6 +2008,12 @@ const products = [
         "price": 104.0,
         "reference": null,
         "source": "https://freeflyapparel.com/products/mens-bamboo-lightweight-fleece-hoodie-congaree-camo.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 104.0,
+        "reference": null,
+        "source": "https://freeflyapparel.com/products/mens-bamboo-lightweight-fleece-hoodie-congaree-camo.js"
       }
     ]
   },
@@ -1587,6 +2032,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 269.0,
+        "reference": 895.0,
+        "source": "https://shopual.com/products/altuzarra-parley-striped-knit-bodysuit-in-navy-and-white.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 269.0,
         "reference": 895.0,
         "source": "https://shopual.com/products/altuzarra-parley-striped-knit-bodysuit-in-navy-and-white.js"
@@ -1611,6 +2062,12 @@ const products = [
         "price": 111.2,
         "reference": 139.0,
         "source": "https://dovetailworkwear.com/products/britt-utility-hotswap-pant.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 111.2,
+        "reference": 139.0,
+        "source": "https://dovetailworkwear.com/products/britt-utility-hotswap-pant.js"
       }
     ]
   },
@@ -1629,6 +2086,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 71.25,
+        "reference": 95.0,
+        "source": "https://www.outdoorresearch.com/products/mens-activeice-spectrum-sun-hoodie-322376.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 71.25,
         "reference": 95.0,
         "source": "https://www.outdoorresearch.com/products/mens-activeice-spectrum-sun-hoodie-322376.js"
@@ -1653,6 +2116,12 @@ const products = [
         "price": 33.75,
         "reference": 45.0,
         "source": "https://blackdiamondequipment.com/products/access-fund-2026-anniversary-tee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 33.75,
+        "reference": 45.0,
+        "source": "https://blackdiamondequipment.com/products/access-fund-2026-anniversary-tee.js"
       }
     ]
   },
@@ -1671,6 +2140,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 150.0,
+        "reference": null,
+        "source": "https://www.mountainkhakis.com/products/mens-alpine-utility-jacket-retro-khaki.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 150.0,
         "reference": null,
         "source": "https://www.mountainkhakis.com/products/mens-alpine-utility-jacket-retro-khaki.js"
@@ -1695,6 +2170,12 @@ const products = [
         "price": 229.0,
         "reference": null,
         "source": "https://www.stio.com/products/mens-azura-insulated-jacket.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 229.0,
+        "reference": null,
+        "source": "https://www.stio.com/products/mens-azura-insulated-jacket.js"
       }
     ]
   },
@@ -1713,6 +2194,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 28.0,
+        "reference": 40.0,
+        "source": "https://flylowgear.com/products/2025-classic-logo-tee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 28.0,
         "reference": 40.0,
         "source": "https://flylowgear.com/products/2025-classic-logo-tee.js"
@@ -1737,6 +2224,12 @@ const products = [
         "price": 18.0,
         "reference": null,
         "source": "https://wild-rye.com/products/wild-rye-bike-socks-6.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 18.0,
+        "reference": null,
+        "source": "https://wild-rye.com/products/wild-rye-bike-socks-6.js"
       }
     ]
   },
@@ -1755,6 +2248,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 250.0,
+        "reference": 250.0,
+        "source": "https://skida.com/products/maple-sugar-fairlee-fair-isle-cashmere-sweater-copy.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 250.0,
         "reference": 250.0,
         "source": "https://skida.com/products/maple-sugar-fairlee-fair-isle-cashmere-sweater-copy.js"
@@ -1779,6 +2278,12 @@ const products = [
         "price": 37.0,
         "reference": 33.95,
         "source": "https://coalheadwear.com/products/the-artefact-textured-beanie.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 37.0,
+        "reference": 33.95,
+        "source": "https://coalheadwear.com/products/the-artefact-textured-beanie.js"
       }
     ]
   },
@@ -1797,6 +2302,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 75.96,
+        "reference": 94.95,
+        "source": "https://www.686.com/products/knockout-logo-premium-heavyweight-pullover-hoody.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 75.96,
         "reference": 94.95,
         "source": "https://www.686.com/products/knockout-logo-premium-heavyweight-pullover-hoody.js"
@@ -1821,6 +2332,12 @@ const products = [
         "price": 377.95,
         "reference": 419.95,
         "source": "https://myairblaster.com/products/mens-3l-tour-jacket.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 377.95,
+        "reference": 419.95,
+        "source": "https://myairblaster.com/products/mens-3l-tour-jacket.js"
       }
     ]
   },
@@ -1839,6 +2356,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 486.0,
+        "reference": 649.0,
+        "source": "https://trewgear.com/products/cosmic-jacket-primo-f26.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 486.0,
         "reference": 649.0,
         "source": "https://trewgear.com/products/cosmic-jacket-primo-f26.js"
@@ -1863,6 +2386,12 @@ const products = [
         "price": 24.5,
         "reference": 49.0,
         "source": "https://showerspass.com/products/cross-point-superlight-waterproof-socks.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 24.5,
+        "reference": 49.0,
+        "source": "https://showerspass.com/products/cross-point-superlight-waterproof-socks.js"
       }
     ]
   },
@@ -1881,6 +2410,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 22.8,
+        "reference": 38.0,
+        "source": "https://www.wildfang.com/products/come-as-you-are-tee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 22.8,
         "reference": 38.0,
         "source": "https://www.wildfang.com/products/come-as-you-are-tee.js"
@@ -1905,6 +2440,12 @@ const products = [
         "price": 74.0,
         "reference": 138.0,
         "source": "https://www.universalstandard.com/products/bae-boyfriend-crop-jeans-jet-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 74.0,
+        "reference": 138.0,
+        "source": "https://www.universalstandard.com/products/bae-boyfriend-crop-jeans-jet-black.js"
       }
     ]
   },
@@ -1923,6 +2464,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 78.0,
+        "reference": null,
+        "source": "https://girlfriend.com/products/black-amelia-v-neck-bodysuit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 78.0,
         "reference": null,
         "source": "https://girlfriend.com/products/black-amelia-v-neck-bodysuit.js"
@@ -1947,6 +2494,12 @@ const products = [
         "price": 54.98,
         "reference": 138.0,
         "source": "https://beyondyoga.com/products/around-the-world-front-twist-dress-black-dw6237.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 54.98,
+        "reference": 138.0,
+        "source": "https://beyondyoga.com/products/around-the-world-front-twist-dress-black-dw6237.js"
       }
     ]
   },
@@ -1965,6 +2518,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 38.0,
+        "reference": 64.0,
+        "source": "https://spiritualgangster.com/products/cwte043aqu-blk-aquarius-mercury-tee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 38.0,
         "reference": 64.0,
         "source": "https://spiritualgangster.com/products/cwte043aqu-blk-aquarius-mercury-tee.js"
@@ -1989,6 +2548,12 @@ const products = [
         "price": 82.0,
         "reference": 118.0,
         "source": "https://www.aloyoga.com/products/w5604r-7-8-high-waist-airbrush-legging-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 82.0,
+        "reference": 118.0,
+        "source": "https://www.aloyoga.com/products/w5604r-7-8-high-waist-airbrush-legging-black.js"
       }
     ]
   },
@@ -2007,6 +2572,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:24+00:00",
+        "price": 75.0,
+        "reference": null,
+        "source": "https://yearofours.com/products/corset-tank-2024-black-white.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 75.0,
         "reference": null,
         "source": "https://yearofours.com/products/corset-tank-2024-black-white.js"
@@ -2052,6 +2623,12 @@ const products = [
         "price": 96.0,
         "reference": null,
         "source": "https://eastfork.com/products/cake-plate-set-la-sirene-sb.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 96.0,
+        "reference": null,
+        "source": "https://eastfork.com/products/cake-plate-set-la-sirene-sb.js"
       }
     ]
   },
@@ -2070,6 +2647,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 57.0,
+        "reference": null,
+        "source": "https://heathceramics.com/products/provencal-rosewood-serving-spoon.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 57.0,
         "reference": null,
         "source": "https://heathceramics.com/products/provencal-rosewood-serving-spoon.js"
@@ -2094,6 +2677,12 @@ const products = [
         "price": 175.0,
         "reference": null,
         "source": "https://farmhousepottery.com/products/toasted-yellowware-bowl.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 175.0,
+        "reference": null,
+        "source": "https://farmhousepottery.com/products/toasted-yellowware-bowl.js"
       }
     ]
   },
@@ -2112,6 +2701,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 79.0,
+        "reference": null,
+        "source": "https://misen.com/products/perforated-roasting-basket-18-inch.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 79.0,
         "reference": null,
         "source": "https://misen.com/products/perforated-roasting-basket-18-inch.js"
@@ -2136,6 +2731,12 @@ const products = [
         "price": 295.0,
         "reference": 345.0,
         "source": "https://fieldcompany.com/products/no-8-deep-skillet-lid-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 295.0,
+        "reference": 345.0,
+        "source": "https://fieldcompany.com/products/no-8-deep-skillet-lid-set.js"
       }
     ]
   },
@@ -2154,6 +2755,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 175.0,
+        "reference": null,
+        "source": "https://stargazercastiron.com/products/12-inch-cast-iron-skillet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 175.0,
         "reference": null,
         "source": "https://stargazercastiron.com/products/12-inch-cast-iron-skillet.js"
@@ -2178,6 +2785,12 @@ const products = [
         "price": 39.0,
         "reference": null,
         "source": "https://hestanculinary.com/products/provisions-serving-slotted-spoon-10-5-inch.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 39.0,
+        "reference": null,
+        "source": "https://hestanculinary.com/products/provisions-serving-slotted-spoon-10-5-inch.js"
       }
     ]
   },
@@ -2196,6 +2809,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 149.99,
+        "reference": 249.99,
+        "source": "https://greenpan.us/products/reserve-ceramic-nonstick-8-10-and-12-frypan-set-multicolor.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 149.99,
         "reference": 249.99,
         "source": "https://greenpan.us/products/reserve-ceramic-nonstick-8-10-and-12-frypan-set-multicolor.js"
@@ -2220,6 +2839,12 @@ const products = [
         "price": 149.99,
         "reference": null,
         "source": "https://anolon.com/products/anolon-everlast-carbon-steel-frying-pan-helper-handle-12-inch-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 149.99,
+        "reference": null,
+        "source": "https://anolon.com/products/anolon-everlast-carbon-steel-frying-pan-helper-handle-12-inch-black.js"
       }
     ]
   },
@@ -2238,6 +2863,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:26+00:00",
+        "price": 109.99,
+        "reference": null,
+        "source": "https://circulon.com/products/circulon-ceramic-with-laserdefense-ceramic-nonstick-2pc-skillet-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 109.99,
         "reference": null,
         "source": "https://circulon.com/products/circulon-ceramic-with-laserdefense-ceramic-nonstick-2pc-skillet-set.js"
@@ -2262,6 +2893,12 @@ const products = [
         "price": 37.99,
         "reference": null,
         "source": "https://farberwarecookware.com/products/forged-induction-ceramic-nonstick-12-25-inch-stir-fry-pan-with-helper-handle.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 37.99,
+        "reference": null,
+        "source": "https://farberwarecookware.com/products/forged-induction-ceramic-nonstick-12-25-inch-stir-fry-pan-with-helper-handle.js"
       }
     ]
   },
@@ -2280,6 +2917,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 7.98,
+        "reference": 15.95,
+        "source": "https://thermoworks.com/products/spoonula.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 7.98,
         "reference": 15.95,
         "source": "https://thermoworks.com/products/spoonula.js"
@@ -2304,6 +2947,12 @@ const products = [
         "price": 249.95,
         "reference": null,
         "source": "https://aeropress.com/products/aeropress-manual-coffee-grinder-walnut.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 249.95,
+        "reference": null,
+        "source": "https://aeropress.com/products/aeropress-manual-coffee-grinder-walnut.js"
       }
     ]
   },
@@ -2322,6 +2971,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 38.15,
+        "reference": null,
+        "source": "https://chemexcoffeemaker.com/products/funnex.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 38.15,
         "reference": null,
         "source": "https://chemexcoffeemaker.com/products/funnex.js"
@@ -2346,6 +3001,12 @@ const products = [
         "price": 34.5,
         "reference": null,
         "source": "https://hario-usa.com/products/cold-brew-coffee-wine-bottle-650ml.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 34.5,
+        "reference": null,
+        "source": "https://hario-usa.com/products/cold-brew-coffee-wine-bottle-650ml.js"
       }
     ]
   },
@@ -2364,6 +3025,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 19.5,
+        "reference": 16.0,
+        "source": "https://counterculturecoffee.com/products/fast-forward-12oz-bag.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 19.5,
         "reference": 16.0,
         "source": "https://counterculturecoffee.com/products/fast-forward-12oz-bag.js"
@@ -2388,6 +3055,12 @@ const products = [
         "price": 29.0,
         "reference": 24.0,
         "source": "https://intelligentsia.com/products/celebration-blend.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 29.0,
+        "reference": 24.0,
+        "source": "https://intelligentsia.com/products/celebration-blend.js"
       }
     ]
   },
@@ -2406,6 +3079,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 25.0,
+        "reference": null,
+        "source": "https://vervecoffee.com/products/holiday-blend.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 25.0,
         "reference": null,
         "source": "https://vervecoffee.com/products/holiday-blend.js"
@@ -2430,6 +3109,12 @@ const products = [
         "price": 34.0,
         "reference": null,
         "source": "https://lacolombe.com/products/perfect-pair-pack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 34.0,
+        "reference": null,
+        "source": "https://lacolombe.com/products/perfect-pair-pack.js"
       }
     ]
   },
@@ -2448,6 +3133,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 21.0,
+        "reference": 52.0,
+        "source": "https://yearandday.com/products/mini-bowls-2.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 21.0,
         "reference": 52.0,
         "source": "https://yearandday.com/products/mini-bowls-2.js"
@@ -2472,6 +3163,12 @@ const products = [
         "price": 123.0,
         "reference": 161.0,
         "source": "https://haand.us/products/4-piece-hestia-nesting-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 123.0,
+        "reference": 161.0,
+        "source": "https://haand.us/products/4-piece-hestia-nesting-set.js"
       }
     ]
   },
@@ -2490,6 +3187,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://jonopandolfi.com/products/humm-x-jpd-7-shallow-bowl.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 45.0,
         "reference": null,
         "source": "https://jonopandolfi.com/products/humm-x-jpd-7-shallow-bowl.js"
@@ -2514,6 +3217,12 @@ const products = [
         "price": 22.0,
         "reference": null,
         "source": "https://crowcanyonhome.com/products/splatter-serving-slotted-spoon-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 22.0,
+        "reference": null,
+        "source": "https://crowcanyonhome.com/products/splatter-serving-slotted-spoon-set.js"
       }
     ]
   },
@@ -2532,6 +3241,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 18.95,
+        "reference": null,
+        "source": "https://store.177milkstreet.com/products/il-colle-del-gusto-granellona-brut-hazelnut-spread-with-extra-virgin-olive-oil.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 18.95,
         "reference": null,
         "source": "https://store.177milkstreet.com/products/il-colle-del-gusto-granellona-brut-hazelnut-spread-with-extra-virgin-olive-oil.js"
@@ -2556,6 +3271,12 @@ const products = [
         "price": 125.0,
         "reference": null,
         "source": "https://jkadams.com/products/12-maple-serving-bowl.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 125.0,
+        "reference": null,
+        "source": "https://jkadams.com/products/12-maple-serving-bowl.js"
       }
     ]
   },
@@ -2574,6 +3295,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 120.0,
+        "reference": 150.0,
+        "source": "https://finexusa.com/products/cast-iron-skillet-stainless.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 120.0,
         "reference": 150.0,
         "source": "https://finexusa.com/products/cast-iron-skillet-stainless.js"
@@ -2598,6 +3325,12 @@ const products = [
         "price": 378.0,
         "reference": 504.0,
         "source": "https://lancastercastiron.com/products/no-8-skillet-dutch-oven-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 378.0,
+        "reference": 504.0,
+        "source": "https://lancastercastiron.com/products/no-8-skillet-dutch-oven-set.js"
       }
     ]
   },
@@ -2616,6 +3349,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 29.99,
+        "reference": 42.99,
+        "source": "https://greenlife-cookware.com/products/soft-grip-cookie-sheet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 29.99,
         "reference": 42.99,
         "source": "https://greenlife-cookware.com/products/soft-grip-cookie-sheet.js"
@@ -2640,6 +3379,12 @@ const products = [
         "price": 12.0,
         "reference": null,
         "source": "https://debuyer-usa.com/products/b-bois-mixing-spoon-16.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 12.0,
+        "reference": null,
+        "source": "https://debuyer-usa.com/products/b-bois-mixing-spoon-16.js"
       }
     ]
   },
@@ -2658,6 +3403,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 89.99,
+        "reference": null,
+        "source": "https://rachaelray.com/products/nitro-cast-iron-14-inch-frying-pan.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 89.99,
         "reference": null,
         "source": "https://rachaelray.com/products/nitro-cast-iron-14-inch-frying-pan.js"
@@ -2682,6 +3433,12 @@ const products = [
         "price": 9.99,
         "reference": null,
         "source": "https://chefn.com/products/switchit-all-purpose.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 9.99,
+        "reference": null,
+        "source": "https://chefn.com/products/switchit-all-purpose.js"
       }
     ]
   },
@@ -2700,6 +3457,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 22.99,
+        "reference": null,
+        "source": "https://microplane.com/products/dual-blade-zester-30th-anniversary-edition-stainless-steel-multi-use-zester-grater-for-citrus-cheese-chocolate.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 22.99,
         "reference": null,
         "source": "https://microplane.com/products/dual-blade-zester-30th-anniversary-edition-stainless-steel-multi-use-zester-grater-for-citrus-cheese-chocolate.js"
@@ -2724,6 +3487,12 @@ const products = [
         "price": 36.0,
         "reference": 34.5,
         "source": "https://kalitausa.com/products/kalita-wave-155-glass-dripper.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 36.0,
+        "reference": 34.5,
+        "source": "https://kalitausa.com/products/kalita-wave-155-glass-dripper.js"
       }
     ]
   },
@@ -2745,6 +3514,12 @@ const products = [
         "price": 25.0,
         "reference": null,
         "source": "https://seattlecoffeegear.com/products/panther-coffee-colombia-agroambiental.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 25.0,
+        "reference": null,
+        "source": "https://seattlecoffeegear.com/products/panther-coffee-colombia-agroambiental.js"
       }
     ]
   },
@@ -2763,6 +3538,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 749.0,
+        "reference": 819.0,
+        "source": "https://clivecoffee.com/products/eureka-mignon-single-dose-pro-espresso-grinder.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 749.0,
         "reference": 819.0,
         "source": "https://clivecoffee.com/products/eureka-mignon-single-dose-pro-espresso-grinder.js"
@@ -2808,6 +3589,12 @@ const products = [
         "price": 20.0,
         "reference": null,
         "source": "https://sightglasscoffee.com/products/sun-buddy-coffee-tin.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://sightglasscoffee.com/products/sun-buddy-coffee-tin.js"
       }
     ]
   },
@@ -2826,6 +3613,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 23.0,
+        "reference": 23.0,
+        "source": "https://equatorcoffees.com/products/decaf-holiday-blend.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 23.0,
         "reference": 23.0,
         "source": "https://equatorcoffees.com/products/decaf-holiday-blend.js"
@@ -2850,6 +3643,12 @@ const products = [
         "price": 20.0,
         "reference": null,
         "source": "https://partnerscoffee.com/products/brooklyn.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://partnerscoffee.com/products/brooklyn.js"
       }
     ]
   },
@@ -2868,6 +3667,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:27+00:00",
+        "price": 15.0,
+        "reference": 15.0,
+        "source": "https://deathwishcoffee.com/products/valhalla-java-dark-chocolate-bark.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 15.0,
         "reference": 15.0,
         "source": "https://deathwishcoffee.com/products/valhalla-java-dark-chocolate-bark.js"
@@ -2892,6 +3697,12 @@ const products = [
         "price": 34.0,
         "reference": null,
         "source": "https://www.glossier.com/products/glossier-after-baume.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 34.0,
+        "reference": null,
+        "source": "https://www.glossier.com/products/glossier-after-baume.js"
       }
     ]
   },
@@ -2910,6 +3721,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 24.0,
+        "reference": 30.0,
+        "source": "https://www.rarebeauty.com/products/always-an-optimist-illuminating-primer-1.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 24.0,
         "reference": 30.0,
         "source": "https://www.rarebeauty.com/products/always-an-optimist-illuminating-primer-1.js"
@@ -2934,6 +3751,12 @@ const products = [
         "price": 29.25,
         "reference": 45.0,
         "source": "https://fentybeauty.com/products/asap-rocky-hydra-vizor-invisible-moisturizer-broad-spectrum-spf-30-sunscreen-collectors-case.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 29.25,
+        "reference": 45.0,
+        "source": "https://fentybeauty.com/products/asap-rocky-hydra-vizor-invisible-moisturizer-broad-spectrum-spf-30-sunscreen-collectors-case.js"
       }
     ]
   },
@@ -2952,6 +3775,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 29.0,
+        "reference": null,
+        "source": "https://iliabeauty.com/products/balmy-tint-hydrating-tinted-lip-balm.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 29.0,
         "reference": null,
         "source": "https://iliabeauty.com/products/balmy-tint-hydrating-tinted-lip-balm.js"
@@ -2976,6 +3805,12 @@ const products = [
         "price": 26.0,
         "reference": 26.0,
         "source": "https://kosas.com/products/air-brow-clear.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 26.0,
+        "reference": 26.0,
+        "source": "https://kosas.com/products/air-brow-clear.js"
       }
     ]
   },
@@ -2994,6 +3829,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 155.0,
+        "reference": null,
+        "source": "https://saiehello.com/products/best-of-saie-vault-2026.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 155.0,
         "reference": null,
         "source": "https://saiehello.com/products/best-of-saie-vault-2026.js"
@@ -3018,6 +3859,12 @@ const products = [
         "price": 126.0,
         "reference": 148.0,
         "source": "https://www.meritbeauty.com/products/aeshas-favorites.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 126.0,
+        "reference": 148.0,
+        "source": "https://www.meritbeauty.com/products/aeshas-favorites.js"
       }
     ]
   },
@@ -3036,6 +3883,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 70.0,
+        "reference": null,
+        "source": "https://colourpop.com/products/100-juicy-so-juicy-lip-oil.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 70.0,
         "reference": null,
         "source": "https://colourpop.com/products/100-juicy-so-juicy-lip-oil.js"
@@ -3060,6 +3913,12 @@ const products = [
         "price": 26.0,
         "reference": null,
         "source": "https://beautyblender.com/products/all-stars-power-pink-starter-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 26.0,
+        "reference": null,
+        "source": "https://beautyblender.com/products/all-stars-power-pink-starter-set.js"
       }
     ]
   },
@@ -3078,6 +3937,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 49.0,
+        "reference": null,
+        "source": "https://tartecosmetics.com/products/trippinwithtarte-amazonian-clay-palette.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 49.0,
         "reference": null,
         "source": "https://tartecosmetics.com/products/trippinwithtarte-amazonian-clay-palette.js"
@@ -3102,6 +3967,12 @@ const products = [
         "price": 29.0,
         "reference": null,
         "source": "https://summerfridays.com/products/babymoon-belly-balm.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 29.0,
+        "reference": null,
+        "source": "https://summerfridays.com/products/babymoon-belly-balm.js"
       }
     ]
   },
@@ -3120,6 +3991,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 110.0,
+        "reference": 202.0,
+        "source": "https://www.glowrecipe.com/products/12-days-of-glow-advent-calendar-1.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 110.0,
         "reference": 202.0,
         "source": "https://www.glowrecipe.com/products/12-days-of-glow-advent-calendar-1.js"
@@ -3144,6 +4021,12 @@ const products = [
         "price": 10.99,
         "reference": null,
         "source": "https://www.peachandlily.com/products/acne-clarifying-cleanser.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 10.99,
+        "reference": null,
+        "source": "https://www.peachandlily.com/products/acne-clarifying-cleanser.js"
       }
     ]
   },
@@ -3162,6 +4045,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 20.0,
+        "reference": 20.0,
+        "source": "https://naturium.com/products/aha-exfoliating-mask-10.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 20.0,
         "reference": 20.0,
         "source": "https://naturium.com/products/aha-exfoliating-mask-10.js"
@@ -3186,6 +4075,12 @@ const products = [
         "price": 33.75,
         "reference": 45.0,
         "source": "https://www.cocokind.com/products/anniversary-crewneck.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 33.75,
+        "reference": 45.0,
+        "source": "https://www.cocokind.com/products/anniversary-crewneck.js"
       }
     ]
   },
@@ -3204,6 +4099,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 90.0,
+        "reference": null,
+        "source": "https://www.beardbrand.com/products/alliance-membership.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 90.0,
         "reference": null,
         "source": "https://www.beardbrand.com/products/alliance-membership.js"
@@ -3228,6 +4129,12 @@ const products = [
         "price": 11.95,
         "reference": null,
         "source": "https://getbevel.com/products/face-wash.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 11.95,
+        "reference": null,
+        "source": "https://getbevel.com/products/face-wash.js"
       }
     ]
   },
@@ -3246,6 +4153,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 19.5,
+        "reference": 39.0,
+        "source": "https://supply.co/products/activating-beard-roller.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 19.5,
         "reference": 39.0,
         "source": "https://supply.co/products/activating-beard-roller.js"
@@ -3270,6 +4183,12 @@ const products = [
         "price": 7.0,
         "reference": null,
         "source": "https://dukecannon.com/products/after-shave-balm-travel-size.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 7.0,
+        "reference": null,
+        "source": "https://dukecannon.com/products/after-shave-balm-travel-size.js"
       }
     ]
   },
@@ -3288,6 +4207,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://www.oarsandalps.com/products/mineral-sunscreen-spray.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 20.0,
         "reference": null,
         "source": "https://www.oarsandalps.com/products/mineral-sunscreen-spray.js"
@@ -3312,6 +4237,12 @@ const products = [
         "price": 12.0,
         "reference": null,
         "source": "https://www.everymanjack.com/products/2-in-1-shampoo-conditioner.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 12.0,
+        "reference": null,
+        "source": "https://www.everymanjack.com/products/2-in-1-shampoo-conditioner.js"
       }
     ]
   },
@@ -3330,6 +4261,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 69.0,
+        "reference": 76.0,
+        "source": "https://www.saltandstone.com/products/bergamot-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 69.0,
         "reference": 76.0,
         "source": "https://www.saltandstone.com/products/bergamot-set.js"
@@ -3354,6 +4291,12 @@ const products = [
         "price": 30.0,
         "reference": null,
         "source": "https://theouai.com/products/air-dry-foam.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 30.0,
+        "reference": null,
+        "source": "https://theouai.com/products/air-dry-foam.js"
       }
     ]
   },
@@ -3372,6 +4315,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:29+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://patternbeauty.com/products/sampling-program-minis.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 20.0,
         "reference": null,
         "source": "https://patternbeauty.com/products/sampling-program-minis.js"
@@ -3396,6 +4345,12 @@ const products = [
         "price": 415.0,
         "reference": null,
         "source": "https://www.gorjana.com/products/baguette-white-topaz-and-diamond-ring.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 415.0,
+        "reference": null,
+        "source": "https://www.gorjana.com/products/baguette-white-topaz-and-diamond-ring.js"
       }
     ]
   },
@@ -3414,6 +4369,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 650.0,
+        "reference": null,
+        "source": "https://www.maisonmiru.com/products/advent-calendar.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 650.0,
         "reference": null,
         "source": "https://www.maisonmiru.com/products/advent-calendar.js"
@@ -3438,6 +4399,12 @@ const products = [
         "price": 150.0,
         "reference": null,
         "source": "https://www.baublebar.com/products/disney-core-six-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 150.0,
+        "reference": null,
+        "source": "https://www.baublebar.com/products/disney-core-six-set.js"
       }
     ]
   },
@@ -3456,6 +4423,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:29+00:00",
+        "price": 64.0,
+        "reference": null,
+        "source": "https://www.tower28beauty.com/products/base-match-duo.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 64.0,
         "reference": null,
         "source": "https://www.tower28beauty.com/products/base-match-duo.js"
@@ -3480,6 +4453,12 @@ const products = [
         "price": 46.0,
         "reference": null,
         "source": "https://www.jonesroadbeauty.com/products/bklyn.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 46.0,
+        "reference": null,
+        "source": "https://www.jonesroadbeauty.com/products/bklyn.js"
       }
     ]
   },
@@ -3498,6 +4477,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:28+00:00",
+        "price": 60.0,
+        "reference": 75.0,
+        "source": "https://lawlessbeauty.com/products/annie-lip-combo-bundle.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 60.0,
         "reference": 75.0,
         "source": "https://lawlessbeauty.com/products/annie-lip-combo-bundle.js"
@@ -3543,6 +4528,12 @@ const products = [
         "price": 79.0,
         "reference": null,
         "source": "https://aersf.com/products/cable-kit-3-x-pac.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 79.0,
+        "reference": null,
+        "source": "https://aersf.com/products/cable-kit-3-x-pac.js"
       }
     ]
   },
@@ -3561,6 +4552,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:30+00:00",
+        "price": 25.0,
+        "reference": 30.0,
+        "source": "https://goruck.com/products/100-american-tee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 25.0,
         "reference": 30.0,
         "source": "https://goruck.com/products/100-american-tee.js"
@@ -3585,6 +4582,12 @@ const products = [
         "price": 52.5,
         "reference": 75.0,
         "source": "https://matadorequipment.com/products/18l-packable-backpack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 52.5,
+        "reference": 75.0,
+        "source": "https://matadorequipment.com/products/18l-packable-backpack.js"
       }
     ]
   },
@@ -3603,6 +4606,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:30+00:00",
+        "price": 169.15,
+        "reference": 199.0,
+        "source": "https://alpakagear.com/products/7ven-messenger-14-decade-edition.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 169.15,
         "reference": 199.0,
         "source": "https://alpakagear.com/products/7ven-messenger-14-decade-edition.js"
@@ -3627,6 +4636,12 @@ const products = [
         "price": 275.0,
         "reference": 275.0,
         "source": "https://missionworkshop.com/products/acre-series-jacket.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 275.0,
+        "reference": 275.0,
+        "source": "https://missionworkshop.com/products/acre-series-jacket.js"
       }
     ]
   },
@@ -3645,6 +4660,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:30+00:00",
+        "price": 17.99,
+        "reference": 59.99,
+        "source": "https://nativeunion.com/products/reclassic-band-for-apple-watch.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 17.99,
         "reference": 59.99,
         "source": "https://nativeunion.com/products/reclassic-band-for-apple-watch.js"
@@ -3669,6 +4690,12 @@ const products = [
         "price": 31.99,
         "reference": 39.99,
         "source": "https://twelvesouth.com/products/airfly-drive-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 31.99,
+        "reference": 39.99,
+        "source": "https://twelvesouth.com/products/airfly-drive-black.js"
       }
     ]
   },
@@ -3687,6 +4714,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:30+00:00",
+        "price": 39.99,
+        "reference": 49.99,
+        "source": "https://keychron.com/products/arsenal-nuclear-power-shine-through-dye-sub-pbt-full-keycap-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 39.99,
         "reference": 49.99,
         "source": "https://keychron.com/products/arsenal-nuclear-power-shine-through-dye-sub-pbt-full-keycap-set.js"
@@ -3711,6 +4744,12 @@ const products = [
         "price": 59.99,
         "reference": 79.99,
         "source": "https://satechi.net/products/100w-usb-c-pd-compact-charger.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 59.99,
+        "reference": 79.99,
+        "source": "https://satechi.net/products/100w-usb-c-pd-compact-charger.js"
       }
     ]
   },
@@ -3729,6 +4768,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:30+00:00",
+        "price": 27.99,
+        "reference": 39.99,
+        "source": "https://spigen.com/products/airpods-max-series-case-klasden-pouch.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 27.99,
         "reference": 39.99,
         "source": "https://spigen.com/products/airpods-max-series-case-klasden-pouch.js"
@@ -3753,6 +4798,12 @@ const products = [
         "price": 179.99,
         "reference": 299.99,
         "source": "https://skullcandy.com/products/aviator-900-anc-headphones.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 179.99,
+        "reference": 299.99,
+        "source": "https://skullcandy.com/products/aviator-900-anc-headphones.js"
       }
     ]
   },
@@ -3771,6 +4822,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:30+00:00",
+        "price": 999.95,
+        "reference": 999.95,
+        "source": "https://bioliteenergy.com/products/backup-400w-solar-panel-bundle.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 999.95,
         "reference": 999.95,
         "source": "https://bioliteenergy.com/products/backup-400w-solar-panel-bundle.js"
@@ -3795,6 +4852,12 @@ const products = [
         "price": 64.95,
         "reference": null,
         "source": "https://snowpeak.com/products/3d-dry-long-sleeve-t-shirt.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 64.95,
+        "reference": null,
+        "source": "https://snowpeak.com/products/3d-dry-long-sleeve-t-shirt.js"
       }
     ]
   },
@@ -3813,6 +4876,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:30+00:00",
+        "price": 19.95,
+        "reference": null,
+        "source": "https://nemoequipment.com/products/airpin-ultralight-tent-stakes.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 19.95,
         "reference": null,
         "source": "https://nemoequipment.com/products/airpin-ultralight-tent-stakes.js"
@@ -3837,6 +4906,12 @@ const products = [
         "price": 18.75,
         "reference": 25.0,
         "source": "https://stanley1913.com/products/adventure-big-grip-beer-stein-24-oz.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 18.75,
+        "reference": 25.0,
+        "source": "https://stanley1913.com/products/adventure-big-grip-beer-stein-24-oz.js"
       }
     ]
   },
@@ -3855,6 +4930,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:30+00:00",
+        "price": 26.21,
+        "reference": 34.95,
+        "source": "https://kleankanteen.com/products/stainless-steel-cup-10oz-4-pack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 26.21,
         "reference": 34.95,
         "source": "https://kleankanteen.com/products/stainless-steel-cup-10oz-4-pack.js"
@@ -3879,6 +4960,12 @@ const products = [
         "price": 28.0,
         "reference": null,
         "source": "https://miir.com/products/lowball-tumbler-stainless-steel.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 28.0,
+        "reference": null,
+        "source": "https://miir.com/products/lowball-tumbler-stainless-steel.js"
       }
     ]
   },
@@ -3897,6 +4984,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:31+00:00",
+        "price": 168.75,
+        "reference": 225.0,
+        "source": "https://gossamergear.com/products/aero-jet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 168.75,
         "reference": 225.0,
         "source": "https://gossamergear.com/products/aero-jet.js"
@@ -3921,6 +5014,12 @@ const products = [
         "price": 579.0,
         "reference": null,
         "source": "https://zpacks.com/products/twin-quilt.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 579.0,
+        "reference": null,
+        "source": "https://zpacks.com/products/twin-quilt.js"
       }
     ]
   },
@@ -3939,6 +5038,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:30+00:00",
+        "price": 26.95,
+        "reference": null,
+        "source": "https://explorethousand.com/products/bike-gloves.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 26.95,
         "reference": null,
         "source": "https://explorethousand.com/products/bike-gloves.js"
@@ -3963,6 +5068,12 @@ const products = [
         "price": 79.99,
         "reference": null,
         "source": "https://luminaid.com/products/camp-ready-kit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 79.99,
+        "reference": null,
+        "source": "https://luminaid.com/products/camp-ready-kit.js"
       }
     ]
   },
@@ -3981,6 +5092,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T17:09:30+00:00",
+        "price": 41.25,
+        "reference": 55.0,
+        "source": "https://cotopaxi.com/products/14-laptop-sleeve-cada-dia.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 41.25,
         "reference": 55.0,
         "source": "https://cotopaxi.com/products/14-laptop-sleeve-cada-dia.js"
@@ -4049,6 +5166,12 @@ const products = [
         "price": 159.96,
         "reference": 199.95,
         "source": "https://fellowproducts.com/products/stagg-ekg-electric-pour-over-kettle.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 159.96,
+        "reference": 199.95,
+        "source": "https://fellowproducts.com/products/stagg-ekg-electric-pour-over-kettle.js"
       }
     ]
   },
@@ -4069,6 +5192,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 199.95,
+        "reference": 199.95,
+        "source": "https://fellowproducts.com/products/mixology-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 199.95,
         "reference": 199.95,
         "source": "https://fellowproducts.com/products/mixology-set.js"
@@ -4095,6 +5224,12 @@ const products = [
         "price": 38.0,
         "reference": null,
         "source": "https://riflepaperco.com/products/baseball-cap-garden-study.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://riflepaperco.com/products/baseball-cap-garden-study.js"
       }
     ]
   },
@@ -4115,6 +5250,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 79.0,
+        "reference": null,
+        "source": "https://riflepaperco.com/products/canvas-carry-all-garden-study.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 79.0,
         "reference": null,
         "source": "https://riflepaperco.com/products/canvas-carry-all-garden-study.js"
@@ -4141,6 +5282,12 @@ const products = [
         "price": 29.99,
         "reference": 39.95,
         "source": "https://ember.com/products/ember-cold-tumbler.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 29.99,
+        "reference": 39.95,
+        "source": "https://ember.com/products/ember-cold-tumbler.js"
       }
     ]
   },
@@ -4161,6 +5308,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 9.95,
+        "reference": null,
+        "source": "https://ember.com/products/cold-tumbler-accessory.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 9.95,
         "reference": null,
         "source": "https://ember.com/products/cold-tumbler-accessory.js"
@@ -4187,6 +5340,12 @@ const products = [
         "price": 25.0,
         "reference": null,
         "source": "https://darntough.com/products/womens-merino-wool-yuletide-wild-crew-cushioned-lightweight-lifestyle-socks.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 25.0,
+        "reference": null,
+        "source": "https://darntough.com/products/womens-merino-wool-yuletide-wild-crew-cushioned-lightweight-lifestyle-socks.js"
       }
     ]
   },
@@ -4207,6 +5366,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 28.0,
+        "reference": null,
+        "source": "https://darntough.com/products/mens-merino-wool-vangrizzle-boot-cushioned-midweight-hiking-socks.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 28.0,
         "reference": null,
         "source": "https://darntough.com/products/mens-merino-wool-vangrizzle-boot-cushioned-midweight-hiking-socks.js"
@@ -4233,6 +5398,12 @@ const products = [
         "price": 170.0,
         "reference": 225.0,
         "source": "https://materialkitchen.com/products/the-trio-of-knives.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 170.0,
+        "reference": 225.0,
+        "source": "https://materialkitchen.com/products/the-trio-of-knives.js"
       }
     ]
   },
@@ -4253,6 +5424,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 32.0,
+        "reference": 40.0,
+        "source": "https://materialkitchen.com/products/the-forever-peeler.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 32.0,
         "reference": 40.0,
         "source": "https://materialkitchen.com/products/the-forever-peeler.js"
@@ -4279,6 +5456,12 @@ const products = [
         "price": 199.0,
         "reference": null,
         "source": "https://www.brooklinen.com/products/dreamweave-waffle-bed-blanket.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 199.0,
+        "reference": null,
+        "source": "https://www.brooklinen.com/products/dreamweave-waffle-bed-blanket.js"
       }
     ]
   },
@@ -4299,6 +5482,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 139.0,
+        "reference": null,
+        "source": "https://www.brooklinen.com/products/waffle-robe.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 139.0,
         "reference": null,
         "source": "https://www.brooklinen.com/products/waffle-robe.js"
@@ -4325,6 +5514,12 @@ const products = [
         "price": 35.0,
         "reference": 50.0,
         "source": "https://greatjonesgoods.com/products/holy-sheet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 35.0,
+        "reference": 50.0,
+        "source": "https://greatjonesgoods.com/products/holy-sheet.js"
       }
     ]
   },
@@ -4345,6 +5540,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 175.0,
+        "reference": 225.0,
+        "source": "https://greatjonesgoods.com/products/great-fellow-blueberry.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 175.0,
         "reference": 225.0,
         "source": "https://greatjonesgoods.com/products/great-fellow-blueberry.js"
@@ -4371,6 +5572,12 @@ const products = [
         "price": 275.0,
         "reference": 325.0,
         "source": "https://fromourplace.com/products/wonder-oven-pro.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 275.0,
+        "reference": 325.0,
+        "source": "https://fromourplace.com/products/wonder-oven-pro.js"
       }
     ]
   },
@@ -4391,6 +5598,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 275.0,
+        "reference": 830.0,
+        "source": "https://fromourplace.com/products/essentials-complete-cookware-set-17-pc.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 275.0,
         "reference": 830.0,
         "source": "https://fromourplace.com/products/essentials-complete-cookware-set-17-pc.js"
@@ -4417,6 +5630,12 @@ const products = [
         "price": 17.5,
         "reference": 29.5,
         "source": "https://www.primary.com/products/adult-long-sleeve-tee-womens-fit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 17.5,
+        "reference": 29.5,
+        "source": "https://www.primary.com/products/adult-long-sleeve-tee-womens-fit.js"
       }
     ]
   },
@@ -4437,6 +5656,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 32.5,
+        "reference": 54.5,
+        "source": "https://www.primary.com/products/adult-sweatshirt-womens-fit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 32.5,
         "reference": 54.5,
         "source": "https://www.primary.com/products/adult-sweatshirt-womens-fit.js"
@@ -4463,6 +5688,12 @@ const products = [
         "price": 100.0,
         "reference": 148.0,
         "source": "https://www.marinelayer.com/products/allison-pleated-wide-leg-trouser-2.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 100.0,
+        "reference": 148.0,
+        "source": "https://www.marinelayer.com/products/allison-pleated-wide-leg-trouser-2.js"
       }
     ]
   },
@@ -4483,6 +5714,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:42+00:00",
+        "price": 105.0,
+        "reference": 178.0,
+        "source": "https://www.marinelayer.com/products/alma-crewneck-sweater-4.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 105.0,
         "reference": 178.0,
         "source": "https://www.marinelayer.com/products/alma-crewneck-sweater-4.js"
@@ -4509,6 +5746,12 @@ const products = [
         "price": 198.0,
         "reference": null,
         "source": "https://fahertybrand.com/products/stretch-terry-5pocket-navy-2.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 198.0,
+        "reference": null,
+        "source": "https://fahertybrand.com/products/stretch-terry-5pocket-navy-2.js"
       }
     ]
   },
@@ -4529,6 +5772,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:42+00:00",
+        "price": 178.0,
+        "reference": null,
+        "source": "https://fahertybrand.com/products/legend-sweater-shirt-heathered-black-twill-3.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 178.0,
         "reference": null,
         "source": "https://fahertybrand.com/products/legend-sweater-shirt-heathered-black-twill-3.js"
@@ -4555,6 +5804,12 @@ const products = [
         "price": 168.0,
         "reference": null,
         "source": "https://www.american-giant.com/products/mens-classic-full-zip.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 168.0,
+        "reference": null,
+        "source": "https://www.american-giant.com/products/mens-classic-full-zip.js"
       }
     ]
   },
@@ -4575,6 +5830,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 155.0,
+        "reference": null,
+        "source": "https://www.american-giant.com/products/mens-classic-pullover.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 155.0,
         "reference": null,
         "source": "https://www.american-giant.com/products/mens-classic-pullover.js"
@@ -4601,6 +5862,12 @@ const products = [
         "price": 43.0,
         "reference": 58.0,
         "source": "https://matethelabel.com/products/organic-stretch-sports-bra-jet-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 43.0,
+        "reference": 58.0,
+        "source": "https://matethelabel.com/products/organic-stretch-sports-bra-jet-black.js"
       }
     ]
   },
@@ -4621,6 +5888,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 73.0,
+        "reference": 98.0,
+        "source": "https://matethelabel.com/products/organic-stretch-full-length-legging-jet-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 73.0,
         "reference": 98.0,
         "source": "https://matethelabel.com/products/organic-stretch-full-length-legging-jet-black.js"
@@ -4647,6 +5920,12 @@ const products = [
         "price": 198.0,
         "reference": null,
         "source": "https://mackweldon.com/products/ace-blazer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 198.0,
+        "reference": null,
+        "source": "https://mackweldon.com/products/ace-blazer.js"
       }
     ]
   },
@@ -4667,6 +5946,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 34.0,
+        "reference": null,
+        "source": "https://mackweldon.com/products/airknitx-boxer-brief.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 34.0,
         "reference": null,
         "source": "https://mackweldon.com/products/airknitx-boxer-brief.js"
@@ -4693,6 +5978,12 @@ const products = [
         "price": 79.0,
         "reference": 118.0,
         "source": "https://thenormalbrand.com/products/textured-knit-shirt-in-oat.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 94.0,
+        "reference": 118.0,
+        "source": "https://thenormalbrand.com/products/textured-knit-shirt-in-oat.js"
       }
     ]
   },
@@ -4713,6 +6004,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 69.0,
+        "reference": 88.0,
+        "source": "https://thenormalbrand.com/products/puremeso-essential-hoodie-in-bluestone.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 69.0,
         "reference": 88.0,
         "source": "https://thenormalbrand.com/products/puremeso-essential-hoodie-in-bluestone.js"
@@ -4739,6 +6036,12 @@ const products = [
         "price": 595.0,
         "reference": 630.0,
         "source": "https://stateandliberty.com/products/black-stretch-suit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 595.0,
+        "reference": 630.0,
+        "source": "https://stateandliberty.com/products/black-stretch-suit.js"
       }
     ]
   },
@@ -4759,6 +6062,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 105.0,
+        "reference": null,
+        "source": "https://stateandliberty.com/products/the-bellamy-solid-light-blue.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 105.0,
         "reference": null,
         "source": "https://stateandliberty.com/products/the-bellamy-solid-light-blue.js"
@@ -4785,6 +6094,12 @@ const products = [
         "price": 50.0,
         "reference": 68.0,
         "source": "https://www.jambys.com/products/black-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 50.0,
+        "reference": 68.0,
+        "source": "https://www.jambys.com/products/black-black.js"
       }
     ]
   },
@@ -4805,6 +6120,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 72.0,
+        "reference": 98.0,
+        "source": "https://www.jambys.com/products/black-black-long-jambys.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 72.0,
         "reference": 98.0,
         "source": "https://www.jambys.com/products/black-black-long-jambys.js"
@@ -4831,6 +6152,12 @@ const products = [
         "price": 295.0,
         "reference": null,
         "source": "https://thursdayboots.com/products/mens-adventure-backpack-black-canvas.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 295.0,
+        "reference": null,
+        "source": "https://thursdayboots.com/products/mens-adventure-backpack-black-canvas.js"
       }
     ]
   },
@@ -4851,6 +6178,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:42+00:00",
+        "price": 180.0,
+        "reference": null,
+        "source": "https://thursdayboots.com/products/mens-alpha-m-bomber-jacket-army-green.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 180.0,
         "reference": null,
         "source": "https://thursdayboots.com/products/mens-alpha-m-bomber-jacket-army-green.js"
@@ -4877,6 +6210,12 @@ const products = [
         "price": 194.0,
         "reference": 278.0,
         "source": "https://www.awaytravel.com/products/carry-on-boot-bag-55l-jet-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 194.0,
+        "reference": 278.0,
+        "source": "https://www.awaytravel.com/products/carry-on-boot-bag-55l-jet-black.js"
       }
     ]
   },
@@ -4897,6 +6236,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:42+00:00",
+        "price": 138.0,
+        "reference": 198.0,
+        "source": "https://www.awaytravel.com/products/roll-top-ski-bag-jet-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 138.0,
         "reference": 198.0,
         "source": "https://www.awaytravel.com/products/roll-top-ski-bag-jet-black.js"
@@ -4923,6 +6268,12 @@ const products = [
         "price": 119.0,
         "reference": 170.0,
         "source": "https://rothys.com/products/womens-apres-clog-revelvet-cinnamon.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 119.0,
+        "reference": 170.0,
+        "source": "https://rothys.com/products/womens-apres-clog-revelvet-cinnamon.js"
       }
     ]
   },
@@ -4943,6 +6294,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:43+00:00",
+        "price": 119.0,
+        "reference": 165.0,
+        "source": "https://rothys.com/products/womens-apres-loafer-mule-revelvet-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 119.0,
         "reference": 165.0,
         "source": "https://rothys.com/products/womens-apres-loafer-mule-revelvet-black.js"
@@ -4969,6 +6326,12 @@ const products = [
         "price": 105.0,
         "reference": null,
         "source": "https://www.allbirds.com/products/womens-tree-breezers.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 105.0,
+        "reference": null,
+        "source": "https://www.allbirds.com/products/womens-tree-breezers.js"
       }
     ]
   },
@@ -4989,6 +6352,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:42+00:00",
+        "price": 60.0,
+        "reference": 100.0,
+        "source": "https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 60.0,
         "reference": 100.0,
         "source": "https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey.js"
@@ -5015,6 +6384,12 @@ const products = [
         "price": 599.0,
         "reference": 999.0,
         "source": "https://hexclad.com/products/pots-and-pans-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 599.0,
+        "reference": 999.0,
+        "source": "https://hexclad.com/products/pots-and-pans-set.js"
       }
     ]
   },
@@ -5035,6 +6410,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:42+00:00",
+        "price": 299.0,
+        "reference": 532.0,
+        "source": "https://hexclad.com/products/6pc-hexclad-set-w-lids.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 299.0,
         "reference": 532.0,
         "source": "https://hexclad.com/products/6pc-hexclad-set-w-lids.js"
@@ -5107,6 +6488,12 @@ const products = [
         "price": 128.0,
         "reference": 118.0,
         "source": "https://www.taylorstitch.com/products/apres-pant-in-charcoal-sashiko.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 128.0,
+        "reference": 118.0,
+        "source": "https://www.taylorstitch.com/products/apres-pant-in-charcoal-sashiko.js"
       }
     ]
   },
@@ -5153,6 +6540,12 @@ const products = [
         "price": 52.8,
         "reference": 88.0,
         "source": "https://www.tentree.com/products/abstract-ridge-hoodie-pale-oak-abstract-ridge.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 52.8,
+        "reference": 88.0,
+        "source": "https://www.tentree.com/products/abstract-ridge-hoodie-pale-oak-abstract-ridge.js"
       }
     ]
   },
@@ -5173,6 +6566,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:43+00:00",
+        "price": 31.5,
+        "reference": 45.0,
+        "source": "https://www.tentree.com/products/abstract-ridge-t-shirt-meteorite-black-stone-grey.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 31.5,
         "reference": 45.0,
         "source": "https://www.tentree.com/products/abstract-ridge-t-shirt-meteorite-black-stone-grey.js"
@@ -5199,6 +6598,12 @@ const products = [
         "price": 79.97,
         "reference": 85.0,
         "source": "https://www.parksproject.us/products/defend-the-parks-bear-hoodie.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 79.97,
+        "reference": 85.0,
+        "source": "https://www.parksproject.us/products/defend-the-parks-bear-hoodie.js"
       }
     ]
   },
@@ -5219,6 +6624,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:43+00:00",
+        "price": 139.97,
+        "reference": 175.0,
+        "source": "https://www.parksproject.us/products/borealis-high-pile-fleece-jacket.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 139.97,
         "reference": 175.0,
         "source": "https://www.parksproject.us/products/borealis-high-pile-fleece-jacket.js"
@@ -5245,6 +6656,12 @@ const products = [
         "price": 134.25,
         "reference": 179.0,
         "source": "https://portlandgear.com/products/cascade-getaway.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 134.25,
+        "reference": 179.0,
+        "source": "https://portlandgear.com/products/cascade-getaway.js"
       }
     ]
   },
@@ -5265,6 +6682,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:43+00:00",
+        "price": 104.3,
+        "reference": 149.0,
+        "source": "https://portlandgear.com/products/cascade-weekender.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 104.3,
         "reference": 149.0,
         "source": "https://portlandgear.com/products/cascade-weekender.js"
@@ -5291,6 +6714,12 @@ const products = [
         "price": 74.0,
         "reference": null,
         "source": "https://www.oiselle.com/products/take-flight-split-shorts.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 74.0,
+        "reference": null,
+        "source": "https://www.oiselle.com/products/take-flight-split-shorts.js"
       }
     ]
   },
@@ -5311,6 +6740,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:43+00:00",
+        "price": 108.0,
+        "reference": null,
+        "source": "https://www.oiselle.com/products/flyout-chill-hoodie.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 108.0,
         "reference": null,
         "source": "https://www.oiselle.com/products/flyout-chill-hoodie.js"
@@ -5337,6 +6772,12 @@ const products = [
         "price": 19.99,
         "reference": 100.0,
         "source": "https://www.32degrees.com/products/womens-lightweight-recycled-poly-fill-packable-hooded-jacket.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 19.99,
+        "reference": 100.0,
+        "source": "https://www.32degrees.com/products/womens-lightweight-recycled-poly-fill-packable-hooded-jacket.js"
       }
     ]
   },
@@ -5357,6 +6798,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:43+00:00",
+        "price": 6.99,
+        "reference": 24.0,
+        "source": "https://www.32degrees.com/products/mens-lightweight-baselayer-crew-top.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 6.99,
         "reference": 24.0,
         "source": "https://www.32degrees.com/products/mens-lightweight-baselayer-crew-top.js"
@@ -5383,6 +6830,12 @@ const products = [
         "price": 48.0,
         "reference": null,
         "source": "https://jungmaven.com/products/hemp-shirt-ojai-tee-cropped-women.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 48.0,
+        "reference": null,
+        "source": "https://jungmaven.com/products/hemp-shirt-ojai-tee-cropped-women.js"
       }
     ]
   },
@@ -5403,6 +6856,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:43+00:00",
+        "price": 44.0,
+        "reference": null,
+        "source": "https://jungmaven.com/products/hemp-sporty-tank-top.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 44.0,
         "reference": null,
         "source": "https://jungmaven.com/products/hemp-sporty-tank-top.js"
@@ -5429,6 +6888,12 @@ const products = [
         "price": 16.0,
         "reference": null,
         "source": "https://kith.com/products/stm556a19kit-blk.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 16.0,
+        "reference": null,
+        "source": "https://kith.com/products/stm556a19kit-blk.js"
       }
     ]
   },
@@ -5449,6 +6914,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:53:42+00:00",
+        "price": 100.0,
+        "reference": null,
+        "source": "https://kith.com/products/aab75807.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 100.0,
         "reference": null,
         "source": "https://kith.com/products/aab75807.js"
@@ -6027,6 +7498,12 @@ const products = [
         "price": 22.4,
         "reference": 32.0,
         "source": "https://www.dcshoes.com/products/dc-shoes-strike-twice-hss-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 22.4,
+        "reference": 32.0,
+        "source": "https://www.dcshoes.com/products/dc-shoes-strike-twice-hss-black.js"
       }
     ]
   },
@@ -6047,6 +7524,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:45+00:00",
+        "price": 49.0,
+        "reference": 70.0,
+        "source": "https://www.dcshoes.com/products/dc-shoes-mens-court-graffik-shoes-whiteblackblack-wlk.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 49.0,
         "reference": 70.0,
         "source": "https://www.dcshoes.com/products/dc-shoes-mens-court-graffik-shoes-whiteblackblack-wlk.js"
@@ -7177,6 +8660,12 @@ const products = [
         "price": 120.0,
         "reference": null,
         "source": "https://farmhousepottery.com/products/collectors-edition-handmade-hen-mug.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 120.0,
+        "reference": null,
+        "source": "https://farmhousepottery.com/products/collectors-edition-handmade-hen-mug.js"
       }
     ]
   },
@@ -7197,6 +8686,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:49+00:00",
+        "price": 245.0,
+        "reference": null,
+        "source": "https://farmhousepottery.com/products/fieldstone-dinnerware-place-setting.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 245.0,
         "reference": null,
         "source": "https://farmhousepottery.com/products/fieldstone-dinnerware-place-setting.js"
@@ -7269,6 +8764,12 @@ const products = [
         "price": 165.0,
         "reference": null,
         "source": "https://fieldcompany.com/products/field-cast-iron-skillet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 165.0,
+        "reference": null,
+        "source": "https://fieldcompany.com/products/field-cast-iron-skillet.js"
       }
     ]
   },
@@ -7289,6 +8790,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:47+00:00",
+        "price": 395.0,
+        "reference": 511.0,
+        "source": "https://fieldcompany.com/products/celebration-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 395.0,
         "reference": 511.0,
         "source": "https://fieldcompany.com/products/celebration-set.js"
@@ -7315,6 +8822,12 @@ const products = [
         "price": 155.0,
         "reference": null,
         "source": "https://stargazercastiron.com/products/10-5-inch-cast-iron-skillet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 155.0,
+        "reference": null,
+        "source": "https://stargazercastiron.com/products/10-5-inch-cast-iron-skillet.js"
       }
     ]
   },
@@ -7335,6 +8848,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:53:41+00:00",
+        "price": 195.0,
+        "reference": null,
+        "source": "https://stargazercastiron.com/products/13-5-inch-cast-iron-braiser.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 195.0,
         "reference": null,
         "source": "https://stargazercastiron.com/products/13-5-inch-cast-iron-braiser.js"
@@ -7361,6 +8880,12 @@ const products = [
         "price": 1600.0,
         "reference": 2390.0,
         "source": "https://hestanculinary.com/products/nanobond-clad-cookware-set-10-piece.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 1600.0,
+        "reference": 2390.0,
+        "source": "https://hestanculinary.com/products/nanobond-clad-cookware-set-10-piece.js"
       }
     ]
   },
@@ -7381,6 +8906,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:48+00:00",
+        "price": 160.0,
+        "reference": 300.0,
+        "source": "https://hestanculinary.com/products/nanobond-clad-skillet-fry-pan.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 160.0,
         "reference": 300.0,
         "source": "https://hestanculinary.com/products/nanobond-clad-skillet-fry-pan.js"
@@ -7407,6 +8938,12 @@ const products = [
         "price": 599.99,
         "reference": 859.99,
         "source": "https://greenpan.us/products/valencia-pro-ceramic-nonstick-19-piece-cookware-set-twilight.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 599.99,
+        "reference": 859.99,
+        "source": "https://greenpan.us/products/valencia-pro-ceramic-nonstick-19-piece-cookware-set-twilight.js"
       }
     ]
   },
@@ -7427,6 +8964,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:50+00:00",
+        "price": 239.99,
+        "reference": 299.99,
+        "source": "https://greenpan.us/products/elite-14-in-1-6-quart-slow-cooker-clay.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 239.99,
         "reference": 299.99,
         "source": "https://greenpan.us/products/elite-14-in-1-6-quart-slow-cooker-clay.js"
@@ -7453,6 +8996,12 @@ const products = [
         "price": 329.99,
         "reference": null,
         "source": "https://anolon.com/products/nouvelle-copper-stainless-steel-10-piece-cookware-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 329.99,
+        "reference": null,
+        "source": "https://anolon.com/products/nouvelle-copper-stainless-steel-10-piece-cookware-set.js"
       }
     ]
   },
@@ -7473,6 +9022,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:48+00:00",
+        "price": 499.99,
+        "reference": null,
+        "source": "https://anolon.com/products/everlast-tri-ply-clad-stainless-steel-11pc-cookware-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 499.99,
         "reference": null,
         "source": "https://anolon.com/products/everlast-tri-ply-clad-stainless-steel-11pc-cookware-set.js"
@@ -7499,6 +9054,12 @@ const products = [
         "price": 89.99,
         "reference": null,
         "source": "https://circulon.com/products/c1-series-1-5-quart-nonstick-saucepan-with-lid.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 89.99,
+        "reference": null,
+        "source": "https://circulon.com/products/c1-series-1-5-quart-nonstick-saucepan-with-lid.js"
       }
     ]
   },
@@ -7519,6 +9080,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:48+00:00",
+        "price": 99.99,
+        "reference": null,
+        "source": "https://circulon.com/products/c1-series-10-inch-nonstick-frying-pan.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 99.99,
         "reference": null,
         "source": "https://circulon.com/products/c1-series-10-inch-nonstick-frying-pan.js"
@@ -7545,6 +9112,12 @@ const products = [
         "price": 19.99,
         "reference": null,
         "source": "https://farberwarecookware.com/products/brilliance-1-quart-stainless-steel-saucepan.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 19.99,
+        "reference": null,
+        "source": "https://farberwarecookware.com/products/brilliance-1-quart-stainless-steel-saucepan.js"
       }
     ]
   },
@@ -7565,6 +9138,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:48+00:00",
+        "price": 27.99,
+        "reference": null,
+        "source": "https://farberwarecookware.com/products/brilliance-10-inch-stainless-steel-frying-pan.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 27.99,
         "reference": null,
         "source": "https://farberwarecookware.com/products/brilliance-10-inch-stainless-steel-frying-pan.js"
@@ -7591,6 +9170,12 @@ const products = [
         "price": 119.0,
         "reference": 119.0,
         "source": "https://thermoworks.com/products/thermapen-nano.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 119.0,
+        "reference": 119.0,
+        "source": "https://thermoworks.com/products/thermapen-nano.js"
       }
     ]
   },
@@ -7611,6 +9196,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:49+00:00",
+        "price": 272.3,
+        "reference": 389.0,
+        "source": "https://thermoworks.com/products/rfx-starter-kit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 272.3,
         "reference": 389.0,
         "source": "https://thermoworks.com/products/rfx-starter-kit.js"
@@ -7637,6 +9228,12 @@ const products = [
         "price": 14.95,
         "reference": null,
         "source": "https://aeropress.com/products/aeropress-stainless-steel-reusable-filter.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 14.95,
+        "reference": null,
+        "source": "https://aeropress.com/products/aeropress-stainless-steel-reusable-filter.js"
       }
     ]
   },
@@ -7657,6 +9254,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:53:42+00:00",
+        "price": 9.95,
+        "reference": null,
+        "source": "https://aeropress.com/products/micro-filters.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 9.95,
         "reference": null,
         "source": "https://aeropress.com/products/micro-filters.js"
@@ -7683,6 +9286,12 @@ const products = [
         "price": 11.0,
         "reference": null,
         "source": "https://chemexcoffeemaker.com/products/chemex-bonded-filters-pre-folded-squares-natural.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 11.0,
+        "reference": null,
+        "source": "https://chemexcoffeemaker.com/products/chemex-bonded-filters-pre-folded-squares-natural.js"
       }
     ]
   },
@@ -7703,6 +9312,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:48+00:00",
+        "price": 18.5,
+        "reference": null,
+        "source": "https://chemexcoffeemaker.com/products/glass-mug.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 18.5,
         "reference": null,
         "source": "https://chemexcoffeemaker.com/products/glass-mug.js"
@@ -7729,6 +9344,12 @@ const products = [
         "price": 27.0,
         "reference": 28.0,
         "source": "https://counterculturecoffee.com/products/12-oz-la-golondrina.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 27.0,
+        "reference": 28.0,
+        "source": "https://counterculturecoffee.com/products/12-oz-la-golondrina.js"
       }
     ]
   },
@@ -7749,6 +9370,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:48+00:00",
+        "price": 26.0,
+        "reference": null,
+        "source": "https://counterculturecoffee.com/products/iridescent.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 26.0,
         "reference": null,
         "source": "https://counterculturecoffee.com/products/iridescent.js"
@@ -7775,6 +9402,12 @@ const products = [
         "price": 17.5,
         "reference": 17.5,
         "source": "https://intelligentsia.com/products/intelligentsia-house-blend.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 17.5,
+        "reference": 17.5,
+        "source": "https://intelligentsia.com/products/intelligentsia-house-blend.js"
       }
     ]
   },
@@ -7795,6 +9428,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:49+00:00",
+        "price": 18.5,
+        "reference": 18.5,
+        "source": "https://intelligentsia.com/products/el-gallo-organic-breakfast-blend.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 18.5,
         "reference": 18.5,
         "source": "https://intelligentsia.com/products/el-gallo-organic-breakfast-blend.js"
@@ -7821,6 +9460,12 @@ const products = [
         "price": 22.0,
         "reference": null,
         "source": "https://vervecoffee.com/products/sermon.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 22.0,
+        "reference": null,
+        "source": "https://vervecoffee.com/products/sermon.js"
       }
     ]
   },
@@ -7841,6 +9486,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:50+00:00",
+        "price": 22.0,
+        "reference": null,
+        "source": "https://vervecoffee.com/products/streetlevel.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 22.0,
         "reference": null,
         "source": "https://vervecoffee.com/products/streetlevel.js"
@@ -7867,6 +9518,12 @@ const products = [
         "price": 16.0,
         "reference": null,
         "source": "https://lacolombe.com/products/nizza.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 16.0,
+        "reference": null,
+        "source": "https://lacolombe.com/products/nizza.js"
       }
     ]
   },
@@ -7887,6 +9544,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:49+00:00",
+        "price": 16.0,
+        "reference": null,
+        "source": "https://lacolombe.com/products/corsica.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 16.0,
         "reference": null,
         "source": "https://lacolombe.com/products/corsica.js"
@@ -7913,6 +9576,12 @@ const products = [
         "price": 264.0,
         "reference": 237.6,
         "source": "https://yearandday.com/products/the-core-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 264.0,
+        "reference": 237.6,
+        "source": "https://yearandday.com/products/the-core-set.js"
       }
     ]
   },
@@ -7933,6 +9602,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:49+00:00",
+        "price": 200.0,
+        "reference": 180.0,
+        "source": "https://yearandday.com/products/the-server-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 200.0,
         "reference": 180.0,
         "source": "https://yearandday.com/products/the-server-set.js"
@@ -7959,6 +9634,12 @@ const products = [
         "price": 38.0,
         "reference": 48.0,
         "source": "https://haand.us/products/10oz-short-mug.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 38.0,
+        "reference": 48.0,
+        "source": "https://haand.us/products/10oz-short-mug.js"
       }
     ]
   },
@@ -7979,6 +9660,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:49+00:00",
+        "price": 44.0,
+        "reference": null,
+        "source": "https://haand.us/products/breakfast-bowl.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 44.0,
         "reference": null,
         "source": "https://haand.us/products/breakfast-bowl.js"
@@ -8005,6 +9692,12 @@ const products = [
         "price": 57.0,
         "reference": null,
         "source": "https://jonopandolfi.com/products/105-coupe-entree-plate.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 57.0,
+        "reference": null,
+        "source": "https://jonopandolfi.com/products/105-coupe-entree-plate.js"
       }
     ]
   },
@@ -8025,6 +9718,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:50+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://jonopandolfi.com/products/6-coupe-cereal-bowl.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 38.0,
         "reference": null,
         "source": "https://jonopandolfi.com/products/6-coupe-cereal-bowl.js"
@@ -8051,6 +9750,12 @@ const products = [
         "price": 35.0,
         "reference": 35.0,
         "source": "https://crowcanyonhome.com/products/cch-splatter-small-basin.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 35.0,
+        "reference": 35.0,
+        "source": "https://crowcanyonhome.com/products/cch-splatter-small-basin.js"
       }
     ]
   },
@@ -8071,6 +9776,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:53:41+00:00",
+        "price": 49.0,
+        "reference": 49.0,
+        "source": "https://crowcanyonhome.com/products/cch-splatter-medium-basin.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 49.0,
         "reference": 49.0,
         "source": "https://crowcanyonhome.com/products/cch-splatter-medium-basin.js"
@@ -8097,6 +9808,12 @@ const products = [
         "price": 22.95,
         "reference": null,
         "source": "https://store.177milkstreet.com/products/pistacchiosa-sicilian-pistachio-spread-with-extra-virgin-olive-oil.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 22.95,
+        "reference": null,
+        "source": "https://store.177milkstreet.com/products/pistacchiosa-sicilian-pistachio-spread-with-extra-virgin-olive-oil.js"
       }
     ]
   },
@@ -8120,6 +9837,12 @@ const products = [
         "price": 26.36,
         "reference": 32.95,
         "source": "https://store.177milkstreet.com/products/maalouf-evoo-500ml.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 32.95,
+        "reference": null,
+        "source": "https://store.177milkstreet.com/products/maalouf-evoo-500ml.js"
       }
     ]
   },
@@ -8140,6 +9863,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:50+00:00",
+        "price": 60.0,
+        "reference": null,
+        "source": "https://jkadams.com/products/12-bottle-wooden-ash-modular-wine-rack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 60.0,
         "reference": null,
         "source": "https://jkadams.com/products/12-bottle-wooden-ash-modular-wine-rack.js"
@@ -8166,6 +9895,12 @@ const products = [
         "price": 259.0,
         "reference": null,
         "source": "https://jkadams.com/products/professional-edge-grain-maple-board-24x18.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 259.0,
+        "reference": null,
+        "source": "https://jkadams.com/products/professional-edge-grain-maple-board-24x18.js"
       }
     ]
   },
@@ -8186,6 +9921,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:50+00:00",
+        "price": 120.0,
+        "reference": 150.0,
+        "source": "https://finexusa.com/products/1-qt-sauce-pot.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 120.0,
         "reference": 150.0,
         "source": "https://finexusa.com/products/1-qt-sauce-pot.js"
@@ -8212,6 +9953,12 @@ const products = [
         "price": 360.0,
         "reference": 450.0,
         "source": "https://finexusa.com/products/10-grill-sear-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 360.0,
+        "reference": 450.0,
+        "source": "https://finexusa.com/products/10-grill-sear-set.js"
       }
     ]
   },
@@ -8232,6 +9979,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:49+00:00",
+        "price": 140.0,
+        "reference": 175.0,
+        "source": "https://lancastercastiron.com/products/lancaster-cast-iron-skillet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 140.0,
         "reference": 175.0,
         "source": "https://lancastercastiron.com/products/lancaster-cast-iron-skillet.js"
@@ -8258,6 +10011,12 @@ const products = [
         "price": 32.0,
         "reference": 32.0,
         "source": "https://lancastercastiron.com/products/iron-skillet-handle-cover.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 32.0,
+        "reference": 32.0,
+        "source": "https://lancastercastiron.com/products/iron-skillet-handle-cover.js"
       }
     ]
   },
@@ -8278,6 +10037,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:50+00:00",
+        "price": 69.99,
+        "reference": 99.99,
+        "source": "https://greenlife-cookware.com/products/soft-grip-cookware-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 69.99,
         "reference": 99.99,
         "source": "https://greenlife-cookware.com/products/soft-grip-cookware-set.js"
@@ -8304,6 +10069,12 @@ const products = [
         "price": 42.99,
         "reference": 42.99,
         "source": "https://greenlife-cookware.com/products/13-x-9-cookie-sheet-2-piece-set-1.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 42.99,
+        "reference": 42.99,
+        "source": "https://greenlife-cookware.com/products/13-x-9-cookie-sheet-2-piece-set-1.js"
       }
     ]
   },
@@ -8324,6 +10095,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 110.0,
+        "reference": null,
+        "source": "https://debuyer-usa.com/products/mineral-b-pro-fry-pan.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 110.0,
         "reference": null,
         "source": "https://debuyer-usa.com/products/mineral-b-pro-fry-pan.js"
@@ -8350,6 +10127,12 @@ const products = [
         "price": 130.0,
         "reference": null,
         "source": "https://debuyer-usa.com/products/mineral-b-pro-carbon-steel-omelette-pan.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 130.0,
+        "reference": null,
+        "source": "https://debuyer-usa.com/products/mineral-b-pro-carbon-steel-omelette-pan.js"
       }
     ]
   },
@@ -8370,6 +10153,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:50+00:00",
+        "price": 199.99,
+        "reference": null,
+        "source": "https://rachaelray.com/products/cucina-ceramic-nonstick-13-piece-cookware-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 199.99,
         "reference": null,
         "source": "https://rachaelray.com/products/cucina-ceramic-nonstick-13-piece-cookware-set.js"
@@ -8396,6 +10185,12 @@ const products = [
         "price": 179.99,
         "reference": null,
         "source": "https://rachaelray.com/products/cucina-nonstick-cookware-set-12-piece.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 179.99,
+        "reference": null,
+        "source": "https://rachaelray.com/products/cucina-nonstick-cookware-set-12-piece.js"
       }
     ]
   },
@@ -8416,6 +10211,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:51+00:00",
+        "price": 19.99,
+        "reference": null,
+        "source": "https://chefn.com/products/cheese-slicen-store.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 19.99,
         "reference": null,
         "source": "https://chefn.com/products/cheese-slicen-store.js"
@@ -8442,6 +10243,12 @@ const products = [
         "price": 29.99,
         "reference": null,
         "source": "https://chefn.com/products/freshforce-citrus-juicer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 29.99,
+        "reference": null,
+        "source": "https://chefn.com/products/freshforce-citrus-juicer.js"
       }
     ]
   },
@@ -8462,6 +10269,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:50+00:00",
+        "price": 18.95,
+        "reference": null,
+        "source": "https://microplane.com/products/premium-classic-series-lemon-zester.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 18.95,
         "reference": null,
         "source": "https://microplane.com/products/premium-classic-series-lemon-zester.js"
@@ -8488,6 +10301,12 @@ const products = [
         "price": 20.95,
         "reference": null,
         "source": "https://microplane.com/products/gourmet-series-fine-grater.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 20.95,
+        "reference": null,
+        "source": "https://microplane.com/products/gourmet-series-fine-grater.js"
       }
     ]
   },
@@ -8508,6 +10327,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:50+00:00",
+        "price": 1849.0,
+        "reference": 2149.0,
+        "source": "https://seattlecoffeegear.com/products/diletta-bello-plus-espresso-machine.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 1849.0,
         "reference": 2149.0,
         "source": "https://seattlecoffeegear.com/products/diletta-bello-plus-espresso-machine.js"
@@ -8534,6 +10359,12 @@ const products = [
         "price": 2050.0,
         "reference": 2300.0,
         "source": "https://seattlecoffeegear.com/products/rocket-espresso-appartamento-tca-espresso-machine.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 2050.0,
+        "reference": 2300.0,
+        "source": "https://seattlecoffeegear.com/products/rocket-espresso-appartamento-tca-espresso-machine.js"
       }
     ]
   },
@@ -8554,6 +10385,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:53:41+00:00",
+        "price": 30.0,
+        "reference": null,
+        "source": "https://clivecoffee.com/products/home-barista-online-intro-to-espresso.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 30.0,
         "reference": null,
         "source": "https://clivecoffee.com/products/home-barista-online-intro-to-espresso.js"
@@ -8580,6 +10417,12 @@ const products = [
         "price": 250.0,
         "reference": null,
         "source": "https://clivecoffee.com/products/acaia-lunar-scale.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 250.0,
+        "reference": null,
+        "source": "https://clivecoffee.com/products/acaia-lunar-scale.js"
       }
     ]
   },
@@ -8600,6 +10443,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:51+00:00",
+        "price": 23.0,
+        "reference": null,
+        "source": "https://stumptowncoffee.com/products/evergreen.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 23.0,
         "reference": null,
         "source": "https://stumptowncoffee.com/products/evergreen.js"
@@ -8626,6 +10475,12 @@ const products = [
         "price": 19.0,
         "reference": null,
         "source": "https://stumptowncoffee.com/products/hair-bender.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 19.0,
+        "reference": null,
+        "source": "https://stumptowncoffee.com/products/hair-bender.js"
       }
     ]
   },
@@ -8646,6 +10501,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:51+00:00",
+        "price": 26.0,
+        "reference": null,
+        "source": "https://sightglasscoffee.com/products/women-of-coffee-colombia.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 26.0,
         "reference": null,
         "source": "https://sightglasscoffee.com/products/women-of-coffee-colombia.js"
@@ -8672,6 +10533,12 @@ const products = [
         "price": 22.0,
         "reference": null,
         "source": "https://sightglasscoffee.com/products/blueboon-organic-blend.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 22.0,
+        "reference": null,
+        "source": "https://sightglasscoffee.com/products/blueboon-organic-blend.js"
       }
     ]
   },
@@ -8692,6 +10559,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:51+00:00",
+        "price": 19.5,
+        "reference": 19.5,
+        "source": "https://equatorcoffees.com/products/jaguar-espresso.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 19.5,
         "reference": 19.5,
         "source": "https://equatorcoffees.com/products/jaguar-espresso.js"
@@ -8718,6 +10591,12 @@ const products = [
         "price": 53.25,
         "reference": 56.0,
         "source": "https://equatorcoffees.com/products/espresso-lovers-bundle.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 53.25,
+        "reference": 56.0,
+        "source": "https://equatorcoffees.com/products/espresso-lovers-bundle.js"
       }
     ]
   },
@@ -8738,6 +10617,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://partnerscoffee.com/products/flatiron.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 20.0,
         "reference": null,
         "source": "https://partnerscoffee.com/products/flatiron.js"
@@ -8764,6 +10649,12 @@ const products = [
         "price": 20.0,
         "reference": null,
         "source": "https://partnerscoffee.com/products/manhattan.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://partnerscoffee.com/products/manhattan.js"
       }
     ]
   },
@@ -8784,6 +10675,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:51+00:00",
+        "price": 19.99,
+        "reference": null,
+        "source": "https://deathwishcoffee.com/products/death-wish-coffee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 19.99,
         "reference": null,
         "source": "https://deathwishcoffee.com/products/death-wish-coffee.js"
@@ -8810,6 +10707,12 @@ const products = [
         "price": 19.99,
         "reference": null,
         "source": "https://deathwishcoffee.com/products/power-surge-coffee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 19.99,
+        "reference": null,
+        "source": "https://deathwishcoffee.com/products/power-surge-coffee.js"
       }
     ]
   },
@@ -8833,6 +10736,12 @@ const products = [
         "price": 19.6,
         "reference": 28.0,
         "source": "https://www.rarebeauty.com/products/positive-light-liquid-luminizer-1.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 22.4,
+        "reference": 28.0,
+        "source": "https://www.rarebeauty.com/products/positive-light-liquid-luminizer-1.js"
       }
     ]
   },
@@ -8853,6 +10762,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:51+00:00",
+        "price": 20.0,
+        "reference": 25.0,
+        "source": "https://www.rarebeauty.com/products/soft-pinch-liquid-blush.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 20.0,
         "reference": 25.0,
         "source": "https://www.rarebeauty.com/products/soft-pinch-liquid-blush.js"
@@ -8879,6 +10794,12 @@ const products = [
         "price": 24.5,
         "reference": 35.0,
         "source": "https://fentybeauty.com/products/allover-body-mist-green-raspberry.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 24.5,
+        "reference": 35.0,
+        "source": "https://fentybeauty.com/products/allover-body-mist-green-raspberry.js"
       }
     ]
   },
@@ -8899,6 +10820,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 68.0,
+        "reference": 98.0,
+        "source": "https://fentybeauty.com/products/big-hydration-bundle-milky-slushie-lip-mask.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 68.0,
         "reference": 98.0,
         "source": "https://fentybeauty.com/products/big-hydration-bundle-milky-slushie-lip-mask.js"
@@ -8925,6 +10852,12 @@ const products = [
         "price": 48.0,
         "reference": null,
         "source": "https://iliabeauty.com/products/super-serum-skin-tint-spf-40-tinted-moisturizer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 48.0,
+        "reference": null,
+        "source": "https://iliabeauty.com/products/super-serum-skin-tint-spf-40-tinted-moisturizer.js"
       }
     ]
   },
@@ -8945,6 +10878,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 29.0,
+        "reference": null,
+        "source": "https://iliabeauty.com/products/limitless-lash-lengthening-mascara.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 29.0,
         "reference": null,
         "source": "https://iliabeauty.com/products/limitless-lash-lengthening-mascara.js"
@@ -8971,6 +10910,12 @@ const products = [
         "price": 32.0,
         "reference": null,
         "source": "https://kosas.com/products/revealer-concealer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 32.0,
+        "reference": null,
+        "source": "https://kosas.com/products/revealer-concealer.js"
       }
     ]
   },
@@ -8991,6 +10936,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 32.0,
+        "reference": null,
+        "source": "https://kosas.com/products/revealer-extra-bright.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 32.0,
         "reference": null,
         "source": "https://kosas.com/products/revealer-extra-bright.js"
@@ -9017,6 +10968,12 @@ const products = [
         "price": 38.0,
         "reference": null,
         "source": "https://saiehello.com/products/slip-tint-tinted-moisturizer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://saiehello.com/products/slip-tint-tinted-moisturizer.js"
       }
     ]
   },
@@ -9037,6 +10994,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 30.0,
+        "reference": null,
+        "source": "https://saiehello.com/products/glowy-super-gel-luminizer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 30.0,
         "reference": null,
         "source": "https://saiehello.com/products/glowy-super-gel-luminizer.js"
@@ -9063,6 +11026,12 @@ const products = [
         "price": 38.0,
         "reference": null,
         "source": "https://www.meritbeauty.com/products/the-minimalist.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://www.meritbeauty.com/products/the-minimalist.js"
       }
     ]
   },
@@ -9083,6 +11052,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 30.0,
+        "reference": null,
+        "source": "https://www.meritbeauty.com/products/flush-balm.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 30.0,
         "reference": null,
         "source": "https://www.meritbeauty.com/products/flush-balm.js"
@@ -9109,6 +11084,12 @@ const products = [
         "price": 9.0,
         "reference": null,
         "source": "https://colourpop.com/products/power-trip-creme-gel-liner.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 9.0,
+        "reference": null,
+        "source": "https://colourpop.com/products/power-trip-creme-gel-liner.js"
       }
     ]
   },
@@ -9129,6 +11110,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 10.0,
+        "reference": null,
+        "source": "https://colourpop.com/products/strawberry-milk-fresh-kiss-glossy-balm.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 10.0,
         "reference": null,
         "source": "https://colourpop.com/products/strawberry-milk-fresh-kiss-glossy-balm.js"
@@ -9155,6 +11142,12 @@ const products = [
         "price": 20.0,
         "reference": null,
         "source": "https://beautyblender.com/products/beautyblender-original.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://beautyblender.com/products/beautyblender-original.js"
       }
     ]
   },
@@ -9175,6 +11168,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 22.0,
+        "reference": null,
+        "source": "https://beautyblender.com/products/besties-glitter-blend-cleanse-starter-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 22.0,
         "reference": null,
         "source": "https://beautyblender.com/products/besties-glitter-blend-cleanse-starter-set.js"
@@ -9201,6 +11200,12 @@ const products = [
         "price": 28.0,
         "reference": null,
         "source": "https://tartecosmetics.com/products/tartelette-tubing-mascara.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 28.0,
+        "reference": null,
+        "source": "https://tartecosmetics.com/products/tartelette-tubing-mascara.js"
       }
     ]
   },
@@ -9221,6 +11226,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 32.0,
+        "reference": null,
+        "source": "https://tartecosmetics.com/products/cc-undereye-corrector.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 32.0,
         "reference": null,
         "source": "https://tartecosmetics.com/products/cc-undereye-corrector.js"
@@ -9247,6 +11258,12 @@ const products = [
         "price": 49.0,
         "reference": null,
         "source": "https://summerfridays.com/products/jet-lag-mask.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 49.0,
+        "reference": null,
+        "source": "https://summerfridays.com/products/jet-lag-mask.js"
       }
     ]
   },
@@ -9267,6 +11284,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 22.0,
+        "reference": null,
+        "source": "https://summerfridays.com/products/flushed-lip-stain-almond.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 22.0,
         "reference": null,
         "source": "https://summerfridays.com/products/flushed-lip-stain-almond.js"
@@ -9293,6 +11316,12 @@ const products = [
         "price": 34.2,
         "reference": 38.0,
         "source": "https://www.glowrecipe.com/products/glow-recipe-x-buldak-glass-balm-lip-duo.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 34.2,
+        "reference": 38.0,
+        "source": "https://www.glowrecipe.com/products/glow-recipe-x-buldak-glass-balm-lip-duo.js"
       }
     ]
   },
@@ -9313,6 +11342,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 36.0,
+        "reference": null,
+        "source": "https://www.glowrecipe.com/products/watermelon-glow-niacinamide-dew-drops.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 36.0,
         "reference": null,
         "source": "https://www.glowrecipe.com/products/watermelon-glow-niacinamide-dew-drops.js"
@@ -9339,6 +11374,12 @@ const products = [
         "price": 59.0,
         "reference": null,
         "source": "https://www.peachandlily.com/products/advanced-rebound-bioglow-zombie-cream.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 59.0,
+        "reference": null,
+        "source": "https://www.peachandlily.com/products/advanced-rebound-bioglow-zombie-cream.js"
       }
     ]
   },
@@ -9359,6 +11400,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:52+00:00",
+        "price": 19.0,
+        "reference": null,
+        "source": "https://www.peachandlily.com/products/glass-skin-refining-serum.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 19.0,
         "reference": null,
         "source": "https://www.peachandlily.com/products/glass-skin-refining-serum.js"
@@ -9408,6 +11455,12 @@ const products = [
         "price": 17.0,
         "reference": 17.0,
         "source": "https://naturium.com/products/the-glow-getter-multi-oil-hydrating-body-wash.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 17.0,
+        "reference": 17.0,
+        "source": "https://naturium.com/products/the-glow-getter-multi-oil-hydrating-body-wash.js"
       }
     ]
   },
@@ -9428,6 +11481,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 28.5,
+        "reference": 38.0,
+        "source": "https://www.cocokind.com/products/jumbo-ceramide-barrier-serum.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 28.5,
         "reference": 38.0,
         "source": "https://www.cocokind.com/products/jumbo-ceramide-barrier-serum.js"
@@ -9454,6 +11513,12 @@ const products = [
         "price": 27.0,
         "reference": 36.0,
         "source": "https://www.cocokind.com/products/jumbo-electrolyte-water-cream.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 27.0,
+        "reference": 36.0,
+        "source": "https://www.cocokind.com/products/jumbo-electrolyte-water-cream.js"
       }
     ]
   },
@@ -9477,6 +11542,12 @@ const products = [
         "price": 170.0,
         "reference": 200.0,
         "source": "https://www.beardbrand.com/products/custom-mens-cologne-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 170.0,
+        "reference": 200.0,
+        "source": "https://www.beardbrand.com/products/custom-mens-cologne-set.js"
       }
     ]
   },
@@ -9497,6 +11568,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:53:41+00:00",
+        "price": 122.0,
+        "reference": 166.0,
+        "source": "https://www.beardbrand.com/products/beard-oil-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 122.0,
         "reference": 166.0,
         "source": "https://www.beardbrand.com/products/beard-oil-set.js"
@@ -9546,6 +11623,12 @@ const products = [
         "price": 9.95,
         "reference": null,
         "source": "https://getbevel.com/products/body-wash.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 9.95,
+        "reference": null,
+        "source": "https://getbevel.com/products/body-wash.js"
       }
     ]
   },
@@ -9566,6 +11649,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 9.0,
+        "reference": null,
+        "source": "https://dukecannon.com/products/big-ass-brick-of-soap-r-midnight-swim.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 9.0,
         "reference": null,
         "source": "https://dukecannon.com/products/big-ass-brick-of-soap-r-midnight-swim.js"
@@ -9592,6 +11681,12 @@ const products = [
         "price": 9.0,
         "reference": null,
         "source": "https://dukecannon.com/products/thick-r-body-wash-bourbon.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 9.0,
+        "reference": null,
+        "source": "https://dukecannon.com/products/thick-r-body-wash-bourbon.js"
       }
     ]
   },
@@ -9612,6 +11707,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 14.0,
+        "reference": null,
+        "source": "https://www.oarsandalps.com/products/aluminum-free-deodorant-ocean.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 14.0,
         "reference": null,
         "source": "https://www.oarsandalps.com/products/aluminum-free-deodorant-ocean.js"
@@ -9638,6 +11739,12 @@ const products = [
         "price": 27.0,
         "reference": null,
         "source": "https://www.oarsandalps.com/products/sulfate-free-shampoo-conditioner.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 27.0,
+        "reference": null,
+        "source": "https://www.oarsandalps.com/products/sulfate-free-shampoo-conditioner.js"
       }
     ]
   },
@@ -9658,6 +11765,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 9.49,
+        "reference": null,
+        "source": "https://www.everymanjack.com/products/body-wash.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 9.49,
         "reference": null,
         "source": "https://www.everymanjack.com/products/body-wash.js"
@@ -9684,6 +11797,12 @@ const products = [
         "price": 49.99,
         "reference": 54.99,
         "source": "https://www.everymanjack.com/products/harry-potter-body-wash-collectors-box.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 49.99,
+        "reference": 54.99,
+        "source": "https://www.everymanjack.com/products/harry-potter-body-wash-collectors-box.js"
       }
     ]
   },
@@ -9704,6 +11823,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://www.saltandstone.com/products/natural-deodorant.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 20.0,
         "reference": null,
         "source": "https://www.saltandstone.com/products/natural-deodorant.js"
@@ -9730,6 +11855,12 @@ const products = [
         "price": 36.0,
         "reference": null,
         "source": "https://www.saltandstone.com/products/body-wash.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 36.0,
+        "reference": null,
+        "source": "https://www.saltandstone.com/products/body-wash.js"
       }
     ]
   },
@@ -9750,6 +11881,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 35.0,
+        "reference": null,
+        "source": "https://theouai.com/products/instant-ouai-cation-kit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 35.0,
         "reference": null,
         "source": "https://theouai.com/products/instant-ouai-cation-kit.js"
@@ -9776,6 +11913,12 @@ const products = [
         "price": 92.0,
         "reference": 112.0,
         "source": "https://theouai.com/products/vacay-is-only-a-spray-a-ouai-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 92.0,
+        "reference": 112.0,
+        "source": "https://theouai.com/products/vacay-is-only-a-spray-a-ouai-set.js"
       }
     ]
   },
@@ -9796,6 +11939,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 49.0,
+        "reference": null,
+        "source": "https://patternbeauty.com/products/palo-santo-leave-in-conditioner.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 49.0,
         "reference": null,
         "source": "https://patternbeauty.com/products/palo-santo-leave-in-conditioner.js"
@@ -9822,6 +11971,12 @@ const products = [
         "price": 189.0,
         "reference": null,
         "source": "https://patternbeauty.com/products/hair-dryer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 189.0,
+        "reference": null,
+        "source": "https://patternbeauty.com/products/hair-dryer.js"
       }
     ]
   },
@@ -9842,6 +11997,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 68.0,
+        "reference": null,
+        "source": "https://www.gorjana.com/products/shimmer-hand-chain.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 68.0,
         "reference": null,
         "source": "https://www.gorjana.com/products/shimmer-hand-chain.js"
@@ -9868,6 +12029,12 @@ const products = [
         "price": 57.0,
         "reference": null,
         "source": "https://www.gorjana.com/products/roxie-trio-bracelet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 57.0,
+        "reference": null,
+        "source": "https://www.gorjana.com/products/roxie-trio-bracelet.js"
       }
     ]
   },
@@ -9888,6 +12055,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 95.0,
+        "reference": null,
+        "source": "https://www.maisonmiru.com/products/classic-huggie-hoops-11mm.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 95.0,
         "reference": null,
         "source": "https://www.maisonmiru.com/products/classic-huggie-hoops-11mm.js"
@@ -9914,6 +12087,12 @@ const products = [
         "price": 80.0,
         "reference": null,
         "source": "https://www.maisonmiru.com/products/celestial-crystal-solitaire-nap-earrings-3mm.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 80.0,
+        "reference": null,
+        "source": "https://www.maisonmiru.com/products/celestial-crystal-solitaire-nap-earrings-3mm.js"
       }
     ]
   },
@@ -9934,6 +12113,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 78.0,
+        "reference": null,
+        "source": "https://www.baublebar.com/products/nina-semi-precious-necklace-multicolored.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 78.0,
         "reference": null,
         "source": "https://www.baublebar.com/products/nina-semi-precious-necklace-multicolored.js"
@@ -9960,6 +12145,12 @@ const products = [
         "price": 64.0,
         "reference": null,
         "source": "https://www.baublebar.com/products/fallon-14k-gold-bezel-earrings.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 64.0,
+        "reference": null,
+        "source": "https://www.baublebar.com/products/fallon-14k-gold-bezel-earrings.js"
       }
     ]
   },
@@ -9980,6 +12171,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 43.0,
+        "reference": null,
+        "source": "https://www.tower28beauty.com/products/sos-recovery-cream-duo.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 43.0,
         "reference": null,
         "source": "https://www.tower28beauty.com/products/sos-recovery-cream-duo.js"
@@ -10006,6 +12203,12 @@ const products = [
         "price": 28.0,
         "reference": null,
         "source": "https://www.tower28beauty.com/products/sos-daily-facial-rescue-spray.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 28.0,
+        "reference": null,
+        "source": "https://www.tower28beauty.com/products/sos-daily-facial-rescue-spray.js"
       }
     ]
   },
@@ -10026,6 +12229,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://www.jonesroadbeauty.com/products/foundation-stick.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 38.0,
         "reference": null,
         "source": "https://www.jonesroadbeauty.com/products/foundation-stick.js"
@@ -10052,6 +12261,12 @@ const products = [
         "price": 38.0,
         "reference": null,
         "source": "https://www.jonesroadbeauty.com/products/miracle-balm.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://www.jonesroadbeauty.com/products/miracle-balm.js"
       }
     ]
   },
@@ -10072,6 +12287,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 26.0,
+        "reference": null,
+        "source": "https://lawlessbeauty.com/products/forget-the-filler.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 26.0,
         "reference": null,
         "source": "https://lawlessbeauty.com/products/forget-the-filler.js"
@@ -10098,6 +12319,12 @@ const products = [
         "price": 22.0,
         "reference": null,
         "source": "https://lawlessbeauty.com/products/lip-plumping-mask.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 22.0,
+        "reference": null,
+        "source": "https://lawlessbeauty.com/products/lip-plumping-mask.js"
       }
     ]
   },
@@ -10118,6 +12345,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:54+00:00",
+        "price": 22.49,
+        "reference": 29.99,
+        "source": "https://nomatic.com/products/packing-cubes.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 22.49,
         "reference": 29.99,
         "source": "https://nomatic.com/products/packing-cubes.js"
@@ -10144,6 +12377,12 @@ const products = [
         "price": 63.99,
         "reference": 79.99,
         "source": "https://nomatic.com/products/nomatic-toiletry-bag.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 63.99,
+        "reference": 79.99,
+        "source": "https://nomatic.com/products/nomatic-toiletry-bag.js"
       }
     ]
   },
@@ -10164,6 +12403,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 219.0,
+        "reference": null,
+        "source": "https://aersf.com/products/city-pack-pro-2-24l.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 219.0,
         "reference": null,
         "source": "https://aersf.com/products/city-pack-pro-2-24l.js"
@@ -10190,6 +12435,12 @@ const products = [
         "price": 259.0,
         "reference": null,
         "source": "https://aersf.com/products/travel-pack-4-35l.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 259.0,
+        "reference": null,
+        "source": "https://aersf.com/products/travel-pack-4-35l.js"
       }
     ]
   },
@@ -10210,6 +12461,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:54+00:00",
+        "price": 295.0,
+        "reference": null,
+        "source": "https://goruck.com/products/rucker.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 295.0,
         "reference": null,
         "source": "https://goruck.com/products/rucker.js"
@@ -10236,6 +12493,12 @@ const products = [
         "price": 79.0,
         "reference": null,
         "source": "https://goruck.com/products/ruck-plates.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 79.0,
+        "reference": null,
+        "source": "https://goruck.com/products/ruck-plates.js"
       }
     ]
   },
@@ -10256,6 +12519,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:54+00:00",
+        "price": 195.3,
+        "reference": 279.0,
+        "source": "https://matadorequipment.com/products/35l-global-travel-pack-juniper.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 195.3,
         "reference": 279.0,
         "source": "https://matadorequipment.com/products/35l-global-travel-pack-juniper.js"
@@ -10282,6 +12551,12 @@ const products = [
         "price": 139.3,
         "reference": 199.0,
         "source": "https://matadorequipment.com/products/24l-adventure-pack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 139.3,
+        "reference": 199.0,
+        "source": "https://matadorequipment.com/products/24l-adventure-pack.js"
       }
     ]
   },
@@ -10302,6 +12577,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:54+00:00",
+        "price": 44.0,
+        "reference": 55.0,
+        "source": "https://alpakagear.com/products/elements-tech-case-mini.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 44.0,
         "reference": 55.0,
         "source": "https://alpakagear.com/products/elements-tech-case-mini.js"
@@ -10328,6 +12609,12 @@ const products = [
         "price": 141.75,
         "reference": 189.0,
         "source": "https://alpakagear.com/products/elements-backpack-pro.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 141.75,
+        "reference": 189.0,
+        "source": "https://alpakagear.com/products/elements-backpack-pro.js"
       }
     ]
   },
@@ -10348,6 +12635,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:54+00:00",
+        "price": 465.0,
+        "reference": null,
+        "source": "https://missionworkshop.com/products/khyte-laptop-messenger-bag.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 465.0,
         "reference": null,
         "source": "https://missionworkshop.com/products/khyte-laptop-messenger-bag.js"
@@ -10374,6 +12667,12 @@ const products = [
         "price": 236.0,
         "reference": 295.0,
         "source": "https://missionworkshop.com/products/mission-jean.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 236.0,
+        "reference": 295.0,
+        "source": "https://missionworkshop.com/products/mission-jean.js"
       }
     ]
   },
@@ -10394,6 +12693,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:55+00:00",
+        "price": 55.99,
+        "reference": 79.99,
+        "source": "https://nativeunion.com/products/desk-laptop-stand.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 55.99,
         "reference": 79.99,
         "source": "https://nativeunion.com/products/desk-laptop-stand.js"
@@ -10420,6 +12725,12 @@ const products = [
         "price": 97.99,
         "reference": 139.99,
         "source": "https://nativeunion.com/products/rise-3-in-1-magnetic-wireless-charger.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 97.99,
+        "reference": 139.99,
+        "source": "https://nativeunion.com/products/rise-3-in-1-magnetic-wireless-charger.js"
       }
     ]
   },
@@ -10440,6 +12751,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:55+00:00",
+        "price": 25.99,
+        "reference": 34.99,
+        "source": "https://twelvesouth.com/products/airfly.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 25.99,
         "reference": 34.99,
         "source": "https://twelvesouth.com/products/airfly.js"
@@ -10466,6 +12783,12 @@ const products = [
         "price": 34.99,
         "reference": 39.99,
         "source": "https://twelvesouth.com/products/powerbug.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 34.99,
+        "reference": 39.99,
+        "source": "https://twelvesouth.com/products/powerbug.js"
       }
     ]
   },
@@ -10486,6 +12809,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:55+00:00",
+        "price": 89.99,
+        "reference": 89.99,
+        "source": "https://keychron.com/products/keychron-nape-pro-wireless-trackball-mouse.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 89.99,
         "reference": 89.99,
         "source": "https://keychron.com/products/keychron-nape-pro-wireless-trackball-mouse.js"
@@ -10512,6 +12841,12 @@ const products = [
         "price": 39.99,
         "reference": 49.99,
         "source": "https://keychron.com/products/keychron-m6-wireless-mouse.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 39.99,
+        "reference": 49.99,
+        "source": "https://keychron.com/products/keychron-m6-wireless-mouse.js"
       }
     ]
   },
@@ -10532,6 +12867,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:55+00:00",
+        "price": 20.99,
+        "reference": 29.99,
+        "source": "https://satechi.net/products/m1-wireless-mouse.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 20.99,
         "reference": 29.99,
         "source": "https://satechi.net/products/m1-wireless-mouse.js"
@@ -10558,6 +12899,12 @@ const products = [
         "price": 62.99,
         "reference": 89.99,
         "source": "https://satechi.net/products/type-c-multi-port-adapter-with-ethernet-v2.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 62.99,
+        "reference": 89.99,
+        "source": "https://satechi.net/products/type-c-multi-port-adapter-with-ethernet-v2.js"
       }
     ]
   },
@@ -10578,6 +12925,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:55+00:00",
+        "price": 41.99,
+        "reference": 59.99,
+        "source": "https://spigen.com/products/iphone-17-series-case-classic-ls-magfit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 41.99,
         "reference": 59.99,
         "source": "https://spigen.com/products/iphone-17-series-case-classic-ls-magfit.js"
@@ -10604,6 +12957,12 @@ const products = [
         "price": 38.49,
         "reference": 54.99,
         "source": "https://spigen.com/products/iphone-16-series-case-ultra-hybrid-t-magfit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 38.49,
+        "reference": 54.99,
+        "source": "https://spigen.com/products/iphone-16-series-case-ultra-hybrid-t-magfit.js"
       }
     ]
   },
@@ -10624,6 +12983,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:56+00:00",
+        "price": 209.99,
+        "reference": null,
+        "source": "https://skullcandy.com/products/crusher-720-headphones.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 209.99,
         "reference": null,
         "source": "https://skullcandy.com/products/crusher-720-headphones.js"
@@ -10650,6 +13015,12 @@ const products = [
         "price": 119.99,
         "reference": 239.99,
         "source": "https://skullcandy.com/products/crusher-anc-2-sensory-bass-headphones-with-active-noise-canceling.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 119.99,
+        "reference": 239.99,
+        "source": "https://skullcandy.com/products/crusher-anc-2-sensory-bass-headphones-with-active-noise-canceling.js"
       }
     ]
   },
@@ -10670,6 +13041,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:55+00:00",
+        "price": 299.95,
+        "reference": 344.8,
+        "source": "https://bioliteenergy.com/products/campstove-complete-cook-kit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 299.95,
         "reference": 344.8,
         "source": "https://bioliteenergy.com/products/campstove-complete-cook-kit.js"
@@ -10696,6 +13073,12 @@ const products = [
         "price": 199.95,
         "reference": null,
         "source": "https://bioliteenergy.com/products/campstove-2-plus.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 199.95,
+        "reference": null,
+        "source": "https://bioliteenergy.com/products/campstove-2-plus.js"
       }
     ]
   },
@@ -10719,6 +13102,12 @@ const products = [
         "price": 139.95,
         "reference": null,
         "source": "https://snowpeak.com/products/ti-aurora-bottle.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 139.95,
+        "reference": null,
+        "source": "https://snowpeak.com/products/ti-aurora-bottle.js"
       }
     ]
   },
@@ -10739,6 +13128,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:56+00:00",
+        "price": 707.95,
+        "reference": null,
+        "source": "https://snowpeak.com/products/alpha-breeze-tent-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 707.95,
         "reference": null,
         "source": "https://snowpeak.com/products/alpha-breeze-tent-set.js"
@@ -10788,6 +13183,12 @@ const products = [
         "price": 259.95,
         "reference": null,
         "source": "https://nemoequipment.com/products/tensor-extreme-ultralight-sleeping-pad.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 259.95,
+        "reference": null,
+        "source": "https://nemoequipment.com/products/tensor-extreme-ultralight-sleeping-pad.js"
       }
     ]
   },
@@ -10808,6 +13209,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:55+00:00",
+        "price": 30.0,
+        "reference": null,
+        "source": "https://stanley1913.com/products/flowstate-spring-bottle-20-oz.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 30.0,
         "reference": null,
         "source": "https://stanley1913.com/products/flowstate-spring-bottle-20-oz.js"
@@ -10834,6 +13241,12 @@ const products = [
         "price": 33.75,
         "reference": 45.0,
         "source": "https://stanley1913.com/products/quencher-protour-flipstraw-tumbler.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 33.75,
+        "reference": 45.0,
+        "source": "https://stanley1913.com/products/quencher-protour-flipstraw-tumbler.js"
       }
     ]
   },
@@ -10854,6 +13267,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:53:42+00:00",
+        "price": 7.77,
+        "reference": 11.95,
+        "source": "https://kleankanteen.com/products/sport-cap.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 7.77,
         "reference": 11.95,
         "source": "https://kleankanteen.com/products/sport-cap.js"
@@ -10880,6 +13299,12 @@ const products = [
         "price": 16.46,
         "reference": 21.95,
         "source": "https://kleankanteen.com/products/water-bottle-classic-27-oz.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 16.46,
+        "reference": 21.95,
+        "source": "https://kleankanteen.com/products/water-bottle-classic-27-oz.js"
       }
     ]
   },
@@ -10900,6 +13325,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:53:42+00:00",
+        "price": 30.0,
+        "reference": null,
+        "source": "https://miir.com/products/flip-traveler.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 30.0,
         "reference": null,
         "source": "https://miir.com/products/flip-traveler.js"
@@ -10926,6 +13357,12 @@ const products = [
         "price": 32.0,
         "reference": null,
         "source": "https://miir.com/products/wide-mouth.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 32.0,
+        "reference": null,
+        "source": "https://miir.com/products/wide-mouth.js"
       }
     ]
   },
@@ -10946,6 +13383,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:56+00:00",
+        "price": 220.5,
+        "reference": 315.0,
+        "source": "https://gossamergear.com/products/mariposa-60-lightweight-backpack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 220.5,
         "reference": 315.0,
         "source": "https://gossamergear.com/products/mariposa-60-lightweight-backpack.js"
@@ -10972,6 +13415,12 @@ const products = [
         "price": 178.75,
         "reference": 275.0,
         "source": "https://gossamergear.com/products/gorilla-50.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 178.75,
+        "reference": 275.0,
+        "source": "https://gossamergear.com/products/gorilla-50.js"
       }
     ]
   },
@@ -10992,6 +13441,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:55+00:00",
+        "price": 749.0,
+        "reference": null,
+        "source": "https://zpacks.com/products/duplex-tent.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 749.0,
         "reference": null,
         "source": "https://zpacks.com/products/duplex-tent.js"
@@ -11018,6 +13473,12 @@ const products = [
         "price": 399.0,
         "reference": null,
         "source": "https://zpacks.com/products/arc-haul-ultra-60l-backpack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 399.0,
+        "reference": null,
+        "source": "https://zpacks.com/products/arc-haul-ultra-60l-backpack.js"
       }
     ]
   },
@@ -11038,6 +13499,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:53:42+00:00",
+        "price": 69.0,
+        "reference": 99.0,
+        "source": "https://explorethousand.com/products/bike-helmet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 69.0,
         "reference": 99.0,
         "source": "https://explorethousand.com/products/bike-helmet.js"
@@ -11064,6 +13531,12 @@ const products = [
         "price": 104.0,
         "reference": 149.95,
         "source": "https://explorethousand.com/products/mips-helmet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 104.0,
+        "reference": 149.95,
+        "source": "https://explorethousand.com/products/mips-helmet.js"
       }
     ]
   },
@@ -11084,6 +13557,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:55+00:00",
+        "price": 75.0,
+        "reference": null,
+        "source": "https://luminaid.com/products/solar-string-light.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 75.0,
         "reference": null,
         "source": "https://luminaid.com/products/solar-string-light.js"
@@ -11110,6 +13589,12 @@ const products = [
         "price": 35.0,
         "reference": 33.0,
         "source": "https://luminaid.com/products/packlite-nova-usb.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 35.0,
+        "reference": 33.0,
+        "source": "https://luminaid.com/products/packlite-nova-usb.js"
       }
     ]
   },
@@ -11130,6 +13615,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:58+00:00",
+        "price": 48.75,
+        "reference": 65.0,
+        "source": "https://cotopaxi.com/products/taal-convertible-tote-del-dia.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 48.75,
         "reference": 65.0,
         "source": "https://cotopaxi.com/products/taal-convertible-tote-del-dia.js"
@@ -11156,6 +13647,12 @@ const products = [
         "price": 59.5,
         "reference": 85.0,
         "source": "https://cotopaxi.com/products/teca-half-zip-windbreaker-womens.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 59.5,
+        "reference": 85.0,
+        "source": "https://cotopaxi.com/products/teca-half-zip-windbreaker-womens.js"
       }
     ]
   },
@@ -11176,6 +13673,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:55+00:00",
+        "price": 99.95,
+        "reference": null,
+        "source": "https://leatherman.com/products/skeletool-cx.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 99.95,
         "reference": null,
         "source": "https://leatherman.com/products/skeletool-cx.js"
@@ -11202,6 +13705,12 @@ const products = [
         "price": 129.95,
         "reference": null,
         "source": "https://leatherman.com/products/wave.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 129.95,
+        "reference": null,
+        "source": "https://leatherman.com/products/wave.js"
       }
     ]
   },
@@ -11222,6 +13731,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:56+00:00",
+        "price": 48.67,
+        "reference": 64.9,
+        "source": "https://orbitkey.com/products/key-organiser-pro.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 48.67,
         "reference": 64.9,
         "source": "https://orbitkey.com/products/key-organiser-pro.js"
@@ -11248,6 +13763,12 @@ const products = [
         "price": 18.67,
         "reference": 24.9,
         "source": "https://orbitkey.com/products/clip-on-glasses-pouch.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 18.67,
+        "reference": 24.9,
+        "source": "https://orbitkey.com/products/clip-on-glasses-pouch.js"
       }
     ]
   },
@@ -11268,6 +13789,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:54:17+00:00",
+        "price": 63.0,
+        "reference": null,
+        "source": "https://www.heathceramics.com/products/large-mug-1.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 63.0,
         "reference": null,
         "source": "https://www.heathceramics.com/products/large-mug-1.js"
@@ -11294,6 +13821,12 @@ const products = [
         "price": 68.0,
         "reference": null,
         "source": "https://www.heathceramics.com/products/coupe-dinner-bowl-1.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 68.0,
+        "reference": null,
+        "source": "https://www.heathceramics.com/products/coupe-dinner-bowl-1.js"
       }
     ]
   },
@@ -11314,6 +13847,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:54:17+00:00",
+        "price": 9.99,
+        "reference": null,
+        "source": "https://us.hismileteeth.com/products/id-stain-mouthwash.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 9.99,
         "reference": null,
         "source": "https://us.hismileteeth.com/products/id-stain-mouthwash.js"
@@ -11340,6 +13879,12 @@ const products = [
         "price": 59.0,
         "reference": null,
         "source": "https://us.hismileteeth.com/products/electric-toothbrush.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 59.0,
+        "reference": null,
+        "source": "https://us.hismileteeth.com/products/electric-toothbrush.js"
       }
     ]
   },
@@ -11360,6 +13905,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:41+00:00",
+        "price": 29.99,
+        "reference": 34.99,
+        "source": "https://www.trueclassictees.com/products/black-short-sleeve-performance-shirt.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 29.99,
         "reference": 34.99,
         "source": "https://www.trueclassictees.com/products/black-short-sleeve-performance-shirt.js"
@@ -11386,6 +13937,12 @@ const products = [
         "price": 29.99,
         "reference": 34.99,
         "source": "https://www.trueclassictees.com/products/black-active-curved-hem-crew.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 29.99,
+        "reference": 34.99,
+        "source": "https://www.trueclassictees.com/products/black-active-curved-hem-crew.js"
       }
     ]
   },
@@ -11406,6 +13963,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:55:08+00:00",
+        "price": 28.0,
+        "reference": null,
+        "source": "https://littlesleepies.com/products/clementine-the-cat-sleepyhead-lovey.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 28.0,
         "reference": null,
         "source": "https://littlesleepies.com/products/clementine-the-cat-sleepyhead-lovey.js"
@@ -11432,6 +13995,12 @@ const products = [
         "price": 75.0,
         "reference": null,
         "source": "https://littlesleepies.com/products/construction-triple-layer-bamboo-viscose-large-cloud-blanket.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 75.0,
+        "reference": null,
+        "source": "https://littlesleepies.com/products/construction-triple-layer-bamboo-viscose-large-cloud-blanket.js"
       }
     ]
   },
@@ -11455,6 +14024,12 @@ const products = [
         "price": 105.0,
         "reference": 138.0,
         "source": "https://freshcleantees.com/products/all-black-crew-6-pack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 105.0,
+        "reference": 138.0,
+        "source": "https://freshcleantees.com/products/all-black-crew-6-pack.js"
       }
     ]
   },
@@ -11475,6 +14050,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:55:07+00:00",
+        "price": 118.0,
+        "reference": 145.0,
+        "source": "https://freshcleantees.com/products/long-haul-tuff-tee-5-pack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 118.0,
         "reference": 145.0,
         "source": "https://freshcleantees.com/products/long-haul-tuff-tee-5-pack.js"
@@ -11524,6 +14105,12 @@ const products = [
         "price": 23.1,
         "reference": 33.0,
         "source": "https://pfcandleco.com/products/golden-coast-reed-diffuser.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 23.1,
+        "reference": 33.0,
+        "source": "https://pfcandleco.com/products/golden-coast-reed-diffuser.js"
       }
     ]
   },
@@ -11544,6 +14131,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:43+00:00",
+        "price": 115.0,
+        "reference": null,
+        "source": "https://sneakerpolitics.com/products/nike-air-force-1-07-white-white-1.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 115.0,
         "reference": null,
         "source": "https://sneakerpolitics.com/products/nike-air-force-1-07-white-white-1.js"
@@ -11570,6 +14163,12 @@ const products = [
         "price": 49.5,
         "reference": 90.0,
         "source": "https://sneakerpolitics.com/products/nike-dunk-low-retro-panda-gs-white-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 49.5,
+        "reference": 90.0,
+        "source": "https://sneakerpolitics.com/products/nike-dunk-low-retro-panda-gs-white-black.js"
       }
     ]
   },
@@ -11590,6 +14189,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:46+00:00",
+        "price": 183.2,
+        "reference": 229.0,
+        "source": "https://www.stio.com/products/mens-overstory-insulated-snap-shirt.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 183.2,
         "reference": 229.0,
         "source": "https://www.stio.com/products/mens-overstory-insulated-snap-shirt.js"
@@ -11616,6 +14221,12 @@ const products = [
         "price": 90.3,
         "reference": 129.0,
         "source": "https://www.stio.com/products/mens-vescent-hoodie.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 90.3,
+        "reference": 129.0,
+        "source": "https://www.stio.com/products/mens-vescent-hoodie.js"
       }
     ]
   },
@@ -11636,6 +14247,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:46+00:00",
+        "price": 210.0,
+        "reference": 700.0,
+        "source": "https://shopual.com/products/19andreas47-plaid-print-scarf-in-brown-blue.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 210.0,
         "reference": 700.0,
         "source": "https://shopual.com/products/19andreas47-plaid-print-scarf-in-brown-blue.js"
@@ -11662,6 +14279,12 @@ const products = [
         "price": 195.0,
         "reference": 650.0,
         "source": "https://shopual.com/products/3-1-phillip-lim-twisted-satin-midi-dress-in-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 195.0,
+        "reference": 650.0,
+        "source": "https://shopual.com/products/3-1-phillip-lim-twisted-satin-midi-dress-in-black.js"
       }
     ]
   },
@@ -11682,6 +14305,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:45+00:00",
+        "price": 25.2,
+        "reference": 36.0,
+        "source": "https://duckcamp.com/products/mallard-hat-green.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 25.2,
         "reference": 36.0,
         "source": "https://duckcamp.com/products/mallard-hat-green.js"
@@ -11708,6 +14337,12 @@ const products = [
         "price": 44.5,
         "reference": 89.0,
         "source": "https://duckcamp.com/products/mens-lightweight-hunting-shirt-short-sleeve-midland.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 44.5,
+        "reference": 89.0,
+        "source": "https://duckcamp.com/products/mens-lightweight-hunting-shirt-short-sleeve-midland.js"
       }
     ]
   },
@@ -11728,6 +14363,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:51+00:00",
+        "price": 116.0,
+        "reference": null,
+        "source": "https://www.glossier.com/products/glossier-you.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 116.0,
         "reference": null,
         "source": "https://www.glossier.com/products/glossier-you.js"
@@ -11754,6 +14395,12 @@ const products = [
         "price": 16.0,
         "reference": null,
         "source": "https://www.glossier.com/products/balm-dotcom.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 16.0,
+        "reference": null,
+        "source": "https://www.glossier.com/products/balm-dotcom.js"
       }
     ]
   },
@@ -11774,6 +14421,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:53+00:00",
+        "price": 39.95,
+        "reference": 59.0,
+        "source": "https://supply.co/products/the-single-edge-se.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 39.95,
         "reference": 59.0,
         "source": "https://supply.co/products/the-single-edge-se.js"
@@ -11800,6 +14453,12 @@ const products = [
         "price": 19.75,
         "reference": 59.0,
         "source": "https://supply.co/products/trimmer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 19.75,
+        "reference": 59.0,
+        "source": "https://supply.co/products/trimmer.js"
       }
     ]
   },
@@ -11820,6 +14479,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:55:08+00:00",
+        "price": 80.0,
+        "reference": 114.0,
+        "source": "https://obeyclothing.com/products/obey-bigwig-baggy-denim-archive-indigo.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 80.0,
         "reference": 114.0,
         "source": "https://obeyclothing.com/products/obey-bigwig-baggy-denim-archive-indigo.js"
@@ -11846,6 +14511,12 @@ const products = [
         "price": 97.0,
         "reference": 139.0,
         "source": "https://obeyclothing.com/products/obey-cow-pattern-zip-sweater-cow-multi.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 97.0,
+        "reference": 139.0,
+        "source": "https://obeyclothing.com/products/obey-cow-pattern-zip-sweater-cow-multi.js"
       }
     ]
   },
@@ -11866,6 +14537,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:55:07+00:00",
+        "price": 30.0,
+        "reference": null,
+        "source": "https://smithey.com/products/spatula.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 30.0,
         "reference": null,
         "source": "https://smithey.com/products/spatula.js"
@@ -11892,6 +14569,12 @@ const products = [
         "price": 120.0,
         "reference": null,
         "source": "https://smithey.com/products/no-8-cast-iron-chef-skillet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 120.0,
+        "reference": null,
+        "source": "https://smithey.com/products/no-8-cast-iron-chef-skillet.js"
       }
     ]
   },
@@ -11912,6 +14595,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:52:44+00:00",
+        "price": 380.0,
+        "reference": null,
+        "source": "https://hufworldwide.com/products/huf-x-alpha-industries-ma1-bomber-jk90030.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 380.0,
         "reference": null,
         "source": "https://hufworldwide.com/products/huf-x-alpha-industries-ma1-bomber-jk90030.js"
@@ -11938,6 +14627,12 @@ const products = [
         "price": 100.0,
         "reference": null,
         "source": "https://hufworldwide.com/products/huf-x-godzilla-destroyah-skate-deck-ac01398.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 100.0,
+        "reference": null,
+        "source": "https://hufworldwide.com/products/huf-x-godzilla-destroyah-skate-deck-ac01398.js"
       }
     ]
   },
@@ -11958,6 +14653,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:54:48+00:00",
+        "price": 220.0,
+        "reference": 220.0,
+        "source": "https://cncpts.com/products/new-balance-concepts-x-made-in-usa-990v4-pumpernickel-dark-olivine.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 220.0,
         "reference": 220.0,
         "source": "https://cncpts.com/products/new-balance-concepts-x-made-in-usa-990v4-pumpernickel-dark-olivine.js"
@@ -11984,6 +14685,12 @@ const products = [
         "price": 128.0,
         "reference": 160.0,
         "source": "https://cncpts.com/products/new-balance-u2010sgr-linen.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 128.0,
+        "reference": 160.0,
+        "source": "https://cncpts.com/products/new-balance-u2010sgr-linen.js"
       }
     ]
   },
@@ -12004,6 +14711,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:54:48+00:00",
+        "price": 70.0,
+        "reference": null,
+        "source": "https://www.socialstatuspgh.com/products/social-status-x-nike-free-lunch-dunk-chocolate-milk-td-frequent-shopper.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 70.0,
         "reference": null,
         "source": "https://www.socialstatuspgh.com/products/social-status-x-nike-free-lunch-dunk-chocolate-milk-td-frequent-shopper.js"
@@ -12030,6 +14743,12 @@ const products = [
         "price": 200.0,
         "reference": null,
         "source": "https://www.socialstatuspgh.com/products/apb-x-air-jordan-11-low-binary-blue-x-rust-pink.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 200.0,
+        "reference": null,
+        "source": "https://www.socialstatuspgh.com/products/apb-x-air-jordan-11-low-binary-blue-x-rust-pink.js"
       }
     ]
   },
@@ -12050,6 +14769,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:54:49+00:00",
+        "price": 6.5,
+        "reference": 6.5,
+        "source": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 6.5,
         "reference": 6.5,
         "source": "https://hario-usa.com/products/copy-of-paper-filter-for-01-drippers.js"
@@ -12076,6 +14801,12 @@ const products = [
         "price": 35.0,
         "reference": null,
         "source": "https://hario-usa.com/products/v60-coffee-dripper-02-ceramic.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 35.0,
+        "reference": null,
+        "source": "https://hario-usa.com/products/v60-coffee-dripper-02-ceramic.js"
       }
     ]
   },
@@ -12096,6 +14827,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:54:48+00:00",
+        "price": 13.0,
+        "reference": null,
+        "source": "https://kalitausa.com/products/kalita-wave-185-paper-filter-100ct.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 13.0,
         "reference": null,
         "source": "https://kalitausa.com/products/kalita-wave-185-paper-filter-100ct.js"
@@ -12122,6 +14859,12 @@ const products = [
         "price": 12.0,
         "reference": null,
         "source": "https://kalitausa.com/products/kalita-wave-155-filter-100ct.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 12.0,
+        "reference": null,
+        "source": "https://kalitausa.com/products/kalita-wave-155-filter-100ct.js"
       }
     ]
   },
@@ -12142,6 +14885,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:54:49+00:00",
+        "price": 200.0,
+        "reference": null,
+        "source": "https://bdgastore.com/products/x-bodega-xt-4-og.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 200.0,
         "reference": null,
         "source": "https://bdgastore.com/products/x-bodega-xt-4-og.js"
@@ -12168,6 +14917,12 @@ const products = [
         "price": 40.0,
         "reference": null,
         "source": "https://bdgastore.com/products/cold-game-souvenir-t-shirt.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 40.0,
+        "reference": null,
+        "source": "https://bdgastore.com/products/cold-game-souvenir-t-shirt.js"
       }
     ]
   },
@@ -12188,6 +14943,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-29T19:54:48+00:00",
+        "price": 115.0,
+        "reference": null,
+        "source": "https://extrabutterny.com/products/nike-mens-air-force-1-07-shoes-cw2288-111.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 115.0,
         "reference": null,
         "source": "https://extrabutterny.com/products/nike-mens-air-force-1-07-shoes-cw2288-111.js"
@@ -12237,6 +14998,12 @@ const products = [
         "price": 98.0,
         "reference": null,
         "source": "https://naadam.co/products/the-original-sweater-womens.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 98.0,
+        "reference": null,
+        "source": "https://naadam.co/products/the-original-sweater-womens.js"
       }
     ]
   },
@@ -12257,6 +15024,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:55:21+00:00",
+        "price": 89.0,
+        "reference": 298.0,
+        "source": "https://naadam.co/products/cashmere-classic-zip-hoodie.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 89.0,
         "reference": 298.0,
         "source": "https://naadam.co/products/cashmere-classic-zip-hoodie.js"
@@ -12283,6 +15056,12 @@ const products = [
         "price": 148.0,
         "reference": 228.0,
         "source": "https://naadam.co/products/signature-cashmere-straight-leg-pant.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 148.0,
+        "reference": 228.0,
+        "source": "https://naadam.co/products/signature-cashmere-straight-leg-pant.js"
       }
     ]
   },
@@ -12306,6 +15085,12 @@ const products = [
         "price": 169.95,
         "reference": 340.0,
         "source": "https://www.lenox.com/collections/best-sellers/products.json?limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 169.95,
+        "reference": 340.0,
+        "source": "https://www.lenox.com/products/holiday-3-piece-dinner-plate-set-buy-3-get-6.js"
       }
     ]
   },
@@ -12329,6 +15114,12 @@ const products = [
         "price": 43.95,
         "reference": 88.0,
         "source": "https://www.lenox.com/collections/plates/products.json?limit=100"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 43.95,
+        "reference": 88.0,
+        "source": "https://www.lenox.com/products/winter-greetings-10-75-dinner-plate-1.js"
       }
     ]
   },
@@ -12352,6 +15143,12 @@ const products = [
         "price": 25.95,
         "reference": 38.0,
         "source": "https://www.lenox.com/collections/plates/products.json?limit=100"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 25.95,
+        "reference": 38.0,
+        "source": "https://www.lenox.com/products/british-colonial-bamboo-r-dinner-plate.js"
       }
     ]
   },
@@ -12375,6 +15172,12 @@ const products = [
         "price": 79.95,
         "reference": 115.0,
         "source": "https://www.lenox.com/collections/plates/products.json?limit=100"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 79.95,
+        "reference": 115.0,
+        "source": "https://www.lenox.com/products/butterfly-meadow-4-piece-dinner-plate-set.js"
       }
     ]
   },
@@ -12398,6 +15201,12 @@ const products = [
         "price": 90.0,
         "reference": 90.0,
         "source": "https://www.lenox.com/collections/bowls/products.json?limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 90.0,
+        "reference": 90.0,
+        "source": "https://www.lenox.com/products/evergreen-4-piece-soup-cereal-bowls.js"
       }
     ]
   },
@@ -12421,6 +15230,12 @@ const products = [
         "price": 78.95,
         "reference": 113.0,
         "source": "https://www.lenox.com/products.json?limit=250"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 78.95,
+        "reference": 113.0,
+        "source": "https://www.lenox.com/products/studio-1414-scallop-pasta-bowls-set-of-6.js"
       }
     ]
   },
@@ -12467,6 +15282,12 @@ const products = [
         "price": 79.95,
         "reference": 115.0,
         "source": "https://www.lenox.com/collections/butterfly-meadow/products.json?limit=100"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 79.95,
+        "reference": 115.0,
+        "source": "https://www.lenox.com/products/butterfly-meadow-4-piece-pasta-bowl-set.js"
       }
     ]
   },
@@ -12489,6 +15310,12 @@ const products = [
         "date": "2026-11-30T02:59:13+00:00",
         "price": 9.99,
         "reference": null,
+        "source": "https://oldnavy.gap.com/browse/product.do?pid=5373840024009"
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 9.99,
+        "reference": 19.99,
         "source": "https://oldnavy.gap.com/browse/product.do?pid=5373840024009"
       }
     ]
@@ -12513,6 +15340,12 @@ const products = [
         "price": 24.99,
         "reference": null,
         "source": "https://oldnavy.gap.com/browse/product.do?pid=5131580020202"
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 24.99,
+        "reference": 49.99,
+        "source": "https://oldnavy.gap.com/browse/product.do?pid=5131580020202"
       }
     ]
   },
@@ -12535,6 +15368,12 @@ const products = [
         "date": "2026-11-30T02:59:13+00:00",
         "price": 15.99,
         "reference": null,
+        "source": "https://oldnavy.gap.com/browse/product.do?pid=7511382020002"
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 15.99,
+        "reference": 39.99,
         "source": "https://oldnavy.gap.com/browse/product.do?pid=7511382020002"
       }
     ]
@@ -12559,6 +15398,12 @@ const products = [
         "price": 44.95,
         "reference": null,
         "source": "https://www.ae.com/us/en/p/aerie/bralettes/lounge-bras/smoothez-bra-ish-wireless-bralette/2693_3189_133"
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 26.97,
+        "reference": 44.95,
+        "source": "https://www.ae.com/us/en/p/aerie/bralettes/lounge-bras/smoothez-bra-ish-wireless-bralette/2693_3189_133"
       }
     ]
   },
@@ -12582,6 +15427,12 @@ const products = [
         "price": 26.97,
         "reference": null,
         "source": "https://www.ae.com/us/en/p/aerie/bralettes/lounge-bras/smoothez-seamless-bra-ish-wireless-bralette/2693_3784_073"
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 26.97,
+        "reference": 44.95,
+        "source": "https://www.ae.com/us/en/p/aerie/bralettes/lounge-bras/smoothez-seamless-bra-ish-wireless-bralette/2693_3784_073"
       }
     ]
   },
@@ -12604,6 +15455,12 @@ const products = [
         "date": "2026-11-30T02:59:13+00:00",
         "price": 49.95,
         "reference": null,
+        "source": "https://www.ae.com/us/en/p/aerie/bras/lightly-lined-bras/sunnie-full-coverage-lightly-lined-bra/9792_8260_133"
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 29.97,
+        "reference": 49.95,
         "source": "https://www.ae.com/us/en/p/aerie/bras/lightly-lined-bras/sunnie-full-coverage-lightly-lined-bra/9792_8260_133"
       }
     ]
@@ -12766,6 +15623,12 @@ const products = [
         "price": 27.0,
         "reference": null,
         "source": "https://www.gap.com/browse/product.do?pid=5235621420005"
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 27.0,
+        "reference": 69.95,
+        "source": "https://www.gap.com/browse/product.do?pid=5235621420005"
       }
     ]
   },
@@ -12786,6 +15649,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T03:00:38+00:00",
+        "price": 24.95,
+        "reference": null,
+        "source": "https://www.gap.com/browse/product.do?pid=6791720020000"
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
         "price": 24.95,
         "reference": null,
         "source": "https://www.gap.com/browse/product.do?pid=6791720020000"
@@ -12811,6 +15680,12 @@ const products = [
         "date": "2026-11-30T03:00:38+00:00",
         "price": 29.97,
         "reference": null,
+        "source": "https://www.gap.com/browse/product.do?pid=7287870022803"
+      },
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 29.97,
+        "reference": 79.95,
         "source": "https://www.gap.com/browse/product.do?pid=7287870022803"
       }
     ]
@@ -12904,6 +15779,12 @@ const products = [
         "price": 145.0,
         "reference": null,
         "source": "https://us.honeybirdette.com/products/charlotta-contour-cup-sky-blue.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 145.0,
+        "reference": null,
+        "source": "https://us.honeybirdette.com/products/charlotta-contour-cup-sky-blue.js"
       }
     ]
   },
@@ -12924,6 +15805,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:45+00:00",
+        "price": 120.0,
+        "reference": null,
+        "source": "https://us.honeybirdette.com/products/charlotta-suspender-slim-sky-blue.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 120.0,
         "reference": null,
         "source": "https://us.honeybirdette.com/products/charlotta-suspender-slim-sky-blue.js"
@@ -12950,6 +15837,12 @@ const products = [
         "price": 105.0,
         "reference": null,
         "source": "https://us.honeybirdette.com/products/charlotta-sky-blue-brazilian.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 105.0,
+        "reference": null,
+        "source": "https://us.honeybirdette.com/products/charlotta-sky-blue-brazilian.js"
       }
     ]
   },
@@ -12970,6 +15863,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:45+00:00",
+        "price": 22.5,
+        "reference": 45.0,
+        "source": "https://us.princesspolly.com/products/1800-get-a-life-graphic-racer-back-tank-grey-red.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 22.5,
         "reference": 45.0,
         "source": "https://us.princesspolly.com/products/1800-get-a-life-graphic-racer-back-tank-grey-red.js"
@@ -12996,6 +15895,12 @@ const products = [
         "price": 59.0,
         "reference": null,
         "source": "https://us.princesspolly.com/products/62-varsity-long-sleeve-graphic-top-khaki-multi.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 59.0,
+        "reference": null,
+        "source": "https://us.princesspolly.com/products/62-varsity-long-sleeve-graphic-top-khaki-multi.js"
       }
     ]
   },
@@ -13019,6 +15924,12 @@ const products = [
         "price": 13.5,
         "reference": 45.0,
         "source": "https://us.princesspolly.com/products/96-charm-studded-graphic-baby-tee-yellow.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 13.5,
+        "reference": 45.0,
+        "source": "https://us.princesspolly.com/products/96-charm-studded-graphic-baby-tee-yellow.js"
       }
     ]
   },
@@ -13035,7 +15946,14 @@ const products = [
     "currency": "USD",
     "selection": "Retailer product listing; sales rank unverified",
     "selectionSource": "https://www.gymshark.com/products/gymshark-training-legging-2-0-leggings-black-aw25",
-    "history": []
+    "history": [
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 26.6,
+        "reference": 38.0,
+        "source": "https://www.gymshark.com/products/gymshark-training-legging-2-0-leggings-black-aw25"
+      }
+    ]
   },
   {
     "store": "Gymshark",
@@ -13065,7 +15983,14 @@ const products = [
     "currency": "USD",
     "selection": "Retailer product listing; sales rank unverified",
     "selectionSource": "https://www.gymshark.com/products/gymshark-arrival-7-shorts-black-ss22",
-    "history": []
+    "history": [
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 18.2,
+        "reference": 26.0,
+        "source": "https://www.gymshark.com/products/gymshark-arrival-7-shorts-black-ss22"
+      }
+    ]
   },
   {
     "store": "Fashion Nova",
@@ -13080,7 +16005,14 @@ const products = [
     "currency": "USD",
     "selection": "Retailer product listing; sales rank unverified",
     "selectionSource": "https://www.fashionnova.com/products/cornell-slim-jeans?color=khaki",
-    "history": []
+    "history": [
+      {
+        "date": "2026-11-30T18:07:44+00:00",
+        "price": 20.0,
+        "reference": 39.99,
+        "source": "https://www.fashionnova.com/products/cornell-slim-jeans?color=khaki"
+      }
+    ]
   },
   {
     "store": "Fashion Nova",
@@ -13132,6 +16064,12 @@ const products = [
         "price": 19.0,
         "reference": 49.0,
         "source": "https://www.dollskill.com/products/f-is-for-fairies-handkerchief-dress.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 19.0,
+        "reference": 49.0,
+        "source": "https://www.dollskill.com/products/f-is-for-fairies-handkerchief-dress.js"
       }
     ]
   },
@@ -13155,6 +16093,12 @@ const products = [
         "price": 19.0,
         "reference": 19.0,
         "source": "https://www.dollskill.com/products/vamp-thigh-highs.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 19.0,
+        "reference": 19.0,
+        "source": "https://www.dollskill.com/products/vamp-thigh-highs.js"
       }
     ]
   },
@@ -13175,6 +16119,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:45+00:00",
+        "price": 19.0,
+        "reference": 49.0,
+        "source": "https://www.dollskill.com/products/plus-f-is-for-fairies-handkerchief-dress.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 19.0,
         "reference": 49.0,
         "source": "https://www.dollskill.com/products/plus-f-is-for-fairies-handkerchief-dress.js"
@@ -13267,6 +16217,12 @@ const products = [
         "price": 62.0,
         "reference": 89.0,
         "source": "https://us.theoodie.com/products/unicorn-wearable-hooded-blanket.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 62.0,
+        "reference": 89.0,
+        "source": "https://us.theoodie.com/products/unicorn-wearable-hooded-blanket.js"
       }
     ]
   },
@@ -13287,6 +16243,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:59:50+00:00",
+        "price": 55.0,
+        "reference": 79.0,
+        "source": "https://us.theoodie.com/products/avocado-kids-oodie.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 55.0,
         "reference": 79.0,
         "source": "https://us.theoodie.com/products/avocado-kids-oodie.js"
@@ -13313,6 +16275,12 @@ const products = [
         "price": 87.0,
         "reference": 109.0,
         "source": "https://us.theoodie.com/products/pokemon-gengar-oodie.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 87.0,
+        "reference": 109.0,
+        "source": "https://us.theoodie.com/products/pokemon-gengar-oodie.js"
       }
     ]
   },
@@ -13333,6 +16301,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T03:00:29+00:00",
+        "price": 1799.0,
+        "reference": 2570.0,
+        "source": "https://www.winkbeds.com/products/the-luxury-firm-winkbed.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 1799.0,
         "reference": 2570.0,
         "source": "https://www.winkbeds.com/products/the-luxury-firm-winkbed.js"
@@ -13359,6 +16333,12 @@ const products = [
         "price": 1999.0,
         "reference": 2856.0,
         "source": "https://www.winkbeds.com/products/the-ecocloud.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 1999.0,
+        "reference": 2856.0,
+        "source": "https://www.winkbeds.com/products/the-ecocloud.js"
       }
     ]
   },
@@ -13379,6 +16359,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T03:00:29+00:00",
+        "price": 1799.0,
+        "reference": 2570.0,
+        "source": "https://www.winkbeds.com/products/the-gravitylux-medium.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 1799.0,
         "reference": 2570.0,
         "source": "https://www.winkbeds.com/products/the-gravitylux-medium.js"
@@ -13405,6 +16391,12 @@ const products = [
         "price": 49.0,
         "reference": 56.0,
         "source": "https://www.rugsusa.com/products/keyara-spill-proof-washable-rug-stone.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 49.0,
+        "reference": 56.0,
+        "source": "https://www.rugsusa.com/products/keyara-spill-proof-washable-rug-stone.js"
       }
     ]
   },
@@ -13425,6 +16417,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:59:50+00:00",
+        "price": 49.0,
+        "reference": 90.0,
+        "source": "https://www.rugsusa.com/products/perfect-handwoven-juteblend-rug-natural.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 49.0,
         "reference": 90.0,
         "source": "https://www.rugsusa.com/products/perfect-handwoven-juteblend-rug-natural.js"
@@ -13451,6 +16449,12 @@ const products = [
         "price": 34.0,
         "reference": 60.0,
         "source": "https://www.rugsusa.com/products/striped-border-indoor-outdoor-flatweave-rug-light-brown.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 34.0,
+        "reference": 60.0,
+        "source": "https://www.rugsusa.com/products/striped-border-indoor-outdoor-flatweave-rug-light-brown.js"
       }
     ]
   },
@@ -13471,6 +16475,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T03:00:30+00:00",
+        "price": 179.99,
+        "reference": null,
+        "source": "https://olivercabell.com/products/driver-black-pebbled-mens.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 179.99,
         "reference": null,
         "source": "https://olivercabell.com/products/driver-black-pebbled-mens.js"
@@ -13497,6 +16507,12 @@ const products = [
         "price": 199.99,
         "reference": null,
         "source": "https://olivercabell.com/products/low-1-ds-black-black-womens.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 199.99,
+        "reference": null,
+        "source": "https://olivercabell.com/products/low-1-ds-black-black-womens.js"
       }
     ]
   },
@@ -13517,6 +16533,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:59:50+00:00",
+        "price": 49.99,
+        "reference": null,
+        "source": "https://olivercabell.com/products/cameron-cord-bracelet-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 49.99,
         "reference": null,
         "source": "https://olivercabell.com/products/cameron-cord-bracelet-black.js"
@@ -13609,6 +16631,12 @@ const products = [
         "price": 3009.0,
         "reference": 4299.0,
         "source": "https://albanypark.com/products/kova-pillow-modular-3-piece-sofa-plus-ottoman.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 3009.0,
+        "reference": 4299.0,
+        "source": "https://albanypark.com/products/kova-pillow-modular-3-piece-sofa-plus-ottoman.js"
       }
     ]
   },
@@ -13629,6 +16657,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:01+00:00",
+        "price": 678.0,
+        "reference": 969.0,
+        "source": "https://albanypark.com/products/kova-pillow-modular-ottoman.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 678.0,
         "reference": 969.0,
         "source": "https://albanypark.com/products/kova-pillow-modular-ottoman.js"
@@ -13655,6 +16689,12 @@ const products = [
         "price": 4591.0,
         "reference": 6559.0,
         "source": "https://albanypark.com/products/kova-box-modular-6-piece-pit-sectional.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 4591.0,
+        "reference": 6559.0,
+        "source": "https://albanypark.com/products/kova-box-modular-6-piece-pit-sectional.js"
       }
     ]
   },
@@ -13675,6 +16715,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:51+00:00",
+        "price": 22.8,
+        "reference": 38.0,
+        "source": "https://www.juviasplace.com/products/culture-eyeshadow-palette.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 22.8,
         "reference": 38.0,
         "source": "https://www.juviasplace.com/products/culture-eyeshadow-palette.js"
@@ -13701,6 +16747,12 @@ const products = [
         "price": 3.6,
         "reference": 12.0,
         "source": "https://www.juviasplace.com/products/the-rebel-grey.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 3.6,
+        "reference": 12.0,
+        "source": "https://www.juviasplace.com/products/the-rebel-grey.js"
       }
     ]
   },
@@ -13721,6 +16773,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 3.6,
+        "reference": 12.0,
+        "source": "https://www.juviasplace.com/products/the-rebel-mint.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 3.6,
         "reference": 12.0,
         "source": "https://www.juviasplace.com/products/the-rebel-mint.js"
@@ -13747,6 +16805,12 @@ const products = [
         "price": 44.99,
         "reference": 74.99,
         "source": "https://xeroshoes.com/products/pagosa-men.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 44.99,
+        "reference": 74.99,
+        "source": "https://xeroshoes.com/products/pagosa-men.js"
       }
     ]
   },
@@ -13767,6 +16831,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 96.99,
+        "reference": 129.99,
+        "source": "https://xeroshoes.com/products/360-rally-men.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 96.99,
         "reference": 129.99,
         "source": "https://xeroshoes.com/products/360-rally-men.js"
@@ -13793,6 +16863,12 @@ const products = [
         "price": 97.99,
         "reference": 139.99,
         "source": "https://xeroshoes.com/products/glenn-city-men.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 97.99,
+        "reference": 139.99,
+        "source": "https://xeroshoes.com/products/glenn-city-men.js"
       }
     ]
   },
@@ -13813,6 +16889,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:47+00:00",
+        "price": 95.0,
+        "reference": null,
+        "source": "https://corridornyc.com/products/garment-dye-tee-burgundy.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 95.0,
         "reference": null,
         "source": "https://corridornyc.com/products/garment-dye-tee-burgundy.js"
@@ -13839,6 +16921,12 @@ const products = [
         "price": 265.0,
         "reference": null,
         "source": "https://corridornyc.com/products/wide-twill-pant-navy.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 265.0,
+        "reference": null,
+        "source": "https://corridornyc.com/products/wide-twill-pant-navy.js"
       }
     ]
   },
@@ -13859,6 +16947,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:48+00:00",
+        "price": 165.0,
+        "reference": null,
+        "source": "https://corridornyc.com/products/ls-pique-polo-navy.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 165.0,
         "reference": null,
         "source": "https://corridornyc.com/products/ls-pique-polo-navy.js"
@@ -13885,6 +16979,12 @@ const products = [
         "price": 14.99,
         "reference": null,
         "source": "https://starface.world/products/hydro-stars-big-yellow.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 14.99,
+        "reference": null,
+        "source": "https://starface.world/products/hydro-stars-big-yellow.js"
       }
     ]
   },
@@ -13905,6 +17005,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:53+00:00",
+        "price": 16.99,
+        "reference": null,
+        "source": "https://starface.world/products/big-blue.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 16.99,
         "reference": null,
         "source": "https://starface.world/products/big-blue.js"
@@ -13931,6 +17037,12 @@ const products = [
         "price": 14.99,
         "reference": null,
         "source": "https://starface.world/products/big-pink.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 14.99,
+        "reference": null,
+        "source": "https://starface.world/products/big-pink.js"
       }
     ]
   },
@@ -13951,6 +17063,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:55+00:00",
+        "price": 205.0,
+        "reference": null,
+        "source": "https://www.localeclectic.com/products/sonnet-safety-pin-charm-holder-necklace.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 205.0,
         "reference": null,
         "source": "https://www.localeclectic.com/products/sonnet-safety-pin-charm-holder-necklace.js"
@@ -13977,6 +17095,12 @@ const products = [
         "price": 85.0,
         "reference": null,
         "source": "https://www.localeclectic.com/products/shades-of-you-ombre-birthstone-ring.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 85.0,
+        "reference": null,
+        "source": "https://www.localeclectic.com/products/shades-of-you-ombre-birthstone-ring.js"
       }
     ]
   },
@@ -13997,6 +17121,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:56+00:00",
+        "price": 135.0,
+        "reference": null,
+        "source": "https://www.localeclectic.com/products/solid-gold-anniversaire-charm.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 135.0,
         "reference": null,
         "source": "https://www.localeclectic.com/products/solid-gold-anniversaire-charm.js"
@@ -14023,6 +17153,12 @@ const products = [
         "price": 38.0,
         "reference": null,
         "source": "https://negativeunderwear.com/products/white-sieve-dipped-brief.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://negativeunderwear.com/products/white-sieve-dipped-brief.js"
       }
     ]
   },
@@ -14043,6 +17179,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 120.0,
+        "reference": null,
+        "source": "https://negativeunderwear.com/products/white-whipped-long-sleeve.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 120.0,
         "reference": null,
         "source": "https://negativeunderwear.com/products/white-whipped-long-sleeve.js"
@@ -14069,6 +17211,12 @@ const products = [
         "price": 135.0,
         "reference": null,
         "source": "https://negativeunderwear.com/products/black-whipped-henley.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 135.0,
+        "reference": null,
+        "source": "https://negativeunderwear.com/products/black-whipped-henley.js"
       }
     ]
   },
@@ -14089,6 +17237,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:05+00:00",
+        "price": 320.0,
+        "reference": 400.0,
+        "source": "https://benchmade.com/products/535fe-2602.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 320.0,
         "reference": 400.0,
         "source": "https://benchmade.com/products/535fe-2602.js"
@@ -14115,6 +17269,12 @@ const products = [
         "price": 260.0,
         "reference": 325.0,
         "source": "https://benchmade.com/products/940fe-2601.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 260.0,
+        "reference": 325.0,
+        "source": "https://benchmade.com/products/940fe-2601.js"
       }
     ]
   },
@@ -14135,6 +17295,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:06+00:00",
+        "price": 280.0,
+        "reference": 350.0,
+        "source": "https://benchmade.com/products/537fe-2601.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 280.0,
         "reference": 350.0,
         "source": "https://benchmade.com/products/537fe-2601.js"
@@ -14161,6 +17327,12 @@ const products = [
         "price": 38.0,
         "reference": null,
         "source": "https://noahny.com/products/core-logo-tote.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://noahny.com/products/core-logo-tote.js"
       }
     ]
   },
@@ -14181,6 +17353,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:48+00:00",
+        "price": 58.0,
+        "reference": null,
+        "source": "https://noahny.com/products/classic-pocket-tee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 58.0,
         "reference": null,
         "source": "https://noahny.com/products/classic-pocket-tee.js"
@@ -14207,6 +17385,12 @@ const products = [
         "price": 62.0,
         "reference": null,
         "source": "https://noahny.com/products/classic-long-sleeve-pocket-tee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 62.0,
+        "reference": null,
+        "source": "https://noahny.com/products/classic-long-sleeve-pocket-tee.js"
       }
     ]
   },
@@ -14227,6 +17411,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:02+00:00",
+        "price": 38.5,
+        "reference": 55.0,
+        "source": "https://shopmoment.com/products/camera-case-for-iphone-18-pro-compatible-with-magsafe.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 38.5,
         "reference": 55.0,
         "source": "https://shopmoment.com/products/camera-case-for-iphone-18-pro-compatible-with-magsafe.js"
@@ -14253,6 +17443,12 @@ const products = [
         "price": 67.5,
         "reference": 90.0,
         "source": "https://shopmoment.com/products/moment-vnd-quicklock-filter.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 67.5,
+        "reference": 90.0,
+        "source": "https://shopmoment.com/products/moment-vnd-quicklock-filter.js"
       }
     ]
   },
@@ -14273,6 +17469,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:03+00:00",
+        "price": 56.25,
+        "reference": 75.0,
+        "source": "https://shopmoment.com/products/moment-antiglare-cpl-quicklock-filter.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 56.25,
         "reference": 75.0,
         "source": "https://shopmoment.com/products/moment-antiglare-cpl-quicklock-filter.js"
@@ -14299,6 +17501,12 @@ const products = [
         "price": 23.97,
         "reference": 39.95,
         "source": "https://sanuk.com/products/w-yoga-mat-ii.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 23.97,
+        "reference": 39.95,
+        "source": "https://sanuk.com/products/w-yoga-mat-ii.js"
       }
     ]
   },
@@ -14319,6 +17527,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:51+00:00",
+        "price": 26.97,
+        "reference": 44.95,
+        "source": "https://sanuk.com/products/beer-cozy-iv-men.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 26.97,
         "reference": 44.95,
         "source": "https://sanuk.com/products/beer-cozy-iv-men.js"
@@ -14345,6 +17559,12 @@ const products = [
         "price": 23.97,
         "reference": 39.95,
         "source": "https://sanuk.com/products/w-yoga-joy-ii.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 23.97,
+        "reference": 39.95,
+        "source": "https://sanuk.com/products/w-yoga-joy-ii.js"
       }
     ]
   },
@@ -14365,6 +17585,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:48+00:00",
+        "price": 179.0,
+        "reference": 218.0,
+        "source": "https://www.hillhousehome.com/products/the-scarlett-midi-nap-dress-hydrangea-blue-textured-dot.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 179.0,
         "reference": 218.0,
         "source": "https://www.hillhousehome.com/products/the-scarlett-midi-nap-dress-hydrangea-blue-textured-dot.js"
@@ -14391,6 +17617,12 @@ const products = [
         "price": 99.0,
         "reference": 178.0,
         "source": "https://www.hillhousehome.com/products/the-ellie-nap-dress-blue-botanical.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 99.0,
+        "reference": 178.0,
+        "source": "https://www.hillhousehome.com/products/the-ellie-nap-dress-blue-botanical.js"
       }
     ]
   },
@@ -14411,6 +17643,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:49+00:00",
+        "price": 198.0,
+        "reference": null,
+        "source": "https://www.hillhousehome.com/products/the-ellie-maxi-nap-dress-crystalline-plaid-ivory-multi.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 198.0,
         "reference": null,
         "source": "https://www.hillhousehome.com/products/the-ellie-maxi-nap-dress-crystalline-plaid-ivory-multi.js"
@@ -14437,6 +17675,12 @@ const products = [
         "price": 24.0,
         "reference": null,
         "source": "https://breadbeautysupply.com/products/hair-body-oil.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 24.0,
+        "reference": null,
+        "source": "https://breadbeautysupply.com/products/hair-body-oil.js"
       }
     ]
   },
@@ -14457,6 +17701,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 16.0,
+        "reference": null,
+        "source": "https://breadbeautysupply.com/products/slick-hold-gel.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 16.0,
         "reference": null,
         "source": "https://breadbeautysupply.com/products/slick-hold-gel.js"
@@ -14483,6 +17733,12 @@ const products = [
         "price": 12.0,
         "reference": null,
         "source": "https://breadbeautysupply.com/products/hair-wash.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 12.0,
+        "reference": null,
+        "source": "https://breadbeautysupply.com/products/hair-wash.js"
       }
     ]
   },
@@ -14503,6 +17759,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:02+00:00",
+        "price": 27.99,
+        "reference": 39.99,
+        "source": "https://gloriousgaming.com/products/model-o-eternal.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 27.99,
         "reference": 39.99,
         "source": "https://gloriousgaming.com/products/model-o-eternal.js"
@@ -14529,6 +17791,12 @@ const products = [
         "price": 44.99,
         "reference": 59.99,
         "source": "https://gloriousgaming.com/products/gmbk-75-keyboard.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 44.99,
+        "reference": 59.99,
+        "source": "https://gloriousgaming.com/products/gmbk-75-keyboard.js"
       }
     ]
   },
@@ -14549,6 +17817,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:04+00:00",
+        "price": 29.99,
+        "reference": 49.99,
+        "source": "https://gloriousgaming.com/products/polychroma-rgb-keycaps.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 29.99,
         "reference": 49.99,
         "source": "https://gloriousgaming.com/products/polychroma-rgb-keycaps.js"
@@ -14575,6 +17849,12 @@ const products = [
         "price": 148.0,
         "reference": null,
         "source": "https://rollerrabbit.com/products/starlight-magic-polo-pajamas.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 148.0,
+        "reference": null,
+        "source": "https://rollerrabbit.com/products/starlight-magic-polo-pajamas.js"
       }
     ]
   },
@@ -14595,6 +17875,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:49+00:00",
+        "price": 138.0,
+        "reference": null,
+        "source": "https://rollerrabbit.com/products/jemina-hearts-wyatt-polo-pajamas.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 138.0,
         "reference": null,
         "source": "https://rollerrabbit.com/products/jemina-hearts-wyatt-polo-pajamas.js"
@@ -14621,6 +17907,12 @@ const products = [
         "price": 158.0,
         "reference": null,
         "source": "https://rollerrabbit.com/products/deck-the-halls-long-sleeve-polo-pajamas.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 158.0,
+        "reference": null,
+        "source": "https://rollerrabbit.com/products/deck-the-halls-long-sleeve-polo-pajamas.js"
       }
     ]
   },
@@ -14641,6 +17933,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:59+00:00",
+        "price": 314.0,
+        "reference": null,
+        "source": "https://magiclinen.com/products/natural-linen-sheet-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 314.0,
         "reference": null,
         "source": "https://magiclinen.com/products/natural-linen-sheet-set.js"
@@ -14667,6 +17965,12 @@ const products = [
         "price": 106.0,
         "reference": null,
         "source": "https://magiclinen.com/products/mens-linen-pants-palermo-in-natural-melange.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 106.0,
+        "reference": null,
+        "source": "https://magiclinen.com/products/mens-linen-pants-palermo-in-natural-melange.js"
       }
     ]
   },
@@ -14687,6 +17991,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:59+00:00",
+        "price": 109.0,
+        "reference": null,
+        "source": "https://magiclinen.com/products/royal-toscana-linen-dress.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 109.0,
         "reference": null,
         "source": "https://magiclinen.com/products/royal-toscana-linen-dress.js"
@@ -14713,6 +18023,12 @@ const products = [
         "price": 225.0,
         "reference": null,
         "source": "https://fultonandroark.com/products/calle-ocho-extrait-de-parfum.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 225.0,
+        "reference": null,
+        "source": "https://fultonandroark.com/products/calle-ocho-extrait-de-parfum.js"
       }
     ]
   },
@@ -14733,6 +18049,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 225.0,
+        "reference": null,
+        "source": "https://fultonandroark.com/products/hwy-190-extrait-de-parfum.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 225.0,
         "reference": null,
         "source": "https://fultonandroark.com/products/hwy-190-extrait-de-parfum.js"
@@ -14759,6 +18081,12 @@ const products = [
         "price": 225.0,
         "reference": null,
         "source": "https://fultonandroark.com/products/cloudland-extrait-de-parfum.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 225.0,
+        "reference": null,
+        "source": "https://fultonandroark.com/products/cloudland-extrait-de-parfum.js"
       }
     ]
   },
@@ -14779,6 +18107,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:53+00:00",
+        "price": 12.99,
+        "reference": null,
+        "source": "https://www.herocosmetics.us/products/mighty-patch-original.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 12.99,
         "reference": null,
         "source": "https://www.herocosmetics.us/products/mighty-patch-original.js"
@@ -14805,6 +18139,12 @@ const products = [
         "price": 10.99,
         "reference": 12.99,
         "source": "https://www.herocosmetics.us/products/mighty-patch-for-early-stage-blemishes.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 10.99,
+        "reference": 12.99,
+        "source": "https://www.herocosmetics.us/products/mighty-patch-for-early-stage-blemishes.js"
       }
     ]
   },
@@ -14825,6 +18165,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 19.99,
+        "reference": null,
+        "source": "https://www.herocosmetics.us/products/superlight-sunscreen-spf-30.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 19.99,
         "reference": null,
         "source": "https://www.herocosmetics.us/products/superlight-sunscreen-spf-30.js"
@@ -14851,6 +18197,12 @@ const products = [
         "price": 45.0,
         "reference": null,
         "source": "https://www.teacollection.com/products/wrap-neck-baby-romper-hollyhock-garden-26w32501.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.teacollection.com/products/wrap-neck-baby-romper-hollyhock-garden-26w32501.js"
       }
     ]
   },
@@ -14871,6 +18223,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.teacollection.com/products/ruffle-shoulder-baby-romper-tea-party-floral-26w32500.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 45.0,
         "reference": null,
         "source": "https://www.teacollection.com/products/ruffle-shoulder-baby-romper-tea-party-floral-26w32500.js"
@@ -14920,6 +18278,12 @@ const products = [
         "price": 22.0,
         "reference": null,
         "source": "https://www.wigwam.com/products/at-work-crew-3-pack-s1221.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 22.0,
+        "reference": null,
+        "source": "https://www.wigwam.com/products/at-work-crew-3-pack-s1221.js"
       }
     ]
   },
@@ -14940,6 +18304,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 21.0,
+        "reference": null,
+        "source": "https://www.wigwam.com/products/40-below-ii-f2034.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 21.0,
         "reference": null,
         "source": "https://www.wigwam.com/products/40-below-ii-f2034.js"
@@ -14966,6 +18336,12 @@ const products = [
         "price": 20.0,
         "reference": null,
         "source": "https://www.wigwam.com/products/merino-comfort-hiker-f2322.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://www.wigwam.com/products/merino-comfort-hiker-f2322.js"
       }
     ]
   },
@@ -14986,6 +18362,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 279.0,
+        "reference": 420.0,
+        "source": "https://www.beckettsimonon.com/products/nolan-brogue-boots.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 279.0,
         "reference": 420.0,
         "source": "https://www.beckettsimonon.com/products/nolan-brogue-boots.js"
@@ -15012,6 +18394,12 @@ const products = [
         "price": 279.0,
         "reference": 420.0,
         "source": "https://www.beckettsimonon.com/products/dowler-boots.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 279.0,
+        "reference": 420.0,
+        "source": "https://www.beckettsimonon.com/products/dowler-boots.js"
       }
     ]
   },
@@ -15032,6 +18420,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 279.0,
+        "reference": 420.0,
+        "source": "https://www.beckettsimonon.com/products/elliot-balmoral-boots.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 279.0,
         "reference": 420.0,
         "source": "https://www.beckettsimonon.com/products/elliot-balmoral-boots.js"
@@ -15058,6 +18452,12 @@ const products = [
         "price": 30.0,
         "reference": null,
         "source": "https://raakachocolate.com/products/doses.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 30.0,
+        "reference": null,
+        "source": "https://raakachocolate.com/products/doses.js"
       }
     ]
   },
@@ -15078,6 +18478,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:58+00:00",
+        "price": 40.0,
+        "reference": null,
+        "source": "https://raakachocolate.com/products/waffle-crunch-minis-bag.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 40.0,
         "reference": null,
         "source": "https://raakachocolate.com/products/waffle-crunch-minis-bag.js"
@@ -15104,6 +18510,12 @@ const products = [
         "price": 8.0,
         "reference": null,
         "source": "https://raakachocolate.com/products/pure-cacao-dates-vanilla.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 8.0,
+        "reference": null,
+        "source": "https://raakachocolate.com/products/pure-cacao-dates-vanilla.js"
       }
     ]
   },
@@ -15124,6 +18536,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:01+00:00",
+        "price": 355.0,
+        "reference": null,
+        "source": "https://tombihn.com/products/synik-30.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 355.0,
         "reference": null,
         "source": "https://tombihn.com/products/synik-30.js"
@@ -15150,6 +18568,12 @@ const products = [
         "price": 350.0,
         "reference": null,
         "source": "https://tombihn.com/products/synik-26.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 350.0,
+        "reference": null,
+        "source": "https://tombihn.com/products/synik-26.js"
       }
     ]
   },
@@ -15170,6 +18594,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:02+00:00",
+        "price": 265.0,
+        "reference": null,
+        "source": "https://tombihn.com/products/synapse-25.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 265.0,
         "reference": null,
         "source": "https://tombihn.com/products/synapse-25.js"
@@ -15196,6 +18626,12 @@ const products = [
         "price": 684.0,
         "reference": null,
         "source": "https://nicksboots.com/products/builderpro-hd.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 684.0,
+        "reference": null,
+        "source": "https://nicksboots.com/products/builderpro-hd.js"
       }
     ]
   },
@@ -15216,6 +18652,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 644.0,
+        "reference": null,
+        "source": "https://nicksboots.com/products/moc-toe-wedge-work-boot.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 644.0,
         "reference": null,
         "source": "https://nicksboots.com/products/moc-toe-wedge-work-boot.js"
@@ -15242,6 +18684,12 @@ const products = [
         "price": 634.0,
         "reference": null,
         "source": "https://nicksboots.com/products/falcon-boot.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 634.0,
+        "reference": null,
+        "source": "https://nicksboots.com/products/falcon-boot.js"
       }
     ]
   },
@@ -15262,6 +18710,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 99.0,
+        "reference": 245.0,
+        "source": "https://www.hudsonjeans.com/products/walker-kick-flare-retreat.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 99.0,
         "reference": 245.0,
         "source": "https://www.hudsonjeans.com/products/walker-kick-flare-retreat.js"
@@ -15288,6 +18742,12 @@ const products = [
         "price": 98.0,
         "reference": 98.0,
         "source": "https://www.hudsonjeans.com/products/leo-cut-off-tee-dusk-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 98.0,
+        "reference": 98.0,
+        "source": "https://www.hudsonjeans.com/products/leo-cut-off-tee-dusk-black.js"
       }
     ]
   },
@@ -15308,6 +18768,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 99.0,
+        "reference": 245.0,
+        "source": "https://www.hudsonjeans.com/products/walker-trouser-camden.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 99.0,
         "reference": 245.0,
         "source": "https://www.hudsonjeans.com/products/walker-trouser-camden.js"
@@ -15334,6 +18800,12 @@ const products = [
         "price": 35.0,
         "reference": 35.0,
         "source": "https://nisolo.com/products/leather-care-kit-smooth.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 29.0,
+        "reference": 35.0,
+        "source": "https://nisolo.com/products/leather-care-kit-smooth.js"
       }
     ]
   },
@@ -15354,6 +18826,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 248.0,
+        "reference": 248.0,
+        "source": "https://nisolo.com/products/go-to-lug-chelsea-boot-2-0-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 248.0,
         "reference": 248.0,
         "source": "https://nisolo.com/products/go-to-lug-chelsea-boot-2-0-black.js"
@@ -15380,6 +18858,12 @@ const products = [
         "price": 150.0,
         "reference": 150.0,
         "source": "https://nisolo.com/products/mens-huarache-sandal-2-0-brown.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 129.0,
+        "reference": 150.0,
+        "source": "https://nisolo.com/products/mens-huarache-sandal-2-0-brown.js"
       }
     ]
   },
@@ -15400,6 +18884,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:57+00:00",
+        "price": 13.0,
+        "reference": null,
+        "source": "https://shop.momofuku.com/products/chili-crunch.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 13.0,
         "reference": null,
         "source": "https://shop.momofuku.com/products/chili-crunch.js"
@@ -15426,6 +18916,12 @@ const products = [
         "price": 15.0,
         "reference": 20.0,
         "source": "https://shop.momofuku.com/products/black-truffle-chili-crunch.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 15.0,
+        "reference": 20.0,
+        "source": "https://shop.momofuku.com/products/black-truffle-chili-crunch.js"
       }
     ]
   },
@@ -15446,6 +18942,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:59+00:00",
+        "price": 10.0,
+        "reference": null,
+        "source": "https://shop.momofuku.com/products/chili-crunch-sauce.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 10.0,
         "reference": null,
         "source": "https://shop.momofuku.com/products/chili-crunch-sauce.js"
@@ -15472,6 +18974,12 @@ const products = [
         "price": 43.0,
         "reference": 48.0,
         "source": "https://eva-nyc.com/products/best-sellers-bundle.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 43.0,
+        "reference": 48.0,
+        "source": "https://eva-nyc.com/products/best-sellers-bundle.js"
       }
     ]
   },
@@ -15492,6 +19000,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:55+00:00",
+        "price": 18.0,
+        "reference": null,
+        "source": "https://eva-nyc.com/products/therapy-session-deep-conditioning-hair-mask.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 18.0,
         "reference": null,
         "source": "https://eva-nyc.com/products/therapy-session-deep-conditioning-hair-mask.js"
@@ -15518,6 +19032,12 @@ const products = [
         "price": 19.0,
         "reference": null,
         "source": "https://eva-nyc.com/products/hair-mask-trio.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 19.0,
+        "reference": null,
+        "source": "https://eva-nyc.com/products/hair-mask-trio.js"
       }
     ]
   },
@@ -15538,6 +19058,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:04+00:00",
+        "price": 349.0,
+        "reference": 498.0,
+        "source": "https://boteboard.com/products/inflatable-hangout-sling-chair-classic.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 349.0,
         "reference": 498.0,
         "source": "https://boteboard.com/products/inflatable-hangout-sling-chair-classic.js"
@@ -15564,6 +19090,12 @@ const products = [
         "price": 399.0,
         "reference": 579.0,
         "source": "https://boteboard.com/products/wulf-aero-inflatable-paddle-board.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 399.0,
+        "reference": 579.0,
+        "source": "https://boteboard.com/products/wulf-aero-inflatable-paddle-board.js"
       }
     ]
   },
@@ -15584,6 +19116,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:05+00:00",
+        "price": 549.0,
+        "reference": 798.0,
+        "source": "https://boteboard.com/products/inflatable-hangout-chair-classic.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 549.0,
         "reference": 798.0,
         "source": "https://boteboard.com/products/inflatable-hangout-chair-classic.js"
@@ -15610,6 +19148,12 @@ const products = [
         "price": 5.0,
         "reference": 29.0,
         "source": "https://freshlypicked.com/products/aspen-classic-stroller-clip.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 5.0,
+        "reference": 29.0,
+        "source": "https://freshlypicked.com/products/aspen-classic-stroller-clip.js"
       }
     ]
   },
@@ -15630,6 +19174,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 5.0,
+        "reference": 29.0,
+        "source": "https://freshlypicked.com/products/sage-classic-stroller-clip.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 5.0,
         "reference": 29.0,
         "source": "https://freshlypicked.com/products/sage-classic-stroller-clip.js"
@@ -15656,6 +19206,12 @@ const products = [
         "price": 5.0,
         "reference": 25.0,
         "source": "https://freshlypicked.com/products/leopard-changing-pad.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 5.0,
+        "reference": 25.0,
+        "source": "https://freshlypicked.com/products/leopard-changing-pad.js"
       }
     ]
   },
@@ -15676,6 +19232,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:03+00:00",
+        "price": 28.0,
+        "reference": 30.0,
+        "source": "https://toadfish.com/products/smartgrip-4-in-1-can-cooler-speaker.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 28.0,
         "reference": 30.0,
         "source": "https://toadfish.com/products/smartgrip-4-in-1-can-cooler-speaker.js"
@@ -15702,6 +19264,12 @@ const products = [
         "price": 48.0,
         "reference": null,
         "source": "https://toadfish.com/products/smartgrip-tumbler-32oz-speaker.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 48.0,
+        "reference": null,
+        "source": "https://toadfish.com/products/smartgrip-tumbler-32oz-speaker.js"
       }
     ]
   },
@@ -15722,6 +19290,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:04+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://toadfish.com/products/smartgrip-tumbler-24oz-speaker.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 45.0,
         "reference": null,
         "source": "https://toadfish.com/products/smartgrip-tumbler-24oz-speaker.js"
@@ -15748,6 +19322,12 @@ const products = [
         "price": 99.95,
         "reference": 99.95,
         "source": "https://klymit.com/products/insulated-static-v-peak-sleeping-pads.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 99.95,
+        "reference": 99.95,
+        "source": "https://klymit.com/products/insulated-static-v-peak-sleeping-pads.js"
       }
     ]
   },
@@ -15768,6 +19348,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:02+00:00",
+        "price": 49.95,
+        "reference": 49.95,
+        "source": "https://klymit.com/products/static-v-base-sleeping-pad.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 49.95,
         "reference": 49.95,
         "source": "https://klymit.com/products/static-v-base-sleeping-pad.js"
@@ -15794,6 +19380,12 @@ const products = [
         "price": 79.95,
         "reference": 79.95,
         "source": "https://klymit.com/products/static-v-summit-sleeping-pads.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 79.95,
+        "reference": 79.95,
+        "source": "https://klymit.com/products/static-v-summit-sleeping-pads.js"
       }
     ]
   },
@@ -15814,6 +19406,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:56+00:00",
+        "price": 11.5,
+        "reference": null,
+        "source": "https://askinosie.com/products/dark-chocolate-red-raspberry-collabaration-bar.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 11.5,
         "reference": null,
         "source": "https://askinosie.com/products/dark-chocolate-red-raspberry-collabaration-bar.js"
@@ -15840,6 +19438,12 @@ const products = [
         "price": 11.5,
         "reference": null,
         "source": "https://askinosie.com/products/62-dark-milk-chocolate-bar-fleur-de-sel-sea-salt-bar.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 11.5,
+        "reference": null,
+        "source": "https://askinosie.com/products/62-dark-milk-chocolate-bar-fleur-de-sel-sea-salt-bar.js"
       }
     ]
   },
@@ -15860,6 +19464,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:57+00:00",
+        "price": 11.0,
+        "reference": null,
+        "source": "https://askinosie.com/products/77-davao-philippines-dark-chocolate-bar.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 11.0,
         "reference": null,
         "source": "https://askinosie.com/products/77-davao-philippines-dark-chocolate-bar.js"
@@ -15886,6 +19496,12 @@ const products = [
         "price": 110.0,
         "reference": null,
         "source": "https://www.sperry.com/products/authentic-original-2-eye-boat-shoe-royal-brown-13890203.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 110.0,
+        "reference": null,
+        "source": "https://www.sperry.com/products/authentic-original-2-eye-boat-shoe-royal-brown-13890203.js"
       }
     ]
   },
@@ -15906,6 +19522,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 125.0,
+        "reference": null,
+        "source": "https://www.sperry.com/products/billfish-3-eye-boat-shoe-cognac.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 125.0,
         "reference": null,
         "source": "https://www.sperry.com/products/billfish-3-eye-boat-shoe-cognac.js"
@@ -15932,6 +19554,12 @@ const products = [
         "price": 100.0,
         "reference": null,
         "source": "https://www.sperry.com/products/angelfish-1-eye-boat-shoe-linen-oat.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 100.0,
+        "reference": null,
+        "source": "https://www.sperry.com/products/angelfish-1-eye-boat-shoe-linen-oat.js"
       }
     ]
   },
@@ -15952,6 +19580,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:55+00:00",
+        "price": 90.0,
+        "reference": null,
+        "source": "https://www.stoneandstrand.com/products/teeny-diamond-stud.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 90.0,
         "reference": null,
         "source": "https://www.stoneandstrand.com/products/teeny-diamond-stud.js"
@@ -15978,6 +19612,12 @@ const products = [
         "price": 390.0,
         "reference": null,
         "source": "https://www.stoneandstrand.com/products/white-diamond-pave-huggie-earrings.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 390.0,
+        "reference": null,
+        "source": "https://www.stoneandstrand.com/products/white-diamond-pave-huggie-earrings.js"
       }
     ]
   },
@@ -15998,6 +19638,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:56+00:00",
+        "price": 590.0,
+        "reference": null,
+        "source": "https://www.stoneandstrand.com/products/large-pave-diamond-initial-charm-necklace.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 590.0,
         "reference": null,
         "source": "https://www.stoneandstrand.com/products/large-pave-diamond-initial-charm-necklace.js"
@@ -16024,6 +19670,12 @@ const products = [
         "price": 35.0,
         "reference": 47.0,
         "source": "https://kravebeauty.com/products/barrier-boosting-duo.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 35.0,
+        "reference": 47.0,
+        "source": "https://kravebeauty.com/products/barrier-boosting-duo.js"
       }
     ]
   },
@@ -16044,6 +19696,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:53+00:00",
+        "price": 45.0,
+        "reference": 66.0,
+        "source": "https://kravebeauty.com/products/barrier-on-the-go-kit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 45.0,
         "reference": 66.0,
         "source": "https://kravebeauty.com/products/barrier-on-the-go-kit.js"
@@ -16070,6 +19728,12 @@ const products = [
         "price": 30.0,
         "reference": 40.0,
         "source": "https://kravebeauty.com/products/duo-beet-the-sun-spf-40-sunscreen.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 30.0,
+        "reference": 40.0,
+        "source": "https://kravebeauty.com/products/duo-beet-the-sun-spf-40-sunscreen.js"
       }
     ]
   },
@@ -16090,6 +19754,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:51+00:00",
+        "price": 58.0,
+        "reference": null,
+        "source": "https://www.westman-atelier.com/products/liquid-super-loaded-tinted-highlight-peau-de-petal.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 58.0,
         "reference": null,
         "source": "https://www.westman-atelier.com/products/liquid-super-loaded-tinted-highlight-peau-de-petal.js"
@@ -16116,6 +19786,12 @@ const products = [
         "price": 150.0,
         "reference": null,
         "source": "https://www.westman-atelier.com/products/skin-activator-serum.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 150.0,
+        "reference": null,
+        "source": "https://www.westman-atelier.com/products/skin-activator-serum.js"
       }
     ]
   },
@@ -16136,6 +19812,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 48.0,
+        "reference": null,
+        "source": "https://www.westman-atelier.com/products/baby-cheeks-blush-stick-mimi.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 48.0,
         "reference": null,
         "source": "https://www.westman-atelier.com/products/baby-cheeks-blush-stick-mimi.js"
@@ -16162,6 +19844,12 @@ const products = [
         "price": 3975.0,
         "reference": null,
         "source": "https://benchmademodern.com/products/eva-sofa.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 3975.0,
+        "reference": null,
+        "source": "https://benchmademodern.com/products/eva-sofa.js"
       }
     ]
   },
@@ -16182,6 +19870,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:00+00:00",
+        "price": 4400.0,
+        "reference": null,
+        "source": "https://benchmademodern.com/products/skinny-fat-sofa.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 4400.0,
         "reference": null,
         "source": "https://benchmademodern.com/products/skinny-fat-sofa.js"
@@ -16208,6 +19902,12 @@ const products = [
         "price": 4900.0,
         "reference": null,
         "source": "https://benchmademodern.com/products/the-mcm-sofa-bed.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 4900.0,
+        "reference": null,
+        "source": "https://benchmademodern.com/products/the-mcm-sofa-bed.js"
       }
     ]
   },
@@ -16228,6 +19928,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://ceremonia.com/products/aceite-de-moska.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 38.0,
         "reference": null,
         "source": "https://ceremonia.com/products/aceite-de-moska.js"
@@ -16254,6 +19960,12 @@ const products = [
         "price": 39.0,
         "reference": null,
         "source": "https://ceremonia.com/products/scalp-scrub.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 39.0,
+        "reference": null,
+        "source": "https://ceremonia.com/products/scalp-scrub.js"
       }
     ]
   },
@@ -16274,6 +19986,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 39.0,
+        "reference": null,
+        "source": "https://ceremonia.com/products/mascarilla-de-guava.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 39.0,
         "reference": null,
         "source": "https://ceremonia.com/products/mascarilla-de-guava.js"
@@ -16300,6 +20018,12 @@ const products = [
         "price": 29.0,
         "reference": null,
         "source": "https://sokoglam.com/products/yuzu-vitamin-c-sleep-mask.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 29.0,
+        "reference": null,
+        "source": "https://sokoglam.com/products/yuzu-vitamin-c-sleep-mask.js"
       }
     ]
   },
@@ -16320,6 +20044,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:53+00:00",
+        "price": 32.0,
+        "reference": null,
+        "source": "https://sokoglam.com/products/saturday_skin_yuzu-vitamin-c-bright-eye-cream.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 32.0,
         "reference": null,
         "source": "https://sokoglam.com/products/saturday_skin_yuzu-vitamin-c-bright-eye-cream.js"
@@ -16346,6 +20076,12 @@ const products = [
         "price": 26.0,
         "reference": null,
         "source": "https://sokoglam.com/products/saturday-skin-rise-shine-gentle-cleanser.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 26.0,
+        "reference": null,
+        "source": "https://sokoglam.com/products/saturday-skin-rise-shine-gentle-cleanser.js"
       }
     ]
   },
@@ -16366,6 +20102,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:48+00:00",
+        "price": 228.0,
+        "reference": null,
+        "source": "https://rowingblazers.com/products/mens-cotton-ny-hot-dog-sweater-navy.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 228.0,
         "reference": null,
         "source": "https://rowingblazers.com/products/mens-cotton-ny-hot-dog-sweater-navy.js"
@@ -16392,6 +20134,12 @@ const products = [
         "price": 298.0,
         "reference": null,
         "source": "https://rowingblazers.com/products/mens-cashmere-babar-jardinier-sweater-green.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 298.0,
+        "reference": null,
+        "source": "https://rowingblazers.com/products/mens-cashmere-babar-jardinier-sweater-green.js"
       }
     ]
   },
@@ -16412,6 +20160,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:48+00:00",
+        "price": 136.8,
+        "reference": 228.0,
+        "source": "https://rowingblazers.com/products/mens-cotton-football-sweater-green.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 136.8,
         "reference": 228.0,
         "source": "https://rowingblazers.com/products/mens-cotton-football-sweater-green.js"
@@ -16438,6 +20192,12 @@ const products = [
         "price": 67.0,
         "reference": null,
         "source": "https://kosterina.com/products/holiday-extra-virgin-duo-gift-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 67.0,
+        "reference": null,
+        "source": "https://kosterina.com/products/holiday-extra-virgin-duo-gift-set.js"
       }
     ]
   },
@@ -16458,6 +20218,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:58+00:00",
+        "price": 55.0,
+        "reference": null,
+        "source": "https://kosterina.com/products/dipping-duo-gift-set-extra-cheer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 55.0,
         "reference": null,
         "source": "https://kosterina.com/products/dipping-duo-gift-set-extra-cheer.js"
@@ -16484,6 +20250,12 @@ const products = [
         "price": 185.0,
         "reference": null,
         "source": "https://kosterina.com/products/original-evoo-gifting-set-6-bottle.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 185.0,
+        "reference": null,
+        "source": "https://kosterina.com/products/original-evoo-gifting-set-6-bottle.js"
       }
     ]
   },
@@ -16504,6 +20276,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:49+00:00",
+        "price": 7.0,
+        "reference": 21.95,
+        "source": "https://www.burtsbeesbaby.com/products/ski-slopes-organic-cotton-two-piece-pajamas.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 7.0,
         "reference": 21.95,
         "source": "https://www.burtsbeesbaby.com/products/ski-slopes-organic-cotton-two-piece-pajamas.js"
@@ -16530,6 +20308,12 @@ const products = [
         "price": 22.46,
         "reference": 29.95,
         "source": "https://www.burtsbeesbaby.com/products/hello-moon-organic-lightweight-beekeeper-wearable-baby-blanket.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 22.46,
+        "reference": 29.95,
+        "source": "https://www.burtsbeesbaby.com/products/hello-moon-organic-lightweight-beekeeper-wearable-baby-blanket.js"
       }
     ]
   },
@@ -16550,6 +20334,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 16.46,
+        "reference": 21.95,
+        "source": "https://www.burtsbeesbaby.com/products/nice-on-ice-organic-cotton-two-piece-pajamas.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 16.46,
         "reference": 21.95,
         "source": "https://www.burtsbeesbaby.com/products/nice-on-ice-organic-cotton-two-piece-pajamas.js"
@@ -16576,6 +20366,12 @@ const products = [
         "price": 32.95,
         "reference": 32.95,
         "source": "https://sockwellusa.com/products/womens-circulator.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 32.95,
+        "reference": 32.95,
+        "source": "https://sockwellusa.com/products/womens-circulator.js"
       }
     ]
   },
@@ -16596,6 +20392,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 32.95,
+        "reference": 32.95,
+        "source": "https://sockwellusa.com/products/mens-elevation.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 32.95,
         "reference": 32.95,
         "source": "https://sockwellusa.com/products/mens-elevation.js"
@@ -16622,6 +20424,12 @@ const products = [
         "price": 32.95,
         "reference": 32.95,
         "source": "https://sockwellusa.com/products/mens-circulator.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 32.95,
+        "reference": 32.95,
+        "source": "https://sockwellusa.com/products/mens-circulator.js"
       }
     ]
   },
@@ -16642,6 +20450,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 48.0,
+        "reference": null,
+        "source": "https://www.hankypanky.com/products/signature-lace-crossover-bralette-basics-chai.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 48.0,
         "reference": null,
         "source": "https://www.hankypanky.com/products/signature-lace-crossover-bralette-basics-chai.js"
@@ -16668,6 +20482,12 @@ const products = [
         "price": 29.0,
         "reference": null,
         "source": "https://www.hankypanky.com/products/breathesoft-boyshort-taupe.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 29.0,
+        "reference": null,
+        "source": "https://www.hankypanky.com/products/breathesoft-boyshort-taupe.js"
       }
     ]
   },
@@ -16688,6 +20508,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:47+00:00",
+        "price": 29.0,
+        "reference": null,
+        "source": "https://www.hankypanky.com/products/breathesoft-boyshort-bliss-pink.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 29.0,
         "reference": null,
         "source": "https://www.hankypanky.com/products/breathesoft-boyshort-bliss-pink.js"
@@ -16714,6 +20540,12 @@ const products = [
         "price": 60.0,
         "reference": null,
         "source": "https://hyperlitemountaingear.com/products/shoulder-pocket.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 60.0,
+        "reference": null,
+        "source": "https://hyperlitemountaingear.com/products/shoulder-pocket.js"
       }
     ]
   },
@@ -16734,6 +20566,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:03+00:00",
+        "price": 15.0,
+        "reference": null,
+        "source": "https://hyperlitemountaingear.com/products/drawstring-stuff-sacks.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 15.0,
         "reference": null,
         "source": "https://hyperlitemountaingear.com/products/drawstring-stuff-sacks.js"
@@ -16760,6 +20598,12 @@ const products = [
         "price": 85.0,
         "reference": null,
         "source": "https://hyperlitemountaingear.com/products/versa-fanny-pack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 85.0,
+        "reference": null,
+        "source": "https://hyperlitemountaingear.com/products/versa-fanny-pack.js"
       }
     ]
   },
@@ -16780,6 +20624,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 600.0,
+        "reference": null,
+        "source": "https://whitesboots.com/products/c350-chelsea.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 600.0,
         "reference": null,
         "source": "https://whitesboots.com/products/c350-chelsea.js"
@@ -16806,6 +20656,12 @@ const products = [
         "price": 600.0,
         "reference": null,
         "source": "https://whitesboots.com/products/c350-chelsea-4014.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 600.0,
+        "reference": null,
+        "source": "https://whitesboots.com/products/c350-chelsea-4014.js"
       }
     ]
   },
@@ -16826,6 +20682,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:51+00:00",
+        "price": 800.0,
+        "reference": null,
+        "source": "https://whitesboots.com/products/nomad.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 800.0,
         "reference": null,
         "source": "https://whitesboots.com/products/nomad.js"
@@ -16852,6 +20714,12 @@ const products = [
         "price": 19.88,
         "reference": null,
         "source": "https://redbaycoffee.com/products/coltrane.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 19.88,
+        "reference": null,
+        "source": "https://redbaycoffee.com/products/coltrane.js"
       }
     ]
   },
@@ -16872,6 +20740,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:56+00:00",
+        "price": 19.88,
+        "reference": null,
+        "source": "https://redbaycoffee.com/products/east-fourteenth.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 19.88,
         "reference": null,
         "source": "https://redbaycoffee.com/products/east-fourteenth.js"
@@ -16898,6 +20772,12 @@ const products = [
         "price": 19.88,
         "reference": null,
         "source": "https://redbaycoffee.com/products/brazilian-cake-lady.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 19.88,
+        "reference": null,
+        "source": "https://redbaycoffee.com/products/brazilian-cake-lady.js"
       }
     ]
   },
@@ -16918,6 +20798,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 23.8,
+        "reference": 34.0,
+        "source": "https://www.bkbeauty.com/products/101-contoured-foundation.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 23.8,
         "reference": 34.0,
         "source": "https://www.bkbeauty.com/products/101-contoured-foundation.js"
@@ -16944,6 +20830,12 @@ const products = [
         "price": 14.4,
         "reference": 24.0,
         "source": "https://www.bkbeauty.com/products/angie-hot-flashy-a506-concealer-brush.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 14.4,
+        "reference": 24.0,
+        "source": "https://www.bkbeauty.com/products/angie-hot-flashy-a506-concealer-brush.js"
       }
     ]
   },
@@ -16964,6 +20856,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 28.5,
+        "reference": 38.0,
+        "source": "https://www.bkbeauty.com/products/nikki-la-rose-n19-ultimate-coverage-brush.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 28.5,
         "reference": 38.0,
         "source": "https://www.bkbeauty.com/products/nikki-la-rose-n19-ultimate-coverage-brush.js"
@@ -16990,6 +20888,12 @@ const products = [
         "price": 398.0,
         "reference": null,
         "source": "https://www.rancourtandcompany.com/products/harrison-boot-redux-arizona-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 398.0,
+        "reference": null,
+        "source": "https://www.rancourtandcompany.com/products/harrison-boot-redux-arizona-black.js"
       }
     ]
   },
@@ -17010,6 +20914,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 348.0,
+        "reference": null,
+        "source": "https://www.rancourtandcompany.com/products/baxter-ranger-moc-arizona-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 348.0,
         "reference": null,
         "source": "https://www.rancourtandcompany.com/products/baxter-ranger-moc-arizona-black.js"
@@ -17036,6 +20946,12 @@ const products = [
         "price": 298.0,
         "reference": null,
         "source": "https://www.rancourtandcompany.com/products/cup-sole-penny-burnt-chiptan-bison.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 298.0,
+        "reference": null,
+        "source": "https://www.rancourtandcompany.com/products/cup-sole-penny-burnt-chiptan-bison.js"
       }
     ]
   },
@@ -17056,6 +20972,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 54.0,
+        "reference": null,
+        "source": "https://www.ursamajorvt.com/products/golden-hour-recovery-cream.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 54.0,
         "reference": null,
         "source": "https://www.ursamajorvt.com/products/golden-hour-recovery-cream.js"
@@ -17082,6 +21004,12 @@ const products = [
         "price": 84.0,
         "reference": null,
         "source": "https://www.ursamajorvt.com/products/mountain-glow-golden-serum.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 84.0,
+        "reference": null,
+        "source": "https://www.ursamajorvt.com/products/mountain-glow-golden-serum.js"
       }
     ]
   },
@@ -17102,6 +21030,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 56.0,
+        "reference": null,
+        "source": "https://www.ursamajorvt.com/products/brighten-up-vitamin-c-serum.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 56.0,
         "reference": null,
         "source": "https://www.ursamajorvt.com/products/brighten-up-vitamin-c-serum.js"
@@ -17128,6 +21062,12 @@ const products = [
         "price": 24.0,
         "reference": null,
         "source": "https://lysbeauty.com/products/bright-start-creamy-buildable-airbrush-concealer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 24.0,
+        "reference": null,
+        "source": "https://lysbeauty.com/products/bright-start-creamy-buildable-airbrush-concealer.js"
       }
     ]
   },
@@ -17148,6 +21088,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:51+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://lysbeauty.com/products/speak-love-lipplumping-glossy-lip-balm.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 20.0,
         "reference": null,
         "source": "https://lysbeauty.com/products/speak-love-lipplumping-glossy-lip-balm.js"
@@ -17174,6 +21120,12 @@ const products = [
         "price": 28.0,
         "reference": null,
         "source": "https://lysbeauty.com/products/triple-fix-blurring-skin-tint-foundation-stick.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 28.0,
+        "reference": null,
+        "source": "https://lysbeauty.com/products/triple-fix-blurring-skin-tint-foundation-stick.js"
       }
     ]
   },
@@ -17194,6 +21146,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:53+00:00",
+        "price": 16.0,
+        "reference": null,
+        "source": "https://hellobubble.com/products/slam-dunk-hydrating-moisturizer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 16.0,
         "reference": null,
         "source": "https://hellobubble.com/products/slam-dunk-hydrating-moisturizer.js"
@@ -17220,6 +21178,12 @@ const products = [
         "price": 17.0,
         "reference": null,
         "source": "https://hellobubble.com/products/fresh-start-gel-cleanser-1.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 17.0,
+        "reference": null,
+        "source": "https://hellobubble.com/products/fresh-start-gel-cleanser-1.js"
       }
     ]
   },
@@ -17240,6 +21204,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 13.0,
+        "reference": null,
+        "source": "https://hellobubble.com/products/bounce-back-spray-toner.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 13.0,
         "reference": null,
         "source": "https://hellobubble.com/products/bounce-back-spray-toner.js"
@@ -17266,6 +21236,12 @@ const products = [
         "price": 99.0,
         "reference": 198.0,
         "source": "https://www.joesjeans.com/products/the-asher-doheny.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 99.0,
+        "reference": 198.0,
+        "source": "https://www.joesjeans.com/products/the-asher-doheny.js"
       }
     ]
   },
@@ -17286,6 +21262,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 54.6,
+        "reference": 78.0,
+        "source": "https://www.joesjeans.com/products/bespoke-tee-optic-white.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 54.6,
         "reference": 78.0,
         "source": "https://www.joesjeans.com/products/bespoke-tee-optic-white.js"
@@ -17312,6 +21294,12 @@ const products = [
         "price": 99.0,
         "reference": 168.0,
         "source": "https://www.joesjeans.com/products/the-brixton-tdfmaz8437-mahrez.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 99.0,
+        "reference": 168.0,
+        "source": "https://www.joesjeans.com/products/the-brixton-tdfmaz8437-mahrez.js"
       }
     ]
   },
@@ -17332,6 +21320,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:00+00:00",
+        "price": 2595.0,
+        "reference": null,
+        "source": "https://sabai.design/products/the-eclipse-sofa-in-recycled-velvet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 2595.0,
         "reference": null,
         "source": "https://sabai.design/products/the-eclipse-sofa-in-recycled-velvet.js"
@@ -17358,6 +21352,12 @@ const products = [
         "price": 1745.0,
         "reference": null,
         "source": "https://sabai.design/products/the-essential-sofa-in-recycled-velvet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 1745.0,
+        "reference": null,
+        "source": "https://sabai.design/products/the-essential-sofa-in-recycled-velvet.js"
       }
     ]
   },
@@ -17378,6 +21378,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:00+00:00",
+        "price": 2895.0,
+        "reference": null,
+        "source": "https://sabai.design/products/the-elevate-86-sofa-in-recycled-velvet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 2895.0,
         "reference": null,
         "source": "https://sabai.design/products/the-elevate-86-sofa-in-recycled-velvet.js"
@@ -17404,6 +21410,12 @@ const products = [
         "price": 189.0,
         "reference": 189.0,
         "source": "https://seatosummit.com/products/ether-light-xr-insulated-air-sleeping-pad.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 189.0,
+        "reference": 189.0,
+        "source": "https://seatosummit.com/products/ether-light-xr-insulated-air-sleeping-pad.js"
       }
     ]
   },
@@ -17427,6 +21439,12 @@ const products = [
         "price": 349.0,
         "reference": 349.0,
         "source": "https://seatosummit.com/products/spark-womens-down-sleeping-bag.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 349.0,
+        "reference": 349.0,
+        "source": "https://seatosummit.com/products/spark-womens-down-sleeping-bag.js"
       }
     ]
   },
@@ -17447,6 +21465,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:03+00:00",
+        "price": 11.96,
+        "reference": 15.95,
+        "source": "https://seatosummit.com/products/lightweight-dry-bag.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 11.96,
         "reference": 15.95,
         "source": "https://seatosummit.com/products/lightweight-dry-bag.js"
@@ -17542,6 +21566,12 @@ const products = [
         "price": 55.0,
         "reference": null,
         "source": "https://www.luvaj.com/products/amalfi-tube-hoops-gold.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 55.0,
+        "reference": null,
+        "source": "https://www.luvaj.com/products/amalfi-tube-hoops-gold.js"
       }
     ]
   },
@@ -17565,6 +21595,12 @@ const products = [
         "price": 55.0,
         "reference": null,
         "source": "https://www.luvaj.com/products/amalfi-tube-hoops-silver.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 55.0,
+        "reference": null,
+        "source": "https://www.luvaj.com/products/amalfi-tube-hoops-silver.js"
       }
     ]
   },
@@ -17585,6 +21621,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:55+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.luvaj.com/products/baby-amalfi-tube-hoops-gold.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 45.0,
         "reference": null,
         "source": "https://www.luvaj.com/products/baby-amalfi-tube-hoops-gold.js"
@@ -17680,6 +21722,12 @@ const products = [
         "price": 22.0,
         "reference": null,
         "source": "https://beannbeancoffee.com/products/organic-downtown-blend.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 22.0,
+        "reference": null,
+        "source": "https://beannbeancoffee.com/products/organic-downtown-blend.js"
       }
     ]
   },
@@ -17700,6 +21748,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:56+00:00",
+        "price": 23.0,
+        "reference": null,
+        "source": "https://beannbeancoffee.com/products/peru-las-damas-organic.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 23.0,
         "reference": null,
         "source": "https://beannbeancoffee.com/products/peru-las-damas-organic.js"
@@ -17726,6 +21780,12 @@ const products = [
         "price": 11.0,
         "reference": null,
         "source": "https://beannbeancoffee.com/products/fancy-diner-coffee.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 11.0,
+        "reference": null,
+        "source": "https://beannbeancoffee.com/products/fancy-diner-coffee.js"
       }
     ]
   },
@@ -17746,6 +21806,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 38.0,
+        "reference": 38.0,
+        "source": "https://tomboyx.com/products/scoop-soft-bra-x-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 38.0,
         "reference": 38.0,
         "source": "https://tomboyx.com/products/scoop-soft-bra-x-black.js"
@@ -17772,6 +21838,12 @@ const products = [
         "price": 38.0,
         "reference": 38.0,
         "source": "https://tomboyx.com/products/racerback-soft-bra-x-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 38.0,
+        "reference": 38.0,
+        "source": "https://tomboyx.com/products/racerback-soft-bra-x-black.js"
       }
     ]
   },
@@ -17792,6 +21864,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:47+00:00",
+        "price": 26.0,
+        "reference": 26.0,
+        "source": "https://tomboyx.com/products/iconic-briefs-x-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 26.0,
         "reference": 26.0,
         "source": "https://tomboyx.com/products/iconic-briefs-x-black.js"
@@ -17818,6 +21896,12 @@ const products = [
         "price": 36.0,
         "reference": null,
         "source": "https://www.livetinted.com/products/hueguard.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 36.0,
+        "reference": null,
+        "source": "https://www.livetinted.com/products/hueguard.js"
       }
     ]
   },
@@ -17838,6 +21922,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://www.livetinted.com/products/skin-tint-spf-50-mineral-sunscreen-broad-spectrum.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 42.0,
         "reference": null,
         "source": "https://www.livetinted.com/products/skin-tint-spf-50-mineral-sunscreen-broad-spectrum.js"
@@ -17864,6 +21954,12 @@ const products = [
         "price": 42.0,
         "reference": null,
         "source": "https://www.livetinted.com/products/huelighter-highlighting-bronzer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://www.livetinted.com/products/huelighter-highlighting-bronzer.js"
       }
     ]
   },
@@ -17884,6 +21980,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:51+00:00",
+        "price": 71.96,
+        "reference": 89.95,
+        "source": "https://www.oofos.com/products/womens-oomega-oolala-sandal-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 71.96,
         "reference": 89.95,
         "source": "https://www.oofos.com/products/womens-oomega-oolala-sandal-black.js"
@@ -17910,6 +22012,12 @@ const products = [
         "price": 47.96,
         "reference": 59.95,
         "source": "https://www.oofos.com/products/mens-sandal-ooriginal-navy.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 47.96,
+        "reference": 59.95,
+        "source": "https://www.oofos.com/products/mens-sandal-ooriginal-navy.js"
       }
     ]
   },
@@ -17930,6 +22038,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 67.96,
+        "reference": 84.95,
+        "source": "https://www.oofos.com/products/mens-oocloog-luxe-clog-moroccan-blue.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 67.96,
         "reference": 84.95,
         "source": "https://www.oofos.com/products/mens-oocloog-luxe-clog-moroccan-blue.js"
@@ -18025,6 +22139,12 @@ const products = [
         "price": 60.0,
         "reference": null,
         "source": "https://wearebraindead.com/products/brain-dead-logohead-t-shirt-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 60.0,
+        "reference": null,
+        "source": "https://wearebraindead.com/products/brain-dead-logohead-t-shirt-black.js"
       }
     ]
   },
@@ -18045,6 +22165,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:48+00:00",
+        "price": 65.0,
+        "reference": null,
+        "source": "https://wearebraindead.com/products/wool-flannel-la-logo-head-6-panel-hat-blue.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 65.0,
         "reference": null,
         "source": "https://wearebraindead.com/products/wool-flannel-la-logo-head-6-panel-hat-blue.js"
@@ -18071,6 +22197,12 @@ const products = [
         "price": 175.0,
         "reference": null,
         "source": "https://wearebraindead.com/products/tani-post-modern-primitive-eye-protection-tortoise-1.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 175.0,
+        "reference": null,
+        "source": "https://wearebraindead.com/products/tani-post-modern-primitive-eye-protection-tortoise-1.js"
       }
     ]
   },
@@ -18091,6 +22223,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:48+00:00",
+        "price": 128.0,
+        "reference": 150.0,
+        "source": "https://tnuck.com/products/ambitious-sister-selvedge-501-jean.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 128.0,
         "reference": 150.0,
         "source": "https://tnuck.com/products/ambitious-sister-selvedge-501-jean.js"
@@ -18117,6 +22255,12 @@ const products = [
         "price": 194.0,
         "reference": 228.0,
         "source": "https://tnuck.com/products/antivenom-the-kick-it.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 194.0,
+        "reference": 228.0,
+        "source": "https://tnuck.com/products/antivenom-the-kick-it.js"
       }
     ]
   },
@@ -18137,6 +22281,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:49+00:00",
+        "price": 160.0,
+        "reference": 188.0,
+        "source": "https://tnuck.com/products/artisan-lexi-mid-rise-bowed-straight.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 160.0,
         "reference": 188.0,
         "source": "https://tnuck.com/products/artisan-lexi-mid-rise-bowed-straight.js"
@@ -18163,6 +22313,12 @@ const products = [
         "price": 65.0,
         "reference": 74.0,
         "source": "https://www.thirdlove.com/products/24-7-classic-t-shirt-bra-taupe.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 65.0,
+        "reference": 74.0,
+        "source": "https://www.thirdlove.com/products/24-7-classic-t-shirt-bra-taupe.js"
       }
     ]
   },
@@ -18186,6 +22342,12 @@ const products = [
         "price": 55.0,
         "reference": 68.0,
         "source": "https://www.thirdlove.com/products/sculpting-wireless-minimizer-taupe.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 55.0,
+        "reference": 68.0,
+        "source": "https://www.thirdlove.com/products/sculpting-wireless-minimizer-taupe.js"
       }
     ]
   },
@@ -18206,6 +22368,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 65.0,
+        "reference": 74.0,
+        "source": "https://www.thirdlove.com/products/24-7-classic-contour-plunge-bra-taupe.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 65.0,
         "reference": 74.0,
         "source": "https://www.thirdlove.com/products/24-7-classic-contour-plunge-bra-taupe.js"
@@ -19497,6 +23665,12 @@ const products = [
         "price": 258.0,
         "reference": null,
         "source": "https://www.motherdenim.com/products/the-hustler-roller-sneak-heirloom.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 258.0,
+        "reference": null,
+        "source": "https://www.motherdenim.com/products/the-hustler-roller-sneak-heirloom.js"
       }
     ]
   },
@@ -19517,6 +23691,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 288.0,
+        "reference": null,
+        "source": "https://www.motherdenim.com/products/the-reifler-early-blue.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 288.0,
         "reference": null,
         "source": "https://www.motherdenim.com/products/the-reifler-early-blue.js"
@@ -19888,6 +24068,12 @@ const products = [
         "price": 160.0,
         "reference": null,
         "source": "https://brightland.co/products/the-artist-series-set-2026.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 160.0,
+        "reference": null,
+        "source": "https://brightland.co/products/the-artist-series-set-2026.js"
       }
     ]
   },
@@ -19911,6 +24097,12 @@ const products = [
         "price": 89.0,
         "reference": null,
         "source": "https://brightland.co/products/the-duo-set-2026.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 89.0,
+        "reference": null,
+        "source": "https://brightland.co/products/the-duo-set-2026.js"
       }
     ]
   },
@@ -19931,6 +24123,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:58+00:00",
+        "price": 89.0,
+        "reference": null,
+        "source": "https://brightland.co/products/the-mini-olive-oil-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 89.0,
         "reference": null,
         "source": "https://brightland.co/products/the-mini-olive-oil-set.js"
@@ -19980,6 +24178,12 @@ const products = [
         "price": 28.0,
         "reference": null,
         "source": "https://jvnhair.com/products/complete-air-dry-cream.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 28.0,
+        "reference": null,
+        "source": "https://jvnhair.com/products/complete-air-dry-cream.js"
       }
     ]
   },
@@ -20000,6 +24204,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:55+00:00",
+        "price": 28.0,
+        "reference": 43.0,
+        "source": "https://jvnhair.com/products/instant-style-to-go-kit.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 28.0,
         "reference": 43.0,
         "source": "https://jvnhair.com/products/instant-style-to-go-kit.js"
@@ -20026,6 +24236,12 @@ const products = [
         "price": 12.75,
         "reference": null,
         "source": "https://oaktownspiceshop.com/products/umami-sea-salt.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 12.75,
+        "reference": null,
+        "source": "https://oaktownspiceshop.com/products/umami-sea-salt.js"
       }
     ]
   },
@@ -20046,6 +24262,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:57+00:00",
+        "price": 9.75,
+        "reference": null,
+        "source": "https://oaktownspiceshop.com/products/persian-lime-curry-rub.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 9.75,
         "reference": null,
         "source": "https://oaktownspiceshop.com/products/persian-lime-curry-rub.js"
@@ -20072,6 +24294,12 @@ const products = [
         "price": 8.75,
         "reference": null,
         "source": "https://oaktownspiceshop.com/products/paprika-spanish-smoked.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 8.75,
+        "reference": null,
+        "source": "https://oaktownspiceshop.com/products/paprika-spanish-smoked.js"
       }
     ]
   },
@@ -20092,6 +24320,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:48+00:00",
+        "price": 27.0,
+        "reference": null,
+        "source": "https://littlebipsy.com/products/short-sleeve-hoodie-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 27.0,
         "reference": null,
         "source": "https://littlebipsy.com/products/short-sleeve-hoodie-black.js"
@@ -20118,6 +24352,12 @@ const products = [
         "price": 18.0,
         "reference": null,
         "source": "https://littlebipsy.com/products/sock-3-pack-mix.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 18.0,
+        "reference": null,
+        "source": "https://littlebipsy.com/products/sock-3-pack-mix.js"
       }
     ]
   },
@@ -20138,6 +24378,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:49+00:00",
+        "price": 28.0,
+        "reference": 36.0,
+        "source": "https://littlebipsy.com/products/elevated-crewneck-grey.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 28.0,
         "reference": 36.0,
         "source": "https://littlebipsy.com/products/elevated-crewneck-grey.js"
@@ -20164,6 +24410,12 @@ const products = [
         "price": 63.0,
         "reference": 90.0,
         "source": "https://sundaycitizen.co/products/snug-blanket-hoodie.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 54.0,
+        "reference": 90.0,
+        "source": "https://sundaycitizen.co/products/snug-blanket-hoodie.js"
       }
     ]
   },
@@ -20187,6 +24439,12 @@ const products = [
         "price": 76.3,
         "reference": 109.0,
         "source": "https://sundaycitizen.co/products/muslin-cotton-kimono.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 65.4,
+        "reference": 109.0,
+        "source": "https://sundaycitizen.co/products/muslin-cotton-kimono.js"
       }
     ]
   },
@@ -20207,6 +24465,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:00+00:00",
+        "price": 57.0,
+        "reference": 95.0,
+        "source": "https://sundaycitizen.co/products/organic-french-terry-lounge-pant.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 57.0,
         "reference": 95.0,
         "source": "https://sundaycitizen.co/products/organic-french-terry-lounge-pant.js"
@@ -20233,6 +24497,12 @@ const products = [
         "price": 999.95,
         "reference": 1299.95,
         "source": "https://kammok.com/products/crosswing-instant-car-awning.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 999.95,
+        "reference": 1299.95,
+        "source": "https://kammok.com/products/crosswing-instant-car-awning.js"
       }
     ]
   },
@@ -20253,6 +24523,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:02+00:00",
+        "price": 289.95,
+        "reference": 339.95,
+        "source": "https://kammok.com/products/swiftlet-portable-hammock-stand.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 289.95,
         "reference": 339.95,
         "source": "https://kammok.com/products/swiftlet-portable-hammock-stand.js"
@@ -20279,6 +24555,12 @@ const products = [
         "price": 71.97,
         "reference": 119.95,
         "source": "https://kammok.com/products/field-camping-blanket.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 71.97,
+        "reference": 119.95,
+        "source": "https://kammok.com/products/field-camping-blanket.js"
       }
     ]
   },
@@ -20299,6 +24581,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 19.0,
+        "reference": 38.0,
+        "source": "https://sigmabeauty.com/products/f80-flatkabuki-chrome.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 19.0,
         "reference": 38.0,
         "source": "https://sigmabeauty.com/products/f80-flatkabuki-chrome.js"
@@ -20325,6 +24613,12 @@ const products = [
         "price": 18.0,
         "reference": 36.0,
         "source": "https://sigmabeauty.com/products/f43-soft-angled-cheek.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 18.0,
+        "reference": 36.0,
+        "source": "https://sigmabeauty.com/products/f43-soft-angled-cheek.js"
       }
     ]
   },
@@ -20345,6 +24639,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 18.0,
+        "reference": 36.0,
+        "source": "https://sigmabeauty.com/products/f11-soft-sculpt.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 18.0,
         "reference": 36.0,
         "source": "https://sigmabeauty.com/products/f11-soft-sculpt.js"
@@ -20371,6 +24671,12 @@ const products = [
         "price": 29.5,
         "reference": 31.0,
         "source": "https://versedskin.com/products/day-dissolve.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 29.5,
+        "reference": 31.0,
+        "source": "https://versedskin.com/products/day-dissolve.js"
       }
     ]
   },
@@ -20391,6 +24697,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:53+00:00",
+        "price": 14.99,
+        "reference": null,
+        "source": "https://versedskin.com/products/dew-point.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 14.99,
         "reference": null,
         "source": "https://versedskin.com/products/dew-point.js"
@@ -20417,6 +24729,12 @@ const products = [
         "price": 17.99,
         "reference": null,
         "source": "https://versedskin.com/products/press-restart-lotion.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 17.99,
+        "reference": null,
+        "source": "https://versedskin.com/products/press-restart-lotion.js"
       }
     ]
   },
@@ -20437,6 +24755,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:48+00:00",
+        "price": 266.0,
+        "reference": null,
+        "source": "https://nooworks.com/products/canvas-jacket-wolverine.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 266.0,
         "reference": null,
         "source": "https://nooworks.com/products/canvas-jacket-wolverine.js"
@@ -20463,6 +24787,12 @@ const products = [
         "price": 42.0,
         "reference": null,
         "source": "https://nooworks.com/products/the-diner-puzzle.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://nooworks.com/products/the-diner-puzzle.js"
       }
     ]
   },
@@ -20483,6 +24813,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:48+00:00",
+        "price": 218.0,
+        "reference": null,
+        "source": "https://nooworks.com/products/twill-shorty-jacket-sondler-cat.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 218.0,
         "reference": null,
         "source": "https://nooworks.com/products/twill-shorty-jacket-sondler-cat.js"
@@ -20509,6 +24845,12 @@ const products = [
         "price": 104.0,
         "reference": 130.0,
         "source": "https://birdies.com/products/womens-flats-new-starling-black-velvet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 104.0,
+        "reference": 130.0,
+        "source": "https://birdies.com/products/womens-flats-new-starling-black-velvet.js"
       }
     ]
   },
@@ -20529,6 +24871,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 128.0,
+        "reference": 160.0,
+        "source": "https://birdies.com/products/womens-flats-hummingbird-tan-openweave.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 128.0,
         "reference": 160.0,
         "source": "https://birdies.com/products/womens-flats-hummingbird-tan-openweave.js"
@@ -20555,6 +24903,12 @@ const products = [
         "price": 150.0,
         "reference": null,
         "source": "https://birdies.com/products/womens-flats-hummingbird-noir-leather.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 150.0,
+        "reference": null,
+        "source": "https://birdies.com/products/womens-flats-hummingbird-noir-leather.js"
       }
     ]
   },
@@ -20575,6 +24929,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:05+00:00",
+        "price": 42.99,
+        "reference": null,
+        "source": "https://crankbrothers.com/products/m20.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 42.99,
         "reference": null,
         "source": "https://crankbrothers.com/products/m20.js"
@@ -20601,6 +24961,12 @@ const products = [
         "price": 39.99,
         "reference": null,
         "source": "https://crankbrothers.com/products/m19.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 39.99,
+        "reference": null,
+        "source": "https://crankbrothers.com/products/m19.js"
       }
     ]
   },
@@ -20621,6 +24987,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:06+00:00",
+        "price": 64.99,
+        "reference": null,
+        "source": "https://crankbrothers.com/products/stamp-1-gen-2-large.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 64.99,
         "reference": null,
         "source": "https://crankbrothers.com/products/stamp-1-gen-2-large.js"
@@ -20647,6 +25019,12 @@ const products = [
         "price": 239.0,
         "reference": null,
         "source": "https://www.dl1961.com/products/bridget-mid-rise-bootcut-33-hail.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 239.0,
+        "reference": null,
+        "source": "https://www.dl1961.com/products/bridget-mid-rise-bootcut-33-hail.js"
       }
     ]
   },
@@ -20667,6 +25045,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:47+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.dl1961.com/products/brady-b-slim-birch.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 45.0,
         "reference": null,
         "source": "https://www.dl1961.com/products/brady-b-slim-birch.js"
@@ -20693,6 +25077,12 @@ const products = [
         "price": 49.0,
         "reference": null,
         "source": "https://www.dl1961.com/products/brady-b-slim-ferret.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 49.0,
+        "reference": null,
+        "source": "https://www.dl1961.com/products/brady-b-slim-ferret.js"
       }
     ]
   },
@@ -20713,6 +25103,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:51+00:00",
+        "price": 64.99,
+        "reference": 129.95,
+        "source": "https://kizik.com/products/mens-athens-blackout.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 64.99,
         "reference": 129.95,
         "source": "https://kizik.com/products/mens-athens-blackout.js"
@@ -20762,6 +25158,12 @@ const products = [
         "price": 49.99,
         "reference": 119.99,
         "source": "https://kizik.com/products/womens-milan-bone.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 49.99,
+        "reference": 119.99,
+        "source": "https://kizik.com/products/womens-milan-bone.js"
       }
     ]
   },
@@ -20782,6 +25184,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:02+00:00",
+        "price": 74.96,
+        "reference": 99.95,
+        "source": "https://rumpl.com/products/original-puffy-blanket-grand-teton-national-park.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 74.96,
         "reference": 99.95,
         "source": "https://rumpl.com/products/original-puffy-blanket-grand-teton-national-park.js"
@@ -20808,6 +25216,12 @@ const products = [
         "price": 52.46,
         "reference": 69.95,
         "source": "https://rumpl.com/products/pack-mat-puzzled-blue.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 52.46,
+        "reference": 69.95,
+        "source": "https://rumpl.com/products/pack-mat-puzzled-blue.js"
       }
     ]
   },
@@ -20828,6 +25242,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:03+00:00",
+        "price": 99.95,
+        "reference": null,
+        "source": "https://rumpl.com/products/gametime-puffy-blanket-blue.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 99.95,
         "reference": null,
         "source": "https://rumpl.com/products/gametime-puffy-blanket-blue.js"
@@ -20854,6 +25274,12 @@ const products = [
         "price": 68.0,
         "reference": null,
         "source": "https://flamingoestate.com/products/roma-heirloom-tomato-soy-wax-candle.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 68.0,
+        "reference": null,
+        "source": "https://flamingoestate.com/products/roma-heirloom-tomato-soy-wax-candle.js"
       }
     ]
   },
@@ -20874,6 +25300,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:58+00:00",
+        "price": 50.0,
+        "reference": null,
+        "source": "https://flamingoestate.com/products/heritage-extra-virgin-olive-oil.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 50.0,
         "reference": null,
         "source": "https://flamingoestate.com/products/heritage-extra-virgin-olive-oil.js"
@@ -20900,6 +25332,12 @@ const products = [
         "price": 92.0,
         "reference": null,
         "source": "https://flamingoestate.com/products/the-tablemates.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 92.0,
+        "reference": null,
+        "source": "https://flamingoestate.com/products/the-tablemates.js"
       }
     ]
   },
@@ -20920,6 +25358,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 65.0,
+        "reference": null,
+        "source": "https://necessaire.com/products/the-body-retinol.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 65.0,
         "reference": null,
         "source": "https://necessaire.com/products/the-body-retinol.js"
@@ -20946,6 +25390,12 @@ const products = [
         "price": 52.0,
         "reference": null,
         "source": "https://necessaire.com/products/the-body-lotion-450-ml-multi-peptide.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 52.0,
+        "reference": null,
+        "source": "https://necessaire.com/products/the-body-lotion-450-ml-multi-peptide.js"
       }
     ]
   },
@@ -20966,6 +25416,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://necessaire.com/products/the-body-wash-pump-eucalyptus.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 42.0,
         "reference": null,
         "source": "https://necessaire.com/products/the-body-wash-pump-eucalyptus.js"
@@ -20992,6 +25448,12 @@ const products = [
         "price": 248.0,
         "reference": null,
         "source": "https://citizensofhumanity.com/products/adler-slim-cotton-silk-denim-indio.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 248.0,
+        "reference": null,
+        "source": "https://citizensofhumanity.com/products/adler-slim-cotton-silk-denim-indio.js"
       }
     ]
   },
@@ -21012,6 +25474,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 268.0,
+        "reference": null,
+        "source": "https://citizensofhumanity.com/products/elijah-straight-cotton-silk-denim-indio.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 268.0,
         "reference": null,
         "source": "https://citizensofhumanity.com/products/elijah-straight-cotton-silk-denim-indio.js"
@@ -21038,6 +25506,12 @@ const products = [
         "price": 98.0,
         "reference": null,
         "source": "https://citizensofhumanity.com/products/everyday-short-sleeve-tee-white.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 98.0,
+        "reference": null,
+        "source": "https://citizensofhumanity.com/products/everyday-short-sleeve-tee-white.js"
       }
     ]
   },
@@ -21058,6 +25532,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://koparibeauty.com/products/sun-shield-body-glow-broad-spectrum-spf-50-sunscreen.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 42.0,
         "reference": null,
         "source": "https://koparibeauty.com/products/sun-shield-body-glow-broad-spectrum-spf-50-sunscreen.js"
@@ -21084,6 +25564,12 @@ const products = [
         "price": 42.0,
         "reference": null,
         "source": "https://koparibeauty.com/products/ultra-restore-body-butter-with-hyaluronic-acid.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://koparibeauty.com/products/ultra-restore-body-butter-with-hyaluronic-acid.js"
       }
     ]
   },
@@ -21104,6 +25590,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 39.0,
+        "reference": null,
+        "source": "https://koparibeauty.com/products/pink-glow-exfoliating-body-polish.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 39.0,
         "reference": null,
         "source": "https://koparibeauty.com/products/pink-glow-exfoliating-body-polish.js"
@@ -21130,6 +25622,12 @@ const products = [
         "price": 8.99,
         "reference": 11.99,
         "source": "https://spicewallabrand.com/products/classic-chicken-seasoning.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 8.99,
+        "reference": 11.99,
+        "source": "https://spicewallabrand.com/products/classic-chicken-seasoning.js"
       }
     ]
   },
@@ -21150,6 +25648,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:59+00:00",
+        "price": 8.99,
+        "reference": 11.99,
+        "source": "https://spicewallabrand.com/products/jugaad-it.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 8.99,
         "reference": 11.99,
         "source": "https://spicewallabrand.com/products/jugaad-it.js"
@@ -21176,6 +25680,12 @@ const products = [
         "price": 8.99,
         "reference": 11.99,
         "source": "https://spicewallabrand.com/products/chef-shuai-wang-sichuan-hot-chicken-spice.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 8.99,
+        "reference": 11.99,
+        "source": "https://spicewallabrand.com/products/chef-shuai-wang-sichuan-hot-chicken-spice.js"
       }
     ]
   },
@@ -21196,6 +25706,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:59+00:00",
+        "price": 40.0,
+        "reference": 94.99,
+        "source": "https://stasherbag.com/products/steal-bowls-3-pack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 40.0,
         "reference": 94.99,
         "source": "https://stasherbag.com/products/steal-bowls-3-pack.js"
@@ -21222,6 +25738,12 @@ const products = [
         "price": 5.0,
         "reference": 13.99,
         "source": "https://stasherbag.com/products/5-sandwich-steal.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 5.0,
+        "reference": 13.99,
+        "source": "https://stasherbag.com/products/5-sandwich-steal.js"
       }
     ]
   },
@@ -21242,6 +25764,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:00+00:00",
+        "price": 7.0,
+        "reference": 20.99,
+        "source": "https://stasherbag.com/products/7-stand-up-mini-warehouse-steal.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 7.0,
         "reference": 20.99,
         "source": "https://stasherbag.com/products/7-stand-up-mini-warehouse-steal.js"
@@ -21291,6 +25819,12 @@ const products = [
         "price": 148.0,
         "reference": 198.0,
         "source": "https://draperjames.com/products/cynthia-dress-in-floral-embroidery.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 148.0,
+        "reference": 198.0,
+        "source": "https://draperjames.com/products/cynthia-dress-in-floral-embroidery.js"
       }
     ]
   },
@@ -21311,6 +25845,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:48+00:00",
+        "price": 68.0,
+        "reference": null,
+        "source": "https://draperjames.com/products/linda-pajama-set-in-hydrangeas.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 68.0,
         "reference": null,
         "source": "https://draperjames.com/products/linda-pajama-set-in-hydrangeas.js"
@@ -21337,6 +25877,12 @@ const products = [
         "price": 14.0,
         "reference": null,
         "source": "https://diasporaco.com/products/padma-lakshmis-gunpowder-podi.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 14.0,
+        "reference": null,
+        "source": "https://diasporaco.com/products/padma-lakshmis-gunpowder-podi.js"
       }
     ]
   },
@@ -21357,6 +25903,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:58+00:00",
+        "price": 70.0,
+        "reference": 76.0,
+        "source": "https://diasporaco.com/products/the-diaspora-spice-co-essentials-6-pack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 70.0,
         "reference": 76.0,
         "source": "https://diasporaco.com/products/the-diaspora-spice-co-essentials-6-pack.js"
@@ -21383,6 +25935,12 @@ const products = [
         "price": 35.0,
         "reference": null,
         "source": "https://diasporaco.com/products/the-diaspora-co-cookbook.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 35.0,
+        "reference": null,
+        "source": "https://diasporaco.com/products/the-diaspora-co-cookbook.js"
       }
     ]
   },
@@ -21403,6 +25961,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 221.25,
+        "reference": 295.0,
+        "source": "https://taftclothing.com/products/the-tommy-in-duskwood-floral.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 221.25,
         "reference": 295.0,
         "source": "https://taftclothing.com/products/the-tommy-in-duskwood-floral.js"
@@ -21429,6 +25993,12 @@ const products = [
         "price": 288.75,
         "reference": 385.0,
         "source": "https://taftclothing.com/products/the-rome-dress-boot-in-black-floral.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 288.75,
+        "reference": 385.0,
+        "source": "https://taftclothing.com/products/the-rome-dress-boot-in-black-floral.js"
       }
     ]
   },
@@ -21449,6 +26019,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:51+00:00",
+        "price": 168.75,
+        "reference": 225.0,
+        "source": "https://taftclothing.com/products/the-james-sneaker-in-white.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 168.75,
         "reference": 225.0,
         "source": "https://taftclothing.com/products/the-james-sneaker-in-white.js"
@@ -21475,6 +26051,12 @@ const products = [
         "price": 119.95,
         "reference": 144.9,
         "source": "https://fenix-store.com/products/fenix-pd36r-pro-2800-lumen-flashlight.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 119.95,
+        "reference": 144.9,
+        "source": "https://fenix-store.com/products/fenix-pd36r-pro-2800-lumen-flashlight.js"
       }
     ]
   },
@@ -21495,6 +26077,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:05+00:00",
+        "price": 99.95,
+        "reference": 129.9,
+        "source": "https://fenix-store.com/products/fenix-hm70r-21700-rechargeable-headlamp-1600-lumens.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 99.95,
         "reference": 129.9,
         "source": "https://fenix-store.com/products/fenix-hm70r-21700-rechargeable-headlamp-1600-lumens.js"
@@ -21521,6 +26109,12 @@ const products = [
         "price": 79.95,
         "reference": null,
         "source": "https://fenix-store.com/products/fenix-pd35-v3-0-everyday-carry-flashlight-1700-lumens.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 79.95,
+        "reference": null,
+        "source": "https://fenix-store.com/products/fenix-pd35-v3-0-everyday-carry-flashlight-1700-lumens.js"
       }
     ]
   },
@@ -21541,6 +26135,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:55+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://daehair.com/products/mini-vegan-detangle-style-brush.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 20.0,
         "reference": null,
         "source": "https://daehair.com/products/mini-vegan-detangle-style-brush.js"
@@ -21567,6 +26167,12 @@ const products = [
         "price": 30.0,
         "reference": null,
         "source": "https://daehair.com/products/cactus-fruit-3-in-1-styling-cream-vanilla-dae-beam.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 30.0,
+        "reference": null,
+        "source": "https://daehair.com/products/cactus-fruit-3-in-1-styling-cream-vanilla-dae-beam.js"
       }
     ]
   },
@@ -21587,6 +26193,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:55+00:00",
+        "price": 36.0,
+        "reference": null,
+        "source": "https://daehair.com/products/taming-wand-duo.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 36.0,
         "reference": null,
         "source": "https://daehair.com/products/taming-wand-duo.js"
@@ -21613,6 +26225,12 @@ const products = [
         "price": 18.75,
         "reference": 25.0,
         "source": "https://flybyjing.com/products/mini-spice-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 18.75,
+        "reference": 25.0,
+        "source": "https://flybyjing.com/products/mini-spice-set.js"
       }
     ]
   },
@@ -21633,6 +26251,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:57+00:00",
+        "price": 54.0,
+        "reference": 90.0,
+        "source": "https://flybyjing.com/products/ultimate-noodle-variety-pack.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 54.0,
         "reference": 90.0,
         "source": "https://flybyjing.com/products/ultimate-noodle-variety-pack.js"
@@ -21659,6 +26283,12 @@ const products = [
         "price": 84.0,
         "reference": 120.0,
         "source": "https://flybyjing.com/products/sichuan-flavor-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 84.0,
+        "reference": 120.0,
+        "source": "https://flybyjing.com/products/sichuan-flavor-set.js"
       }
     ]
   },
@@ -21679,6 +26309,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 110.0,
+        "reference": 110.0,
+        "source": "https://www.cosabella.com/products/allure-cropped-cami-black-en.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 110.0,
         "reference": 110.0,
         "source": "https://www.cosabella.com/products/allure-cropped-cami-black-en.js"
@@ -21705,6 +26341,12 @@ const products = [
         "price": 95.0,
         "reference": 95.0,
         "source": "https://www.cosabella.com/products/paradiso-bandeau-bra-mandorla-en.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 95.0,
+        "reference": 95.0,
+        "source": "https://www.cosabella.com/products/paradiso-bandeau-bra-mandorla-en.js"
       }
     ]
   },
@@ -21725,6 +26367,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:47+00:00",
+        "price": 110.0,
+        "reference": 110.0,
+        "source": "https://www.cosabella.com/products/paradiso-curvy-bralette-mandorla-en.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 110.0,
         "reference": 110.0,
         "source": "https://www.cosabella.com/products/paradiso-curvy-bralette-mandorla-en.js"
@@ -21751,6 +26399,12 @@ const products = [
         "price": 108.75,
         "reference": 145.0,
         "source": "https://www.lemsshoes.com/products/mens-trail-blazer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 108.75,
+        "reference": 145.0,
+        "source": "https://www.lemsshoes.com/products/mens-trail-blazer.js"
       }
     ]
   },
@@ -21771,6 +26425,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:51+00:00",
+        "price": 108.75,
+        "reference": 145.0,
+        "source": "https://www.lemsshoes.com/products/womens-trail-blazer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 108.75,
         "reference": 145.0,
         "source": "https://www.lemsshoes.com/products/womens-trail-blazer.js"
@@ -21797,6 +26457,12 @@ const products = [
         "price": 157.5,
         "reference": 210.0,
         "source": "https://www.lemsshoes.com/products/mens-boulder-summit-waterproof.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 157.5,
+        "reference": 210.0,
+        "source": "https://www.lemsshoes.com/products/mens-boulder-summit-waterproof.js"
       }
     ]
   },
@@ -21817,6 +26483,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:55+00:00",
+        "price": 17.5,
+        "reference": null,
+        "source": "https://ptscoffee.com/products/flying-monkey-espresso.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 17.5,
         "reference": null,
         "source": "https://ptscoffee.com/products/flying-monkey-espresso.js"
@@ -21843,6 +26515,12 @@ const products = [
         "price": 18.0,
         "reference": null,
         "source": "https://ptscoffee.com/products/ad-astra.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 18.0,
+        "reference": null,
+        "source": "https://ptscoffee.com/products/ad-astra.js"
       }
     ]
   },
@@ -21863,6 +26541,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:56+00:00",
+        "price": 17.5,
+        "reference": null,
+        "source": "https://ptscoffee.com/products/john-brown.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 17.5,
         "reference": null,
         "source": "https://ptscoffee.com/products/john-brown.js"
@@ -21889,6 +26573,12 @@ const products = [
         "price": 20.0,
         "reference": null,
         "source": "https://lovekinship.com/products/self-reflect-zinc-oxide-mineral-sunscreen.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://lovekinship.com/products/self-reflect-zinc-oxide-mineral-sunscreen.js"
       }
     ]
   },
@@ -21909,6 +26599,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:54+00:00",
+        "price": 24.0,
+        "reference": null,
+        "source": "https://lovekinship.com/products/supermello-gel-cream-moisturizer.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 24.0,
         "reference": null,
         "source": "https://lovekinship.com/products/supermello-gel-cream-moisturizer.js"
@@ -21935,6 +26631,12 @@ const products = [
         "price": 16.0,
         "reference": null,
         "source": "https://lovekinship.com/products/naked-papaya-gentle-enzyme-cleanser.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 16.0,
+        "reference": null,
+        "source": "https://lovekinship.com/products/naked-papaya-gentle-enzyme-cleanser.js"
       }
     ]
   },
@@ -21955,6 +26657,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:05+00:00",
+        "price": 94.0,
+        "reference": 119.0,
+        "source": "https://loogguitars.com/products/loog-mini-kids-guitar.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 94.0,
         "reference": 119.0,
         "source": "https://loogguitars.com/products/loog-mini-kids-guitar.js"
@@ -21981,6 +26689,12 @@ const products = [
         "price": 199.0,
         "reference": 299.0,
         "source": "https://loogguitars.com/products/loog-piano.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 199.0,
+        "reference": 299.0,
+        "source": "https://loogguitars.com/products/loog-piano.js"
       }
     ]
   },
@@ -22001,6 +26715,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:05+00:00",
+        "price": 129.0,
+        "reference": 169.0,
+        "source": "https://loogguitars.com/products/loog-pro-6-acoustic-natural.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 129.0,
         "reference": 169.0,
         "source": "https://loogguitars.com/products/loog-pro-6-acoustic-natural.js"
@@ -22027,6 +26747,12 @@ const products = [
         "price": 20.8,
         "reference": 26.0,
         "source": "https://thrivecausemetics.com/products/liquid-lash-extensions-mascara.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 20.8,
+        "reference": 26.0,
+        "source": "https://thrivecausemetics.com/products/liquid-lash-extensions-mascara.js"
       }
     ]
   },
@@ -22047,6 +26773,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 20.8,
+        "reference": 26.0,
+        "source": "https://thrivecausemetics.com/products/brilliant-eye-brightener.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 20.8,
         "reference": 26.0,
         "source": "https://thrivecausemetics.com/products/brilliant-eye-brightener.js"
@@ -22073,6 +26805,12 @@ const products = [
         "price": 19.2,
         "reference": 24.0,
         "source": "https://thrivecausemetics.com/products/waterproof-eyeliner.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 19.2,
+        "reference": 24.0,
+        "source": "https://thrivecausemetics.com/products/waterproof-eyeliner.js"
       }
     ]
   },
@@ -22093,6 +26831,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 12.99,
+        "reference": null,
+        "source": "https://www.milanicosmetics.com/products/fruit-fetish-lip-oils.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 12.99,
         "reference": null,
         "source": "https://www.milanicosmetics.com/products/fruit-fetish-lip-oils.js"
@@ -22119,6 +26863,12 @@ const products = [
         "price": 18.49,
         "reference": null,
         "source": "https://www.milanicosmetics.com/products/conceal-perfect-blur-out-skin-tint.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 18.49,
+        "reference": null,
+        "source": "https://www.milanicosmetics.com/products/conceal-perfect-blur-out-skin-tint.js"
       }
     ]
   },
@@ -22139,6 +26889,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:52+00:00",
+        "price": 13.99,
+        "reference": null,
+        "source": "https://www.milanicosmetics.com/products/make-it-last-setting-spray-prime-correct-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 13.99,
         "reference": null,
         "source": "https://www.milanicosmetics.com/products/make-it-last-setting-spray-prime-correct-set.js"
@@ -22165,6 +26921,12 @@ const products = [
         "price": 131.21,
         "reference": 174.95,
         "source": "https://eaglesnestoutfittersinc.com/products/parklite-hammock-chair-stand.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 131.21,
+        "reference": 174.95,
+        "source": "https://eaglesnestoutfittersinc.com/products/parklite-hammock-chair-stand.js"
       }
     ]
   },
@@ -22185,6 +26947,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:02+00:00",
+        "price": 187.46,
+        "reference": 249.95,
+        "source": "https://eaglesnestoutfittersinc.com/products/parkway-adjustable-hammock-stand.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 187.46,
         "reference": 249.95,
         "source": "https://eaglesnestoutfittersinc.com/products/parkway-adjustable-hammock-stand.js"
@@ -22211,6 +26979,12 @@ const products = [
         "price": 262.46,
         "reference": 349.95,
         "source": "https://eaglesnestoutfittersinc.com/products/nomad-hammock-stand.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 262.46,
+        "reference": 349.95,
+        "source": "https://eaglesnestoutfittersinc.com/products/nomad-hammock-stand.js"
       }
     ]
   },
@@ -22231,6 +27005,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:04+00:00",
+        "price": 799.95,
+        "reference": 999.95,
+        "source": "https://burley.com/products/dlite-x.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 799.95,
         "reference": 999.95,
         "source": "https://burley.com/products/dlite-x.js"
@@ -22257,6 +27037,12 @@ const products = [
         "price": 479.96,
         "reference": 599.95,
         "source": "https://burley.com/products/hopper-bike-trailer-wagon.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 479.96,
+        "reference": 599.95,
+        "source": "https://burley.com/products/hopper-bike-trailer-wagon.js"
       }
     ]
   },
@@ -22277,6 +27063,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:05+00:00",
+        "price": 519.96,
+        "reference": 649.95,
+        "source": "https://burley.com/products/bark-ranger.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 519.96,
         "reference": 649.95,
         "source": "https://burley.com/products/bark-ranger.js"
@@ -22303,6 +27095,12 @@ const products = [
         "price": 12.75,
         "reference": 17.0,
         "source": "https://swiftwick.com/products/aspire-zero.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 12.75,
+        "reference": 17.0,
+        "source": "https://swiftwick.com/products/aspire-zero.js"
       }
     ]
   },
@@ -22323,6 +27121,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 12.75,
+        "reference": 17.0,
+        "source": "https://swiftwick.com/products/aspire-ankle-run.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 12.75,
         "reference": 17.0,
         "source": "https://swiftwick.com/products/aspire-ankle-run.js"
@@ -22349,6 +27153,12 @@ const products = [
         "price": 18.0,
         "reference": 24.0,
         "source": "https://swiftwick.com/products/flite-xt-five.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 18.0,
+        "reference": 24.0,
+        "source": "https://swiftwick.com/products/flite-xt-five.js"
       }
     ]
   },
@@ -22369,6 +27179,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:02+00:00",
+        "price": 209.99,
+        "reference": 209.99,
+        "source": "https://jlab.com/products/epic-lux-lab-edition-anc-over-ear-headphones-black.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 209.99,
         "reference": 209.99,
         "source": "https://jlab.com/products/epic-lux-lab-edition-anc-over-ear-headphones-black.js"
@@ -22395,6 +27211,12 @@ const products = [
         "price": 40.99,
         "reference": 84.99,
         "source": "https://jlab.com/products/jbuds-lux-anc-headphones-sage.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 40.99,
+        "reference": 84.99,
+        "source": "https://jlab.com/products/jbuds-lux-anc-headphones-sage.js"
       }
     ]
   },
@@ -22415,6 +27237,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:03+00:00",
+        "price": 45.99,
+        "reference": 99.99,
+        "source": "https://jlab.com/products/jbuds-lux-anc-jelle-headphones-royal-caviar.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 45.99,
         "reference": 99.99,
         "source": "https://jlab.com/products/jbuds-lux-anc-jelle-headphones-royal-caviar.js"
@@ -22441,6 +27269,12 @@ const products = [
         "price": 688.0,
         "reference": null,
         "source": "https://auratenewyork.com/products/white-sapphire-tennis-necklace.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 688.0,
+        "reference": null,
+        "source": "https://auratenewyork.com/products/white-sapphire-tennis-necklace.js"
       }
     ]
   },
@@ -22461,6 +27295,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:56+00:00",
+        "price": 388.0,
+        "reference": null,
+        "source": "https://auratenewyork.com/products/white-sapphire-tennis-bracelet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 388.0,
         "reference": null,
         "source": "https://auratenewyork.com/products/white-sapphire-tennis-bracelet.js"
@@ -22487,6 +27327,12 @@ const products = [
         "price": 498.0,
         "reference": null,
         "source": "https://auratenewyork.com/products/connection-necklace.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 498.0,
+        "reference": null,
+        "source": "https://auratenewyork.com/products/connection-necklace.js"
       }
     ]
   },
@@ -22507,6 +27353,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:53+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.dieuxskin.com/products/instant-angel.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 45.0,
         "reference": null,
         "source": "https://www.dieuxskin.com/products/instant-angel.js"
@@ -22533,6 +27385,12 @@ const products = [
         "price": 64.0,
         "reference": 87.0,
         "source": "https://www.dieuxskin.com/products/star-powered-skin-gift-set.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 64.0,
+        "reference": 87.0,
+        "source": "https://www.dieuxskin.com/products/star-powered-skin-gift-set.js"
       }
     ]
   },
@@ -22553,6 +27411,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:53+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://www.dieuxskin.com/products/firm-revival-hydroretinal-firming-serum.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 42.0,
         "reference": null,
         "source": "https://www.dieuxskin.com/products/firm-revival-hydroretinal-firming-serum.js"
@@ -22579,6 +27443,12 @@ const products = [
         "price": 26.4,
         "reference": 44.0,
         "source": "https://www.kickeepants.com/products/print-layette-ruffle-footie-with-snaps-in-feather-contrast-stripe.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 26.4,
+        "reference": 44.0,
+        "source": "https://www.kickeepants.com/products/print-layette-ruffle-footie-with-snaps-in-feather-contrast-stripe.js"
       }
     ]
   },
@@ -22599,6 +27469,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:50+00:00",
+        "price": 27.6,
+        "reference": 46.0,
+        "source": "https://www.kickeepants.com/products/long-sleeve-full-graphic-pajama-set-in-midnight-skeleton.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 27.6,
         "reference": 46.0,
         "source": "https://www.kickeepants.com/products/long-sleeve-full-graphic-pajama-set-in-midnight-skeleton.js"
@@ -22625,6 +27501,12 @@ const products = [
         "price": 22.08,
         "reference": 46.0,
         "source": "https://www.kickeepants.com/products/print-long-sleeve-pajama-set-in-melody-sugar-plum.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 22.08,
+        "reference": 46.0,
+        "source": "https://www.kickeepants.com/products/print-long-sleeve-pajama-set-in-melody-sugar-plum.js"
       }
     ]
   },
@@ -22645,6 +27527,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:46+00:00",
+        "price": 238.0,
+        "reference": null,
+        "source": "https://agolde.com/products/low-curve-jean-force.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 238.0,
         "reference": null,
         "source": "https://agolde.com/products/low-curve-jean-force.js"
@@ -22671,6 +27559,12 @@ const products = [
         "price": 238.0,
         "reference": null,
         "source": "https://agolde.com/products/ren-jean-fortune-cookie.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 238.0,
+        "reference": null,
+        "source": "https://agolde.com/products/ren-jean-fortune-cookie.js"
       }
     ]
   },
@@ -22694,6 +27588,12 @@ const products = [
         "price": 218.0,
         "reference": null,
         "source": "https://agolde.com/products/harper-jean-mid-rise-relaxed-straight-hush.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
+        "price": 218.0,
+        "reference": null,
+        "source": "https://agolde.com/products/harper-jean-mid-rise-relaxed-straight-hush.js"
       }
     ]
   },
@@ -22714,6 +27614,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:57:59+00:00",
+        "price": 359.0,
+        "reference": null,
+        "source": "https://schoolhouse.com/products/stillwater-quilt.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 359.0,
         "reference": null,
         "source": "https://schoolhouse.com/products/stillwater-quilt.js"
@@ -22760,6 +27666,12 @@ const products = [
     "history": [
       {
         "date": "2026-11-30T02:58:00+00:00",
+        "price": 229.0,
+        "reference": null,
+        "source": "https://schoolhouse.com/products/peak-stitch-duvet.js"
+      },
+      {
+        "date": "2026-11-30T18:03:46+00:00",
         "price": 229.0,
         "reference": null,
         "source": "https://schoolhouse.com/products/peak-stitch-duvet.js"
@@ -22833,5 +27745,1385 @@ const products = [
     ],
     "selection": "Retailer catalog pick; sales rank unverified",
     "selectionSource": "https://www.michaels.com/product/12-x-12-latching-storage-case-by-simply-tidy-10158883"
+  },
+  {
+    "store": "Bombas",
+    "name": "Women's Tri-Block Ankle Sock 6-Pack",
+    "variant": "rose white mix / s",
+    "url": "https://shop.bombas.com/products/womens-tri-block-marl-ankle-sock-6-pack?variant=47902473421154",
+    "price": 78.3,
+    "reference": 87.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://shop.bombas.com/products/womens-tri-block-marl-ankle-sock-6-pack.js",
+    "variantId": "47902473421154",
+    "image": "img/variant-a6b47c9d9864b61a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://shop.bombas.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 78.3,
+        "reference": 87.0,
+        "source": "https://shop.bombas.com/products/womens-tri-block-marl-ankle-sock-6-pack.js"
+      }
+    ]
+  },
+  {
+    "store": "Bombas",
+    "name": "Women's Tri-Block Ankle Sock",
+    "variant": "grey lavender / s",
+    "url": "https://shop.bombas.com/products/womens-tri-block-ankle-sock?variant=21236943814741",
+    "price": 14.5,
+    "reference": null,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://shop.bombas.com/products/womens-tri-block-ankle-sock.js",
+    "variantId": "21236943814741",
+    "image": "img/variant-76041e7c41b29bc1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://shop.bombas.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 14.5,
+        "reference": null,
+        "source": "https://shop.bombas.com/products/womens-tri-block-ankle-sock.js"
+      }
+    ]
+  },
+  {
+    "store": "Bombas",
+    "name": "Men\u2019s Tri-Block Ankle Sock 6-pack",
+    "variant": "charcoal navy mix / xl",
+    "url": "https://shop.bombas.com/products/mens-tri-block-marl-ankle-sock-6-pack?variant=47902471979362",
+    "price": 78.3,
+    "reference": 87.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://shop.bombas.com/products/mens-tri-block-marl-ankle-sock-6-pack.js",
+    "variantId": "47902471979362",
+    "image": "img/variant-de4476ee9f5dc339.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://shop.bombas.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 78.3,
+        "reference": 87.0,
+        "source": "https://shop.bombas.com/products/mens-tri-block-marl-ankle-sock-6-pack.js"
+      }
+    ]
+  },
+  {
+    "store": "Kyte Baby",
+    "name": "Toddler Hooded Bath Towel in Cloud",
+    "variant": "Cloud / Toddler",
+    "url": "https://kytebaby.com/products/toddler-hooded-bath-towel-in-cloud?variant=39312452943983",
+    "price": 65.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://kytebaby.com/products/toddler-hooded-bath-towel-in-cloud.js",
+    "variantId": "39312452943983",
+    "image": "img/variant-e04ff3bee3fe123e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kytebaby.com/collections/all-products-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 65.0,
+        "reference": null,
+        "source": "https://kytebaby.com/products/toddler-hooded-bath-towel-in-cloud.js"
+      }
+    ]
+  },
+  {
+    "store": "Kyte Baby",
+    "name": "Sleep Bag in Blush 1.0",
+    "variant": "Blush / M",
+    "url": "https://kytebaby.com/products/sleep-bag-in-blush-1-0?variant=20740218388591",
+    "price": 58.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://kytebaby.com/products/sleep-bag-in-blush-1-0.js",
+    "variantId": "20740218388591",
+    "image": "img/variant-1ea507ba36e07790.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kytebaby.com/collections/all-products-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 58.0,
+        "reference": null,
+        "source": "https://kytebaby.com/products/sleep-bag-in-blush-1-0.js"
+      }
+    ]
+  },
+  {
+    "store": "Kyte Baby",
+    "name": "Zippered Footie in Slate",
+    "variant": "Slate / Preemie",
+    "url": "https://kytebaby.com/products/zippered-footie-in-slate?variant=40642874081391",
+    "price": 38.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://kytebaby.com/products/zippered-footie-in-slate.js",
+    "variantId": "40642874081391",
+    "image": "img/variant-ebe69eff9d547230.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kytebaby.com/collections/all-products-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://kytebaby.com/products/zippered-footie-in-slate.js"
+      }
+    ]
+  },
+  {
+    "store": "Harper Wilde",
+    "name": "Base Wirefree T-Shirt Bra - Beige",
+    "variant": "Beige / 32 / B",
+    "url": "https://harperwilde.com/products/base-wirefree-t-shirt-bra-beige?variant=41972060094561",
+    "price": 34.0,
+    "reference": 48.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://harperwilde.com/products/base-wirefree-t-shirt-bra-beige.js",
+    "variantId": "41972060094561",
+    "image": "img/variant-0d33c2dbbe40b0f0.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://harperwilde.com/collections/best-seller-lined-or-padded-styles?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 34.0,
+        "reference": 48.0,
+        "source": "https://harperwilde.com/products/base-wirefree-t-shirt-bra-beige.js"
+      }
+    ]
+  },
+  {
+    "store": "Harper Wilde",
+    "name": "Base T-Shirt Bra - Beige",
+    "variant": "Beige / 32 / A",
+    "url": "https://harperwilde.com/products/the-base-beige?variant=3900465610779",
+    "price": 48.0,
+    "reference": 48.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://harperwilde.com/products/the-base-beige.js",
+    "variantId": "3900465610779",
+    "image": "img/variant-b5aa888422ef8f2a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://harperwilde.com/collections/best-seller-lined-or-padded-styles?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 48.0,
+        "reference": 48.0,
+        "source": "https://harperwilde.com/products/the-base-beige.js"
+      }
+    ]
+  },
+  {
+    "store": "Harper Wilde",
+    "name": "Bliss Triangle Bralette - Black",
+    "variant": "Black / M",
+    "url": "https://harperwilde.com/products/the-bliss-triangle-black?variant=40017244225633",
+    "price": 46.0,
+    "reference": 46.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://harperwilde.com/products/the-bliss-triangle-black.js",
+    "variantId": "40017244225633",
+    "image": "img/variant-9191db573c2f93ec.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://harperwilde.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 46.0,
+        "reference": 46.0,
+        "source": "https://harperwilde.com/products/the-bliss-triangle-black.js"
+      }
+    ]
+  },
+  {
+    "store": "Winter Water Factory",
+    "name": "Copenhagen Dress - Elephant Herd Navy",
+    "variant": "M",
+    "url": "https://www.winterwaterfactory.com/products/copenhagen-dress-elephant-herd-navy?variant=47425124892843",
+    "price": 108.0,
+    "reference": 108.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://www.winterwaterfactory.com/products/copenhagen-dress-elephant-herd-navy.js",
+    "variantId": "47425124892843",
+    "image": "img/variant-2ff891a3fa05e2e8.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.winterwaterfactory.com/collections/adult-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 108.0,
+        "reference": 108.0,
+        "source": "https://www.winterwaterfactory.com/products/copenhagen-dress-elephant-herd-navy.js"
+      }
+    ]
+  },
+  {
+    "store": "Winter Water Factory",
+    "name": "Long-Sleeve Tee - Dragons Navy",
+    "variant": "3T",
+    "url": "https://www.winterwaterfactory.com/products/long-sleeve-tee-dragons-navy?variant=47387919286443",
+    "price": 39.0,
+    "reference": 39.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://www.winterwaterfactory.com/products/long-sleeve-tee-dragons-navy.js",
+    "variantId": "47387919286443",
+    "image": "img/variant-2efd2b80045f1996.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.winterwaterfactory.com/collections/baby-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 39.0,
+        "reference": 39.0,
+        "source": "https://www.winterwaterfactory.com/products/long-sleeve-tee-dragons-navy.js"
+      }
+    ]
+  },
+  {
+    "store": "Winter Water Factory",
+    "name": "Sweatshirt - Dragons Navy",
+    "variant": "18M",
+    "url": "https://www.winterwaterfactory.com/products/sweatshirt-dragons-navy?variant=47387925119147",
+    "price": 49.0,
+    "reference": 49.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://www.winterwaterfactory.com/products/sweatshirt-dragons-navy.js",
+    "variantId": "47387925119147",
+    "image": "img/variant-7e9966a4aa920a22.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.winterwaterfactory.com/collections/baby-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 49.0,
+        "reference": 49.0,
+        "source": "https://www.winterwaterfactory.com/products/sweatshirt-dragons-navy.js"
+      }
+    ]
+  },
+  {
+    "store": "Hari Mari",
+    "name": "Men's Dunes | Dark Charcoal",
+    "variant": "Men's Dunes Dark Charcoal / 8",
+    "url": "https://www.harimari.com/products/mens-dunes-charcoal?variant=31289046269994",
+    "price": 52.5,
+    "reference": 70.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://www.harimari.com/products/mens-dunes-charcoal.js",
+    "variantId": "31289046269994",
+    "image": "img/variant-921ad355bc647f72.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.harimari.com/collections/mens-womens-dunes-sale?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 52.5,
+        "reference": 70.0,
+        "source": "https://www.harimari.com/products/mens-dunes-charcoal.js"
+      }
+    ]
+  },
+  {
+    "store": "Hari Mari",
+    "name": "Women's Dunes Sunset | Cloud",
+    "variant": "Women's Dunes Sunset Cloud / 6",
+    "url": "https://www.harimari.com/products/womens-dunes-sunset-cloud?variant=41361111777322",
+    "price": 60.0,
+    "reference": 80.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://www.harimari.com/products/womens-dunes-sunset-cloud.js",
+    "variantId": "41361111777322",
+    "image": "img/variant-6126609c36af871f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.harimari.com/collections/mens-womens-dunes-sale?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 60.0,
+        "reference": 80.0,
+        "source": "https://www.harimari.com/products/womens-dunes-sunset-cloud.js"
+      }
+    ]
+  },
+  {
+    "store": "Hari Mari",
+    "name": "Women's Dunes | Navy",
+    "variant": "Dunes Navy / 6",
+    "url": "https://www.harimari.com/products/womens-dunes-navy?variant=31288533549098",
+    "price": 52.5,
+    "reference": 70.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://www.harimari.com/products/womens-dunes-navy.js",
+    "variantId": "31288533549098",
+    "image": "img/variant-b1ba4831f8691f11.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.harimari.com/collections/mens-womens-dunes-sale?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 52.5,
+        "reference": 70.0,
+        "source": "https://www.harimari.com/products/womens-dunes-navy.js"
+      }
+    ]
+  },
+  {
+    "store": "Coyuchi",
+    "name": "Adriatic Organic Towels",
+    "variant": "River / 6pc Towel Set",
+    "url": "https://coyuchi.com/products/adriatic-organic-towels-river?variant=50911900598564",
+    "price": 118.5,
+    "reference": 158.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://coyuchi.com/products/adriatic-organic-towels-river.js",
+    "variantId": "50911900598564",
+    "image": "img/variant-4dabc91fb2fb539f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://coyuchi.com/collections/bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 118.5,
+        "reference": 158.0,
+        "source": "https://coyuchi.com/products/adriatic-organic-towels-river.js"
+      }
+    ]
+  },
+  {
+    "store": "Coyuchi",
+    "name": "Air Weight\u00ae Organic Towels",
+    "variant": "Sage / 6 pc Set",
+    "url": "https://coyuchi.com/products/air-weight-organic-towels-sage?variant=50911901188388",
+    "price": 111.0,
+    "reference": 148.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://coyuchi.com/products/air-weight-organic-towels-sage.js",
+    "variantId": "50911901188388",
+    "image": "img/variant-c4289bc2a682d2b9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://coyuchi.com/collections/bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 111.0,
+        "reference": 148.0,
+        "source": "https://coyuchi.com/products/air-weight-organic-towels-sage.js"
+      }
+    ]
+  },
+  {
+    "store": "Coyuchi",
+    "name": "Cambria Embroidered Organic Linen Duvet Set",
+    "variant": "Standard",
+    "url": "https://coyuchi.com/products/cambria-embroidered-organic-linen-duvet-set?variant=51075615260964",
+    "price": 914.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://coyuchi.com/products/cambria-embroidered-organic-linen-duvet-set.js",
+    "variantId": "51075615260964",
+    "image": "img/variant-d9cc8a74c6a285c5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://coyuchi.com/collections/bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 914.0,
+        "reference": null,
+        "source": "https://coyuchi.com/products/cambria-embroidered-organic-linen-duvet-set.js"
+      }
+    ]
+  },
+  {
+    "store": "The Citizenry",
+    "name": "Stonewashed Linen Bed Bundle",
+    "variant": "Solid Sand / Full",
+    "url": "https://the-citizenry.com/products/stonewashed-linen-bed-sets?variant=39676824879291",
+    "price": 562.0,
+    "reference": 749.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://the-citizenry.com/products/stonewashed-linen-bed-sets.js",
+    "variantId": "39676824879291",
+    "image": "img/variant-c8901f94187e4cd6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://the-citizenry.com/collections/2023-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 562.0,
+        "reference": 749.0,
+        "source": "https://the-citizenry.com/products/stonewashed-linen-bed-sets.js"
+      }
+    ]
+  },
+  {
+    "store": "The Citizenry",
+    "name": "Torres Round Leather Ottoman - Medium & Large",
+    "variant": "Caramel / Large",
+    "url": "https://the-citizenry.com/products/torres-leather-ottoman-multiple-sizes?variant=31799176527945",
+    "price": 922.0,
+    "reference": 1229.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://the-citizenry.com/products/torres-leather-ottoman-multiple-sizes.js",
+    "variantId": "31799176527945",
+    "image": "img/variant-652e38b22eff56e5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://the-citizenry.com/collections/2023-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 922.0,
+        "reference": 1229.0,
+        "source": "https://the-citizenry.com/products/torres-leather-ottoman-multiple-sizes.js"
+      }
+    ]
+  },
+  {
+    "store": "The Citizenry",
+    "name": "Stonewashed Linen Sheet Set",
+    "variant": "Graphite Thin Stripe / Full",
+    "url": "https://the-citizenry.com/products/stonewashed-linen-sheet-sets?variant=20152720228425",
+    "price": 262.0,
+    "reference": 349.0,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://the-citizenry.com/products/stonewashed-linen-sheet-sets.js",
+    "variantId": "20152720228425",
+    "image": "img/variant-5638344c7f554833.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://the-citizenry.com/collections/2023-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 262.0,
+        "reference": 349.0,
+        "source": "https://the-citizenry.com/products/stonewashed-linen-sheet-sets.js"
+      }
+    ]
+  },
+  {
+    "store": "Weezie Towels",
+    "name": "Signature Starter Pack (6 pieces)",
+    "variant": "White on White / No Embroidery",
+    "url": "https://weezietowels.com/products/signature-starter-pack?variant=46571813896362",
+    "price": 331.5,
+    "reference": 390.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://weezietowels.com/products/signature-starter-pack.js",
+    "variantId": "46571813896362",
+    "image": "img/variant-bffd36fce3e17c29.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://weezietowels.com/collections/bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 331.5,
+        "reference": 390.0,
+        "source": "https://weezietowels.com/products/signature-starter-pack.js"
+      }
+    ]
+  },
+  {
+    "store": "Weezie Towels",
+    "name": "Women's Long Scallop Lightweight Robe",
+    "variant": "Robin's Egg / M / No Embroidery",
+    "url": "https://weezietowels.com/products/womens-long-scallop-lightweight-robe?variant=46588253438122",
+    "price": 188.0,
+    "reference": 188.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://weezietowels.com/products/womens-long-scallop-lightweight-robe.js",
+    "variantId": "46588253438122",
+    "image": "img/variant-5f6f1d00a8678ad3.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://weezietowels.com/collections/bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 188.0,
+        "reference": 188.0,
+        "source": "https://weezietowels.com/products/womens-long-scallop-lightweight-robe.js"
+      }
+    ]
+  },
+  {
+    "store": "Weezie Towels",
+    "name": "Teil Duncan Henley x Weezie House Coat",
+    "variant": "Teil Duncan Henley Floating Vine / M / L / No Embroidery",
+    "url": "https://weezietowels.com/products/teil-duncan-henley-housecoat?variant=67547397456042",
+    "price": 248.0,
+    "reference": 248.0,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://weezietowels.com/products/teil-duncan-henley-housecoat.js",
+    "variantId": "67547397456042",
+    "image": "img/variant-88f1f7b6ac27e6cd.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://weezietowels.com/collections/bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 248.0,
+        "reference": 248.0,
+        "source": "https://weezietowels.com/products/teil-duncan-henley-housecoat.js"
+      }
+    ]
+  },
+  {
+    "store": "Bee's Wrap",
+    "name": "Cut-to-Size XL Roll",
+    "variant": "Wheels 'n' Wedges",
+    "url": "https://beeswrap.com/products/roll?variant=54510191083795",
+    "price": 24.99,
+    "reference": null,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://beeswrap.com/products/roll.js",
+    "variantId": "54510191083795",
+    "image": "img/variant-8bc29f5a81087056.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://beeswrap.com/collections/shop-bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 24.99,
+        "reference": null,
+        "source": "https://beeswrap.com/products/roll.js"
+      }
+    ]
+  },
+  {
+    "store": "Bee's Wrap",
+    "name": "Bread Wrap",
+    "variant": "Herb Garden",
+    "url": "https://beeswrap.com/products/bread-wrap?variant=54223730606355",
+    "price": 14.99,
+    "reference": null,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://beeswrap.com/products/bread-wrap.js",
+    "variantId": "54223730606355",
+    "image": "img/variant-4d27a8b0ddfe05b4.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://beeswrap.com/collections/shop-bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 14.99,
+        "reference": null,
+        "source": "https://beeswrap.com/products/bread-wrap.js"
+      }
+    ]
+  },
+  {
+    "store": "Bee's Wrap",
+    "name": "Assorted 3 Pack",
+    "variant": "Wheels 'n' Wedges",
+    "url": "https://beeswrap.com/products/the-tri-fecta?variant=54510182990099",
+    "price": 19.99,
+    "reference": null,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://beeswrap.com/products/the-tri-fecta.js",
+    "variantId": "54510182990099",
+    "image": "img/variant-199b4dd4342db43d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://beeswrap.com/collections/shop-bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 19.99,
+        "reference": null,
+        "source": "https://beeswrap.com/products/the-tri-fecta.js"
+      }
+    ]
+  },
+  {
+    "store": "Burlap & Barrel",
+    "name": "The Fundamentals Collection",
+    "variant": "6-spice set",
+    "url": "https://burlapandbarrel.com/products/fundamentals-collection?variant=31802108969032",
+    "price": 56.99,
+    "reference": 59.94,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://burlapandbarrel.com/products/fundamentals-collection.js",
+    "variantId": "31802108969032",
+    "image": "img/variant-ebcc67d8c7fd468b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://burlapandbarrel.com/collections/best-selling-gifts?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 56.99,
+        "reference": 59.94,
+        "source": "https://burlapandbarrel.com/products/fundamentals-collection.js"
+      }
+    ]
+  },
+  {
+    "store": "Burlap & Barrel",
+    "name": "The Chef's Collection",
+    "variant": "6-spice set",
+    "url": "https://burlapandbarrel.com/products/chefs-collection?variant=42791630209178",
+    "price": 56.99,
+    "reference": 59.94,
+    "observed": "2026-11-30T18:34:43+00:00",
+    "source": "https://burlapandbarrel.com/products/chefs-collection.js",
+    "variantId": "42791630209178",
+    "image": "img/variant-d27fde30b06b0491.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://burlapandbarrel.com/collections/best-selling-gifts?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:43+00:00",
+        "price": 56.99,
+        "reference": 59.94,
+        "source": "https://burlapandbarrel.com/products/chefs-collection.js"
+      }
+    ]
+  },
+  {
+    "store": "Burlap & Barrel",
+    "name": "Woodland Honey Set",
+    "variant": "Woodland Honey Set",
+    "url": "https://burlapandbarrel.com/products/woodland-honeys?variant=51975065370995",
+    "price": 94.99,
+    "reference": 101.96,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://burlapandbarrel.com/products/woodland-honeys.js",
+    "variantId": "51975065370995",
+    "image": "img/variant-821f972f352b4276.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://burlapandbarrel.com/collections/best-selling-gifts?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 94.99,
+        "reference": 101.96,
+        "source": "https://burlapandbarrel.com/products/woodland-honeys.js"
+      }
+    ]
+  },
+  {
+    "store": "The Spice House",
+    "name": "Crinkle Cookie Mix with Chocolate & Peppermint",
+    "variant": "Large Jar, 12.9oz.",
+    "url": "https://thespicehouse.com/products/crinkle-cookie-mix-with-chocolate-peppermint?variant=53892404904047",
+    "price": 12.99,
+    "reference": null,
+    "observed": "2026-11-30T18:34:45+00:00",
+    "source": "https://thespicehouse.com/products/crinkle-cookie-mix-with-chocolate-peppermint.js",
+    "variantId": "53892404904047",
+    "image": "img/variant-04182cd4abd6c179.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thespicehouse.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:45+00:00",
+        "price": 12.99,
+        "reference": null,
+        "source": "https://thespicehouse.com/products/crinkle-cookie-mix-with-chocolate-peppermint.js"
+      }
+    ]
+  },
+  {
+    "store": "The Spice House",
+    "name": "Gingersnap Cookie Mix",
+    "variant": "Large Jar, 11.8 oz.",
+    "url": "https://thespicehouse.com/products/gingersnap-cookie-mix?variant=43695099445359",
+    "price": 12.99,
+    "reference": null,
+    "observed": "2026-11-30T18:34:46+00:00",
+    "source": "https://thespicehouse.com/products/gingersnap-cookie-mix.js",
+    "variantId": "43695099445359",
+    "image": "img/variant-ccd474bb9c43ac57.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thespicehouse.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:46+00:00",
+        "price": 12.99,
+        "reference": null,
+        "source": "https://thespicehouse.com/products/gingersnap-cookie-mix.js"
+      }
+    ]
+  },
+  {
+    "store": "The Spice House",
+    "name": "House Chili Mix",
+    "variant": "Packet",
+    "url": "https://thespicehouse.com/products/house-chili-mix?variant=54086722519151",
+    "price": 7.99,
+    "reference": null,
+    "observed": "2026-11-30T18:34:46+00:00",
+    "source": "https://thespicehouse.com/products/house-chili-mix.js",
+    "variantId": "54086722519151",
+    "image": "img/variant-a1f173c4261e41d8.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thespicehouse.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:46+00:00",
+        "price": 7.99,
+        "reference": null,
+        "source": "https://thespicehouse.com/products/house-chili-mix.js"
+      }
+    ]
+  },
+  {
+    "store": "WANDRD",
+    "name": "PRVKE 15L in Black",
+    "variant": "Black / Photo Bundle",
+    "url": "https://wandrd.com/products/prvke-15l?variant=41219377594448",
+    "price": 223.2,
+    "reference": 279.0,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://wandrd.com/products/prvke-15l.js",
+    "variantId": "41219377594448",
+    "image": "img/variant-46e9515d36f50910.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://wandrd.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 223.2,
+        "reference": 279.0,
+        "source": "https://wandrd.com/products/prvke-15l.js"
+      }
+    ]
+  },
+  {
+    "store": "WANDRD",
+    "name": "PRVKE 21L in Black",
+    "variant": "Black / 21L / PRVKE V4 | Bag Only",
+    "url": "https://wandrd.com/products/prvke?variant=41232563634256",
+    "price": 187.2,
+    "reference": 234.0,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://wandrd.com/products/prvke.js",
+    "variantId": "41232563634256",
+    "image": "img/variant-2d89de23c279d015.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://wandrd.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 187.2,
+        "reference": 234.0,
+        "source": "https://wandrd.com/products/prvke.js"
+      }
+    ]
+  },
+  {
+    "store": "WANDRD",
+    "name": "PRVKE 31L in Black",
+    "variant": "Black / 31L / PRVKE V4 | Bag Only",
+    "url": "https://wandrd.com/products/prvke-31l-in-black?variant=41232562225232",
+    "price": 203.2,
+    "reference": 254.0,
+    "observed": "2026-11-30T18:34:45+00:00",
+    "source": "https://wandrd.com/products/prvke-31l-in-black.js",
+    "variantId": "41232562225232",
+    "image": "img/variant-34600ff0db37430e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://wandrd.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:45+00:00",
+        "price": 203.2,
+        "reference": 254.0,
+        "source": "https://wandrd.com/products/prvke-31l-in-black.js"
+      }
+    ]
+  },
+  {
+    "store": "WaterField Designs",
+    "name": "Lexington Leather Brief",
+    "variant": "Chocolate Leather $579",
+    "url": "https://sfbags.com/products/lexington-leather-brief?variant=53892085023092",
+    "price": 579.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:45+00:00",
+    "source": "https://sfbags.com/products/lexington-leather-brief.js",
+    "variantId": "53892085023092",
+    "image": "img/variant-d1adc4442e49b9c0.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sfbags.com/collections/gift-guide-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:45+00:00",
+        "price": 579.0,
+        "reference": null,
+        "source": "https://sfbags.com/products/lexington-leather-brief.js"
+      }
+    ]
+  },
+  {
+    "store": "WaterField Designs",
+    "name": "Hudson Leather Crossbody",
+    "variant": "Chocolate Leather $329",
+    "url": "https://sfbags.com/products/hudson-leather-crossbody?variant=52964302258548",
+    "price": 329.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:45+00:00",
+    "source": "https://sfbags.com/products/hudson-leather-crossbody.js",
+    "variantId": "52964302258548",
+    "image": "img/variant-4d8e5ba0e6d78fd2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sfbags.com/collections/gift-guide-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:45+00:00",
+        "price": 329.0,
+        "reference": null,
+        "source": "https://sfbags.com/products/hudson-leather-crossbody.js"
+      }
+    ]
+  },
+  {
+    "store": "WaterField Designs",
+    "name": "Pro Executive Laptop Backpack",
+    "variant": "Chocolate Leather $429",
+    "url": "https://sfbags.com/products/pro-executive-laptop-backpack?variant=30987255808083",
+    "price": 429.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:46+00:00",
+    "source": "https://sfbags.com/products/pro-executive-laptop-backpack.js",
+    "variantId": "30987255808083",
+    "image": "img/variant-5f816b4cf0ac92a6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sfbags.com/collections/gift-guide-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:46+00:00",
+        "price": 429.0,
+        "reference": null,
+        "source": "https://sfbags.com/products/pro-executive-laptop-backpack.js"
+      }
+    ]
+  },
+  {
+    "store": "Outdoor Vitals",
+    "name": "Ultralight Complete Hammock System",
+    "variant": "Double Hammock (11 Feet) / Charcoal",
+    "url": "https://outdoorvitals.com/products/ultralight-solo-hammock?variant=169992388625",
+    "price": 89.97,
+    "reference": 89.97,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://outdoorvitals.com/products/ultralight-solo-hammock.js",
+    "variantId": "169992388625",
+    "image": "img/variant-23419b1cc471dd67.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://outdoorvitals.com/collections/best-sellers-home-page?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 89.97,
+        "reference": 89.97,
+        "source": "https://outdoorvitals.com/products/ultralight-solo-hammock.js"
+      }
+    ]
+  },
+  {
+    "store": "Outdoor Vitals",
+    "name": "Summit Down Sleeping Bag",
+    "variant": "30\u00ba F / Regular (6')",
+    "url": "https://outdoorvitals.com/products/updated-summit-down-sleeping-bags?variant=39798772858941",
+    "price": 297.97,
+    "reference": 337.97,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://outdoorvitals.com/products/updated-summit-down-sleeping-bags.js",
+    "variantId": "39798772858941",
+    "image": "img/variant-730dd4607f3f7023.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://outdoorvitals.com/collections/best-sellers-home-page?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 297.97,
+        "reference": 337.97,
+        "source": "https://outdoorvitals.com/products/updated-summit-down-sleeping-bags.js"
+      }
+    ]
+  },
+  {
+    "store": "Outdoor Vitals",
+    "name": "Thermarest NeoAir XTherm NXT Sleeping Pads",
+    "variant": "Regular Wide",
+    "url": "https://outdoorvitals.com/products/thermarest-neoair-xtherm-nxt-sleeping-pads?variant=40975057813565",
+    "price": 259.95,
+    "reference": 259.95,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://outdoorvitals.com/products/thermarest-neoair-xtherm-nxt-sleeping-pads.js",
+    "variantId": "40975057813565",
+    "image": "img/variant-8e854d0b89aa8715.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://outdoorvitals.com/collections/best-sellers-home-page?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 259.95,
+        "reference": 259.95,
+        "source": "https://outdoorvitals.com/products/thermarest-neoair-xtherm-nxt-sleeping-pads.js"
+      }
+    ]
+  },
+  {
+    "store": "Lezyne",
+    "name": "MACRO DRIVE 1400+ FRONT",
+    "variant": "Light Only",
+    "url": "https://ride.lezyne.com/products/macro-drive-1400-plus-led-front-bike-light?variant=45879475405045",
+    "price": 74.99,
+    "reference": 99.99,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://ride.lezyne.com/products/macro-drive-1400-plus-led-front-bike-light.js",
+    "variantId": "45879475405045",
+    "image": "img/variant-39716d513b8c5578.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ride.lezyne.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 74.99,
+        "reference": 99.99,
+        "source": "https://ride.lezyne.com/products/macro-drive-1400-plus-led-front-bike-light.js"
+      }
+    ]
+  },
+  {
+    "store": "Lezyne",
+    "name": "ROAD DRIVE 500",
+    "variant": "Satin Black",
+    "url": "https://ride.lezyne.com/products/road-drive-500?variant=67589325881589",
+    "price": 44.99,
+    "reference": 59.99,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://ride.lezyne.com/products/road-drive-500.js",
+    "variantId": "67589325881589",
+    "image": "img/variant-be75afcbbc1c285f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ride.lezyne.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 44.99,
+        "reference": 59.99,
+        "source": "https://ride.lezyne.com/products/road-drive-500.js"
+      }
+    ]
+  },
+  {
+    "store": "Lezyne",
+    "name": "RADAR DRIVE REAR",
+    "variant": "1-LED-43R-V104",
+    "url": "https://ride.lezyne.com/products/radar-drive-rear?variant=46498038087925",
+    "price": 112.99,
+    "reference": 149.99,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://ride.lezyne.com/products/radar-drive-rear.js",
+    "variantId": "46498038087925",
+    "image": "img/variant-c5d03ea6201857c5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ride.lezyne.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 112.99,
+        "reference": 149.99,
+        "source": "https://ride.lezyne.com/products/radar-drive-rear.js"
+      }
+    ]
+  },
+  {
+    "store": "Ring Concierge",
+    "name": "Mini Diamond Tennis Bracelet",
+    "variant": "14k White Gold / Half",
+    "url": "https://ringconcierge.com/products/mini-diamond-tennis-bracelet?variant=33200804200536",
+    "price": 768.6,
+    "reference": 1098.0,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://ringconcierge.com/products/mini-diamond-tennis-bracelet.js",
+    "variantId": "33200804200536",
+    "image": "img/variant-a622c61fc8953d36.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ringconcierge.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 768.6,
+        "reference": 1098.0,
+        "source": "https://ringconcierge.com/products/mini-diamond-tennis-bracelet.js"
+      }
+    ]
+  },
+  {
+    "store": "Ring Concierge",
+    "name": "Round Lab Diamond Studs",
+    "variant": "14k White Gold / 0.5",
+    "url": "https://ringconcierge.com/products/lab-grown-diamond-studs?variant=42995392544856",
+    "price": 348.6,
+    "reference": 498.0,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://ringconcierge.com/products/lab-grown-diamond-studs.js",
+    "variantId": "42995392544856",
+    "image": "img/variant-c2e002e42d981bef.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ringconcierge.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 348.6,
+        "reference": 498.0,
+        "source": "https://ringconcierge.com/products/lab-grown-diamond-studs.js"
+      }
+    ]
+  },
+  {
+    "store": "Ring Concierge",
+    "name": "Open Diamond Wrap Ring",
+    "variant": "14k White Gold / 2",
+    "url": "https://ringconcierge.com/products/open-diamond-wrap-ring?variant=33598726307928",
+    "price": 418.6,
+    "reference": 598.0,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://ringconcierge.com/products/open-diamond-wrap-ring.js",
+    "variantId": "33598726307928",
+    "image": "img/variant-50b682937d588fca.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ringconcierge.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 418.6,
+        "reference": 598.0,
+        "source": "https://ringconcierge.com/products/open-diamond-wrap-ring.js"
+      }
+    ]
+  },
+  {
+    "store": "Crown Affair",
+    "name": "The Leave-In Conditioner",
+    "variant": "Standard",
+    "url": "https://www.crownaffair.com/products/the-leave-in-conditioner?variant=41743912763455",
+    "price": 48.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://www.crownaffair.com/products/the-leave-in-conditioner.js",
+    "variantId": "41743912763455",
+    "image": "img/variant-617927103ebf100d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.crownaffair.com/collections/bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 48.0,
+        "reference": null,
+        "source": "https://www.crownaffair.com/products/the-leave-in-conditioner.js"
+      }
+    ]
+  },
+  {
+    "store": "Crown Affair",
+    "name": "The Towel",
+    "variant": "White Towel",
+    "url": "https://www.crownaffair.com/products/the-towel?variant=41454757740607",
+    "price": 59.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://www.crownaffair.com/products/the-towel.js",
+    "variantId": "41454757740607",
+    "image": "img/variant-0907ffc6249a9b8f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.crownaffair.com/collections/bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 59.0,
+        "reference": null,
+        "source": "https://www.crownaffair.com/products/the-towel.js"
+      }
+    ]
+  },
+  {
+    "store": "Crown Affair",
+    "name": "The Texturizing Air Dry Mousse",
+    "variant": "Standard",
+    "url": "https://www.crownaffair.com/products/the-texturizing-air-dry-mousse?variant=41754318471231",
+    "price": 38.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:45+00:00",
+    "source": "https://www.crownaffair.com/products/the-texturizing-air-dry-mousse.js",
+    "variantId": "41754318471231",
+    "image": "img/variant-832a8ec60347eb17.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.crownaffair.com/collections/bestsellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:45+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://www.crownaffair.com/products/the-texturizing-air-dry-mousse.js"
+      }
+    ]
+  },
+  {
+    "store": "About-Face",
+    "name": "Matte Fix Lip Pencil",
+    "variant": "Scorpio Rising",
+    "url": "https://aboutface.com/products/matte-fix-lip-pencil?variant=41666467627148",
+    "price": 15.0,
+    "reference": 15.0,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://aboutface.com/products/matte-fix-lip-pencil.js",
+    "variantId": "41666467627148",
+    "image": "img/variant-56d18184481eed70.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://aboutface.com/collections/tiktok-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 15.0,
+        "reference": 15.0,
+        "source": "https://aboutface.com/products/matte-fix-lip-pencil.js"
+      }
+    ]
+  },
+  {
+    "store": "About-Face",
+    "name": "Light Lock Lip Gloss",
+    "variant": "Double Clutch",
+    "url": "https://aboutface.com/products/light-lock-lip-gloss?variant=40471972315276",
+    "price": 17.0,
+    "reference": 17.0,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://aboutface.com/products/light-lock-lip-gloss.js",
+    "variantId": "40471972315276",
+    "image": "img/variant-c06c7fd28d96c443.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://aboutface.com/collections/tiktok-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 17.0,
+        "reference": 17.0,
+        "source": "https://aboutface.com/products/light-lock-lip-gloss.js"
+      }
+    ]
+  },
+  {
+    "store": "About-Face",
+    "name": "Matte Fluid Eye Paint\u2122",
+    "variant": "Capulets",
+    "url": "https://aboutface.com/products/matte-fluid-eye-paint?variant=40197394432140",
+    "price": 18.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:45+00:00",
+    "source": "https://aboutface.com/products/matte-fluid-eye-paint.js",
+    "variantId": "40197394432140",
+    "image": "img/variant-dca75412ea233a8a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://aboutface.com/collections/tiktok-best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:45+00:00",
+        "price": 18.0,
+        "reference": null,
+        "source": "https://aboutface.com/products/matte-fluid-eye-paint.js"
+      }
+    ]
+  },
+  {
+    "store": "Tata Harper",
+    "name": "Regenerating Cleanser",
+    "variant": "125ML",
+    "url": "https://tataharperskincare.com/products/regenerating-cleanser?variant=44885012283676",
+    "price": 88.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://tataharperskincare.com/products/regenerating-cleanser.js",
+    "variantId": "44885012283676",
+    "image": "img/variant-f249b0615d28dee9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tataharperskincare.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 88.0,
+        "reference": null,
+        "source": "https://tataharperskincare.com/products/regenerating-cleanser.js"
+      }
+    ]
+  },
+  {
+    "store": "Tata Harper",
+    "name": "Cr\u00e8me Supreme",
+    "variant": "50 ml",
+    "url": "https://tataharperskincare.com/products/creme-supreme?variant=53930856579356",
+    "price": 248.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://tataharperskincare.com/products/creme-supreme.js",
+    "variantId": "53930856579356",
+    "image": "img/variant-8821418fa9a12b61.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tataharperskincare.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 248.0,
+        "reference": null,
+        "source": "https://tataharperskincare.com/products/creme-supreme.js"
+      }
+    ]
+  },
+  {
+    "store": "Tata Harper",
+    "name": "Rejuvenating Serum",
+    "variant": "272092210",
+    "url": "https://tataharperskincare.com/products/rejuvenating-serum-2-0?variant=44885476049180",
+    "price": 148.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:45+00:00",
+    "source": "https://tataharperskincare.com/products/rejuvenating-serum-2-0.js",
+    "variantId": "44885476049180",
+    "image": "img/variant-925e98bfa826c086.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tataharperskincare.com/collections/best-sellers?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:45+00:00",
+        "price": 148.0,
+        "reference": null,
+        "source": "https://tataharperskincare.com/products/rejuvenating-serum-2-0.js"
+      }
+    ]
+  },
+  {
+    "store": "Farmacy",
+    "name": "Green Clean Cleansing Balm",
+    "variant": "Regular / Original",
+    "url": "https://www.farmacybeauty.com/products/green-clean-cleansing-balm?variant=54387885211721",
+    "price": 39.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://www.farmacybeauty.com/products/green-clean-cleansing-balm.js",
+    "variantId": "54387885211721",
+    "image": "img/variant-c7e2e6f5b7db97c2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.farmacybeauty.com/collections/best-selling-skincare-products?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 39.0,
+        "reference": null,
+        "source": "https://www.farmacybeauty.com/products/green-clean-cleansing-balm.js"
+      }
+    ]
+  },
+  {
+    "store": "Farmacy",
+    "name": "Honey Halo Ultra-Hydrating Ceramide Moisturizer",
+    "variant": "Regular",
+    "url": "https://www.farmacybeauty.com/products/honey-halo-ceramide-moisturizer?variant=39518301519945",
+    "price": 48.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:44+00:00",
+    "source": "https://www.farmacybeauty.com/products/honey-halo-ceramide-moisturizer.js",
+    "variantId": "39518301519945",
+    "image": "img/variant-9176cafc5808c78a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.farmacybeauty.com/collections/best-selling-skincare-products?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:44+00:00",
+        "price": 48.0,
+        "reference": null,
+        "source": "https://www.farmacybeauty.com/products/honey-halo-ceramide-moisturizer.js"
+      }
+    ]
+  },
+  {
+    "store": "Farmacy",
+    "name": "Green Clean Juicy Gel Cleanser",
+    "variant": "200 ml | 6.8 fl. oz",
+    "url": "https://www.farmacybeauty.com/products/green-clean-juicy-gel-cleanser?variant=55608157995081",
+    "price": 32.0,
+    "reference": null,
+    "observed": "2026-11-30T18:34:45+00:00",
+    "source": "https://www.farmacybeauty.com/products/green-clean-juicy-gel-cleanser.js",
+    "variantId": "55608157995081",
+    "image": "img/variant-2ee80c733679e391.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.farmacybeauty.com/collections/best-selling-skincare-products?sort_by=best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T18:34:45+00:00",
+        "price": 32.0,
+        "reference": null,
+        "source": "https://www.farmacybeauty.com/products/green-clean-juicy-gel-cleanser.js"
+      }
+    ]
   }
 ];
