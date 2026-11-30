@@ -12216,5 +12216,74 @@ const products = [
         "source": "https://extrabutterny.com/products/new-balance-mens-made-in-usa-992-shoes-u992gy.js"
       }
     ]
+  },
+  {
+    "store": "Naadam",
+    "name": "The Original Cashmere Crewneck Sweater Women's",
+    "variant": "Black / M",
+    "url": "https://naadam.co/products/the-original-sweater-womens?variant=41879091249248",
+    "variantId": "41879091249248",
+    "image": "img/variant-41879091249248.webp",
+    "price": 98.0,
+    "reference": null,
+    "currency": "USD",
+    "observed": "2026-11-30T02:55:21+00:00",
+    "source": "https://naadam.co/products/the-original-sweater-womens.js",
+    "selection": "Retailer identifies its Original sweater as its #1 bestseller",
+    "selectionSource": "https://naadam.co/",
+    "history": [
+      {
+        "date": "2026-11-30T02:55:21+00:00",
+        "price": 98.0,
+        "reference": null,
+        "source": "https://naadam.co/products/the-original-sweater-womens.js"
+      }
+    ]
+  },
+  {
+    "store": "Naadam",
+    "name": "Cashmere Classic Zip Hoodie",
+    "variant": "Black / M",
+    "url": "https://naadam.co/products/cashmere-classic-zip-hoodie?variant=32435795001440",
+    "variantId": "32435795001440",
+    "image": "img/variant-32435795001440.webp",
+    "price": 89.0,
+    "reference": 298.0,
+    "currency": "USD",
+    "observed": "2026-11-30T02:55:21+00:00",
+    "source": "https://naadam.co/products/cashmere-classic-zip-hoodie.js",
+    "selection": "Featured in the retailer\u2019s Most-Loved Sale Styles",
+    "selectionSource": "https://naadam.co/",
+    "history": [
+      {
+        "date": "2026-11-30T02:55:21+00:00",
+        "price": 89.0,
+        "reference": 298.0,
+        "source": "https://naadam.co/products/cashmere-classic-zip-hoodie.js"
+      }
+    ]
+  },
+  {
+    "store": "Naadam",
+    "name": "Signature Cashmere Straight Leg Pant",
+    "variant": "Navy / M",
+    "url": "https://naadam.co/products/signature-cashmere-straight-leg-pant?variant=42290997067872",
+    "variantId": "42290997067872",
+    "image": "img/variant-42290997067872.webp",
+    "price": 148.0,
+    "reference": 228.0,
+    "currency": "USD",
+    "observed": "2026-11-30T02:55:21+00:00",
+    "source": "https://naadam.co/products/signature-cashmere-straight-leg-pant.js",
+    "selection": "Retailer bestseller label",
+    "selectionSource": "https://naadam.co/",
+    "history": [
+      {
+        "date": "2026-11-30T02:55:21+00:00",
+        "price": 148.0,
+        "reference": 228.0,
+        "source": "https://naadam.co/products/signature-cashmere-straight-leg-pant.js"
+      }
+    ]
   }
 ];
