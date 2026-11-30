@@ -8,11 +8,21 @@ import urllib.request
 path = pathlib.Path(__file__).parent / "dist/data.js"
 prefix = "const products = "
 products = json.loads(path.read_text().removeprefix(prefix).rstrip(";\n"))
-now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+checked_at = datetime.datetime.now(datetime.timezone.utc)
+now = checked_at.isoformat(timespec="seconds")
+# A baseline collected in the morning must not suppress the 18:00 UTC check.
+check_hour = 18 if checked_at.hour >= 18 else 0
+window_start = checked_at.replace(hour=check_hour, minute=0, second=0, microsecond=0)
+
+def already_checked(entry):
+    observed = datetime.datetime.fromisoformat(entry["date"].replace("Z", "+00:00"))
+    if observed.tzinfo is None:
+        observed = observed.replace(tzinfo=datetime.timezone.utc)
+    return window_start <= observed <= checked_at
 
 def observe(item):
     history = item.setdefault("history", [])
-    if any(entry["date"][:10] == now[:10] for entry in history):
+    if any(already_checked(entry) for entry in history):
         return
     if item.get("sku") and item["store"] == "Garnet Hill":
         try:

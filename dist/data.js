@@ -12285,5 +12285,10485 @@ const products = [
         "source": "https://naadam.co/products/signature-cashmere-straight-leg-pant.js"
       }
     ]
+  },
+  {
+    "store": "Lenox",
+    "name": "Holiday Dinner Plates, Set of 6",
+    "variant": "SKU 835217",
+    "url": "https://www.lenox.com/products/holiday-3-piece-dinner-plate-set-buy-3-get-6?variant=29971408453729",
+    "price": 169.95,
+    "reference": 340.0,
+    "observed": "2026-11-30T02:58:37+00:00",
+    "source": "https://www.lenox.com/collections/best-sellers/products.json?limit=250",
+    "variantId": "29971408453729",
+    "image": "img/variant-0077dc0a419cc7d5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.lenox.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:37+00:00",
+        "price": 169.95,
+        "reference": 340.0,
+        "source": "https://www.lenox.com/collections/best-sellers/products.json?limit=250"
+      }
+    ]
+  },
+  {
+    "store": "Lenox",
+    "name": "Winter Greetings Dinner Plate",
+    "variant": "SKU 185518002",
+    "url": "https://www.lenox.com/products/winter-greetings-10-75-dinner-plate-1?variant=29973193457761",
+    "price": 43.95,
+    "reference": 88.0,
+    "observed": "2026-11-30T02:58:37+00:00",
+    "source": "https://www.lenox.com/collections/plates/products.json?limit=100",
+    "variantId": "29973193457761",
+    "image": "img/variant-068fec2c479a39ec.webp",
+    "currency": "USD",
+    "selection": "Lenox dinnerware pattern selection",
+    "selectionSource": "https://www.lenox.com/collections/plates",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:37+00:00",
+        "price": 43.95,
+        "reference": 88.0,
+        "source": "https://www.lenox.com/collections/plates/products.json?limit=100"
+      }
+    ]
+  },
+  {
+    "store": "Lenox",
+    "name": "British Colonial Bamboo Dinner Plate",
+    "variant": "SKU 6226609",
+    "url": "https://www.lenox.com/products/british-colonial-bamboo-r-dinner-plate?variant=29973244739681",
+    "price": 25.95,
+    "reference": 38.0,
+    "observed": "2026-11-30T02:58:37+00:00",
+    "source": "https://www.lenox.com/collections/plates/products.json?limit=100",
+    "variantId": "29973244739681",
+    "image": "img/variant-5163b2fd1b1fd9b4.webp",
+    "currency": "USD",
+    "selection": "Lenox dinnerware pattern selection",
+    "selectionSource": "https://www.lenox.com/collections/plates",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:37+00:00",
+        "price": 25.95,
+        "reference": 38.0,
+        "source": "https://www.lenox.com/collections/plates/products.json?limit=100"
+      }
+    ]
+  },
+  {
+    "store": "Lenox",
+    "name": "Butterfly Meadow Dinner Plates, Set of 4",
+    "variant": "SKU 891268",
+    "url": "https://www.lenox.com/products/butterfly-meadow-4-piece-dinner-plate-set?variant=39963495563361",
+    "price": 79.95,
+    "reference": 115.0,
+    "observed": "2026-11-30T02:58:37+00:00",
+    "source": "https://www.lenox.com/collections/plates/products.json?limit=100",
+    "variantId": "39963495563361",
+    "image": "img/variant-5159e05f24962bd2.webp",
+    "currency": "USD",
+    "selection": "Lenox dinnerware pattern selection",
+    "selectionSource": "https://www.lenox.com/collections/plates",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:37+00:00",
+        "price": 79.95,
+        "reference": 115.0,
+        "source": "https://www.lenox.com/collections/plates/products.json?limit=100"
+      }
+    ]
+  },
+  {
+    "store": "Lenox",
+    "name": "Evergreen Cereal Bowls, Set of 4",
+    "variant": "SKU 895363",
+    "url": "https://www.lenox.com/products/evergreen-4-piece-soup-cereal-bowls?variant=41753853395041",
+    "price": 90.0,
+    "reference": 90.0,
+    "observed": "2026-11-30T02:58:37+00:00",
+    "source": "https://www.lenox.com/collections/bowls/products.json?limit=250",
+    "variantId": "41753853395041",
+    "image": "img/variant-65b399956f481d7c.webp",
+    "currency": "USD",
+    "selection": "Lenox dinnerware pattern selection",
+    "selectionSource": "https://www.lenox.com/collections/bowls",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:37+00:00",
+        "price": 90.0,
+        "reference": 90.0,
+        "source": "https://www.lenox.com/collections/bowls/products.json?limit=250"
+      }
+    ]
+  },
+  {
+    "store": "Lenox",
+    "name": "Studio 1414 Scallop Pasta Bowls, Set of 6",
+    "variant": "SKU 899310",
+    "url": "https://www.lenox.com/products/studio-1414-scallop-pasta-bowls-set-of-6?variant=42731979243617",
+    "price": 78.95,
+    "reference": 113.0,
+    "observed": "2026-11-30T02:58:37+00:00",
+    "source": "https://www.lenox.com/products.json?limit=250",
+    "variantId": "42731979243617",
+    "image": "img/variant-90c79ac09b346e88.webp",
+    "currency": "USD",
+    "selection": "Lenox dinnerware pattern selection",
+    "selectionSource": "https://www.lenox.com/products.json?limit=250",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:37+00:00",
+        "price": 78.95,
+        "reference": 113.0,
+        "source": "https://www.lenox.com/products.json?limit=250"
+      }
+    ]
+  },
+  {
+    "store": "Lenox",
+    "name": "Opal Innocence Salad Plate",
+    "variant": "SKU 6141055",
+    "url": "https://www.lenox.com/products/opal-innocence-salad-plate?variant=29973140471905",
+    "price": 28.95,
+    "reference": 42.0,
+    "observed": "2026-11-30T02:58:37+00:00",
+    "source": "https://www.lenox.com/products.json?limit=250",
+    "variantId": "29973140471905",
+    "image": "img/variant-44355ba462632b17.webp",
+    "currency": "USD",
+    "selection": "Lenox dinnerware pattern selection",
+    "selectionSource": "https://www.lenox.com/products.json?limit=250",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:37+00:00",
+        "price": 28.95,
+        "reference": 42.0,
+        "source": "https://www.lenox.com/products.json?limit=250"
+      }
+    ]
+  },
+  {
+    "store": "Lenox",
+    "name": "Butterfly Meadow Pasta Bowls, Set of 4",
+    "variant": "SKU 792565",
+    "url": "https://www.lenox.com/products/butterfly-meadow-4-piece-pasta-bowl-set?variant=39963493105761",
+    "price": 79.95,
+    "reference": 115.0,
+    "observed": "2026-11-30T02:58:37+00:00",
+    "source": "https://www.lenox.com/collections/butterfly-meadow/products.json?limit=100",
+    "variantId": "39963493105761",
+    "image": "img/variant-9601e28de6e3a16d.webp",
+    "currency": "USD",
+    "selection": "Lenox dinnerware pattern selection",
+    "selectionSource": "https://www.lenox.com/collections/butterfly-meadow",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:37+00:00",
+        "price": 79.95,
+        "reference": 115.0,
+        "source": "https://www.lenox.com/collections/butterfly-meadow/products.json?limit=100"
+      }
+    ]
+  },
+  {
+    "store": "Old Navy",
+    "name": "Vintage Crew-Neck T-Shirt",
+    "variant": "Black Jack \u00b7 5373840024009",
+    "variantId": "5373840024009",
+    "url": "https://oldnavy.gap.com/browse/product.do?pid=5373840024009",
+    "price": 9.99,
+    "reference": null,
+    "image": "img/variant-3e407213c446d71c.webp",
+    "currency": "USD",
+    "source": "https://oldnavy.gap.com/browse/product.do?pid=5373840024009",
+    "observed": "2026-11-30T02:59:13+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/Oldnavy/comments/1y5lkyl/you_guys_are_lowkey_getting_scammed_on_black/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:13+00:00",
+        "price": 9.99,
+        "reference": null,
+        "source": "https://oldnavy.gap.com/browse/product.do?pid=5373840024009"
+      }
+    ]
+  },
+  {
+    "store": "Old Navy",
+    "name": "High-Waisted OG Straight Ankle Jeans",
+    "variant": "Cerys \u00b7 5131580020202",
+    "variantId": "5131580020202",
+    "url": "https://oldnavy.gap.com/browse/product.do?pid=5131580020202",
+    "price": 24.99,
+    "reference": null,
+    "image": "img/variant-444a47539db60296.webp",
+    "currency": "USD",
+    "source": "https://oldnavy.gap.com/browse/product.do?pid=5131580020202",
+    "observed": "2026-11-30T02:59:14+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/Oldnavy/comments/1y5lkyl/you_guys_are_lowkey_getting_scammed_on_black/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:14+00:00",
+        "price": 24.99,
+        "reference": null,
+        "source": "https://oldnavy.gap.com/browse/product.do?pid=5131580020202"
+      }
+    ]
+  },
+  {
+    "store": "Old Navy",
+    "name": "High-Waisted PowerSoft Full-Length Pocket Leggings",
+    "variant": "Dusk Navy \u00b7 7511382020002",
+    "variantId": "7511382020002",
+    "url": "https://oldnavy.gap.com/browse/product.do?pid=7511382020002",
+    "price": 15.99,
+    "reference": null,
+    "image": "img/variant-256155b6b8a84843.webp",
+    "currency": "USD",
+    "source": "https://oldnavy.gap.com/browse/product.do?pid=7511382020002",
+    "observed": "2026-11-30T02:59:13+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/Oldnavy/comments/1y5lkyl/you_guys_are_lowkey_getting_scammed_on_black/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:13+00:00",
+        "price": 15.99,
+        "reference": null,
+        "source": "https://oldnavy.gap.com/browse/product.do?pid=7511382020002"
+      }
+    ]
+  },
+  {
+    "store": "Aerie",
+    "name": "SMOOTHEZ Bra-ish Wireless Bralette",
+    "variant": "Ballet Pink \u00b7 2693_3189_133",
+    "variantId": "2693_3189_133",
+    "url": "https://www.ae.com/us/en/p/aerie/bralettes/lounge-bras/smoothez-bra-ish-wireless-bralette/2693_3189_133",
+    "price": 44.95,
+    "reference": null,
+    "image": "img/variant-98b5c5008c6e9653.webp",
+    "currency": "USD",
+    "source": "https://www.ae.com/us/en/p/aerie/bralettes/lounge-bras/smoothez-bra-ish-wireless-bralette/2693_3189_133",
+    "observed": "2026-11-30T02:59:13+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/Oldnavy/comments/1xzqxo3/old_navy_being_investigated/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:13+00:00",
+        "price": 44.95,
+        "reference": null,
+        "source": "https://www.ae.com/us/en/p/aerie/bralettes/lounge-bras/smoothez-bra-ish-wireless-bralette/2693_3189_133"
+      }
+    ]
+  },
+  {
+    "store": "Aerie",
+    "name": "SMOOTHEZ Seamless Bra-ish Wireless Bralette",
+    "variant": "True Black \u00b7 2693_3784_073",
+    "variantId": "2693_3784_073",
+    "url": "https://www.ae.com/us/en/p/aerie/bralettes/lounge-bras/smoothez-seamless-bra-ish-wireless-bralette/2693_3784_073",
+    "price": 26.97,
+    "reference": null,
+    "image": "img/variant-e7d6d34222d19708.webp",
+    "currency": "USD",
+    "source": "https://www.ae.com/us/en/p/aerie/bralettes/lounge-bras/smoothez-seamless-bra-ish-wireless-bralette/2693_3784_073",
+    "observed": "2026-11-30T02:59:13+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/Oldnavy/comments/1xzqxo3/old_navy_being_investigated/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:13+00:00",
+        "price": 26.97,
+        "reference": null,
+        "source": "https://www.ae.com/us/en/p/aerie/bralettes/lounge-bras/smoothez-seamless-bra-ish-wireless-bralette/2693_3784_073"
+      }
+    ]
+  },
+  {
+    "store": "Aerie",
+    "name": "Sunnie Full Coverage Lightly Lined Bra",
+    "variant": "Ballet Pink \u00b7 9792_8260_133",
+    "variantId": "9792_8260_133",
+    "url": "https://www.ae.com/us/en/p/aerie/bras/lightly-lined-bras/sunnie-full-coverage-lightly-lined-bra/9792_8260_133",
+    "price": 49.95,
+    "reference": null,
+    "image": "img/variant-372dd24964cd5a1f.webp",
+    "currency": "USD",
+    "source": "https://www.ae.com/us/en/p/aerie/bras/lightly-lined-bras/sunnie-full-coverage-lightly-lined-bra/9792_8260_133",
+    "observed": "2026-11-30T02:59:13+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/Oldnavy/comments/1xzqxo3/old_navy_being_investigated/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:13+00:00",
+        "price": 49.95,
+        "reference": null,
+        "source": "https://www.ae.com/us/en/p/aerie/bras/lightly-lined-bras/sunnie-full-coverage-lightly-lined-bra/9792_8260_133"
+      }
+    ]
+  },
+  {
+    "store": "Kohl's",
+    "name": "KitchenAid Artisan 5-qt. Stand Mixer",
+    "variant": "SKU 06373164",
+    "variantId": "06373164",
+    "url": "https://www.kohls.com/product/prd-25941/kitchenaid-ksm150ps-artisan-5-qt-stand-mixer.jsp?skuId=06373164",
+    "price": 349.99,
+    "reference": null,
+    "image": "img/variant-b2c9ed3f61b1342b.webp",
+    "currency": "USD",
+    "source": "https://www.kohls.com/product/prd-25941/kitchenaid-ksm150ps-artisan-5-qt-stand-mixer.jsp?skuId=06373164",
+    "observed": "2026-11-30T02:59:13+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/womensfashion/comments/1tgbc7g/kohls_price_change/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:13+00:00",
+        "price": 349.99,
+        "reference": null,
+        "source": "https://www.kohls.com/product/prd-25941/kitchenaid-ksm150ps-artisan-5-qt-stand-mixer.jsp?skuId=06373164"
+      }
+    ]
+  },
+  {
+    "store": "Kohl's",
+    "name": "Dash Express Waffle Maker",
+    "variant": "SKU 61913403",
+    "variantId": "61913403",
+    "url": "https://www.kohls.com/product/prd-5567096/dash-express-waffle-maker.jsp?skuId=61913403",
+    "price": 22.19,
+    "reference": null,
+    "image": "img/variant-afa5552166ba79af.webp",
+    "currency": "USD",
+    "source": "https://www.kohls.com/product/prd-5567096/dash-express-waffle-maker.jsp?skuId=61913403",
+    "observed": "2026-11-30T02:59:14+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/womensfashion/comments/1tgbc7g/kohls_price_change/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:14+00:00",
+        "price": 22.19,
+        "reference": null,
+        "source": "https://www.kohls.com/product/prd-5567096/dash-express-waffle-maker.jsp?skuId=61913403"
+      }
+    ]
+  },
+  {
+    "store": "Kohl's",
+    "name": "Ninja BL610 Professional Blender",
+    "variant": "SKU 82692086",
+    "variantId": "82692086",
+    "url": "https://www.kohls.com/product/prd-3381489/ninja-bl610-professional-blender.jsp?skuId=82692086",
+    "price": 109.99,
+    "reference": null,
+    "image": "img/variant-96e309886da4ae64.webp",
+    "currency": "USD",
+    "source": "https://www.kohls.com/product/prd-3381489/ninja-bl610-professional-blender.jsp?skuId=82692086",
+    "observed": "2026-11-30T02:59:13+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/womensfashion/comments/1tgbc7g/kohls_price_change/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:13+00:00",
+        "price": 109.99,
+        "reference": null,
+        "source": "https://www.kohls.com/product/prd-3381489/ninja-bl610-professional-blender.jsp?skuId=82692086"
+      }
+    ]
+  },
+  {
+    "store": "Wayfair",
+    "name": "Graco Teddi 3-Drawer Chest with Changing Topper",
+    "variant": "HBXL1189 \u00b7 option 98715509",
+    "variantId": "98715509",
+    "url": "https://www.wayfair.com/baby-kids/pdp/graco-teddi-36-3-drawer-changing-table-dresser-hbxl1189.html?piid=98715509",
+    "price": 288.4,
+    "reference": null,
+    "image": "img/variant-a88629692fa6ac02.webp",
+    "currency": "USD",
+    "source": "https://www.wayfair.com/baby-kids/pdp/graco-teddi-36-3-drawer-changing-table-dresser-hbxl1189.html?piid=98715509",
+    "observed": "2026-11-30T02:59:13+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/wayfair/comments/1xebvv4/wayfairs_wayday_is_a_scam/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:13+00:00",
+        "price": 288.4,
+        "reference": null,
+        "source": "https://www.wayfair.com/baby-kids/pdp/graco-teddi-36-3-drawer-changing-table-dresser-hbxl1189.html?piid=98715509"
+      }
+    ]
+  },
+  {
+    "store": "Wayfair",
+    "name": "Graco Benton Convertible Standard Nursery Furniture Set",
+    "variant": "HBXL1092 \u00b7 option 56403804",
+    "variantId": "56403804",
+    "url": "https://www.wayfair.com/baby-kids/pdp/graco-benton-3-piece-nursery-set-with-5-in-1-convertible-crib-changing-chest-and-double-dresser-hbxl1092.html?piid=56403804",
+    "price": 730,
+    "reference": null,
+    "image": "img/variant-313261b83337ee77.webp",
+    "currency": "USD",
+    "source": "https://www.wayfair.com/baby-kids/pdp/graco-benton-3-piece-nursery-set-with-5-in-1-convertible-crib-changing-chest-and-double-dresser-hbxl1092.html?piid=56403804",
+    "observed": "2026-11-30T02:59:14+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/wayfair/comments/1xebvv4/wayfairs_wayday_is_a_scam/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:14+00:00",
+        "price": 730,
+        "reference": null,
+        "source": "https://www.wayfair.com/baby-kids/pdp/graco-benton-3-piece-nursery-set-with-5-in-1-convertible-crib-changing-chest-and-double-dresser-hbxl1092.html?piid=56403804"
+      }
+    ]
+  },
+  {
+    "store": "Wayfair",
+    "name": "Graco Benton Crib, Mattress, and Double Dresser Set",
+    "variant": "HBXL1245 \u00b7 option 101096126",
+    "variantId": "101096126",
+    "url": "https://www.wayfair.com/baby-kids/pdp/graco-benton-3-piece-nursery-set-with-5-in-1-convertible-crib-mattress-and-double-dresser-hbxl1245.html?piid=101096126",
+    "price": 679,
+    "reference": 759.97,
+    "image": "img/variant-2418008ee9d48aad.webp",
+    "currency": "USD",
+    "source": "https://www.wayfair.com/baby-kids/pdp/graco-benton-3-piece-nursery-set-with-5-in-1-convertible-crib-mattress-and-double-dresser-hbxl1245.html?piid=101096126",
+    "observed": "2026-11-30T02:59:13+00:00",
+    "selection": "Forum-nominated retailer; exact item selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/wayfair/comments/1xebvv4/wayfairs_wayday_is_a_scam/",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:13+00:00",
+        "price": 679,
+        "reference": 759.97,
+        "source": "https://www.wayfair.com/baby-kids/pdp/graco-benton-3-piece-nursery-set-with-5-in-1-convertible-crib-mattress-and-double-dresser-hbxl1245.html?piid=101096126"
+      }
+    ]
+  },
+  {
+    "store": "Gap",
+    "name": "VintageSoft Relaxed Hoodie",
+    "variant": "Navy blue \u00b7 5235621420005",
+    "url": "https://www.gap.com/browse/product.do?pid=5235621420005",
+    "source": "https://www.gap.com/browse/product.do?pid=5235621420005",
+    "price": 27.0,
+    "currency": "USD",
+    "reference": null,
+    "observed": "2026-11-30T03:00:39+00:00",
+    "image": "img/variant-d24f6ba125cb4ec2.webp",
+    "variantId": "5235621420005",
+    "selection": "Forum comparison retailer; product selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/FrugalFemaleFashion/comments/1iaoxl3",
+    "history": [
+      {
+        "date": "2026-11-30T03:00:39+00:00",
+        "price": 27.0,
+        "reference": null,
+        "source": "https://www.gap.com/browse/product.do?pid=5235621420005"
+      }
+    ]
+  },
+  {
+    "store": "Gap",
+    "name": "Modern Crewneck T-Shirt",
+    "variant": "Black \u00b7 6791720020000",
+    "url": "https://www.gap.com/browse/product.do?pid=6791720020000",
+    "source": "https://www.gap.com/browse/product.do?pid=6791720020000",
+    "price": 24.95,
+    "currency": "USD",
+    "reference": null,
+    "observed": "2026-11-30T03:00:38+00:00",
+    "image": "img/variant-72baac07a2c42e2d.webp",
+    "variantId": "6791720020000",
+    "selection": "Forum comparison retailer; product selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/FrugalFemaleFashion/comments/1iaoxl3",
+    "history": [
+      {
+        "date": "2026-11-30T03:00:38+00:00",
+        "price": 24.95,
+        "reference": null,
+        "source": "https://www.gap.com/browse/product.do?pid=6791720020000"
+      }
+    ]
+  },
+  {
+    "store": "Gap",
+    "name": "High Rise Cheeky Straight Jeans",
+    "variant": "Black wash \u00b7 7287870022803",
+    "url": "https://www.gap.com/browse/product.do?pid=7287870022803",
+    "source": "https://www.gap.com/browse/product.do?pid=7287870022803",
+    "price": 29.97,
+    "currency": "USD",
+    "reference": null,
+    "observed": "2026-11-30T03:00:38+00:00",
+    "image": "img/variant-83d8cf24241e851e.webp",
+    "variantId": "7287870022803",
+    "selection": "Forum comparison retailer; product selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/FrugalFemaleFashion/comments/1iaoxl3",
+    "history": [
+      {
+        "date": "2026-11-30T03:00:38+00:00",
+        "price": 29.97,
+        "reference": null,
+        "source": "https://www.gap.com/browse/product.do?pid=7287870022803"
+      }
+    ]
+  },
+  {
+    "store": "Macy's",
+    "name": "Clinique Almost Lipstick, .06 oz.",
+    "variant": "Black Honey \u00b7 20714004507USA",
+    "url": "https://www.macys.com/shop/product/clinique-almost-lipstick-.06-oz.?ID=75232",
+    "source": "https://www.macys.com/shop/product/clinique-almost-lipstick-.06-oz.?ID=75232",
+    "price": 17.5,
+    "currency": "USD",
+    "reference": null,
+    "observed": "2026-11-30T03:00:38+00:00",
+    "image": "img/variant-edc062190fe1b8de.webp",
+    "variantId": "20714004507USA",
+    "selection": "Forum comparison retailer; product selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/MacysStores/comments/1s6moq1/macys_policy_results_in_lost_sale/",
+    "history": [
+      {
+        "date": "2026-11-30T03:00:38+00:00",
+        "price": 17.5,
+        "reference": null,
+        "source": "https://www.macys.com/shop/product/clinique-almost-lipstick-.06-oz.?ID=75232"
+      }
+    ]
+  },
+  {
+    "store": "Macy's",
+    "name": "Lanc\u00f4me D\u00e9finicils Lengthening & Defining Mascara",
+    "variant": "Black \u00b7 0.21 oz \u00b7 3605533292259USA",
+    "url": "https://www.macys.com/shop/product/lancome-definicils-lengthening-defining-mascara?ID=842",
+    "source": "https://www.macys.com/shop/product/lancome-definicils-lengthening-defining-mascara?ID=842",
+    "price": 23.8,
+    "currency": "USD",
+    "reference": null,
+    "observed": "2026-11-30T03:00:38+00:00",
+    "image": "img/variant-9371d43b9951102e.webp",
+    "variantId": "3605533292259USA",
+    "selection": "Forum comparison retailer; product selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/MacysStores/comments/1s6moq1/macys_policy_results_in_lost_sale/",
+    "history": [
+      {
+        "date": "2026-11-30T03:00:38+00:00",
+        "price": 23.8,
+        "reference": null,
+        "source": "https://www.macys.com/shop/product/lancome-definicils-lengthening-defining-mascara?ID=842"
+      }
+    ]
+  },
+  {
+    "store": "Macy's",
+    "name": "Le Creuset Signature Enameled Cast Iron 8-Qt, Oval Dutch Oven",
+    "variant": "Peche \u00b7 8 Quart \u00b7 24147341796USA",
+    "url": "https://www.macys.com/shop/product/le-creuset-signature-enameled-cast-iron-8-qt-oval-dutch-oven?ID=20343623",
+    "source": "https://www.macys.com/shop/product/le-creuset-signature-enameled-cast-iron-8-qt-oval-dutch-oven?ID=20343623",
+    "price": 475.0,
+    "currency": "USD",
+    "reference": null,
+    "observed": "2026-11-30T03:01:13+00:00",
+    "image": "img/variant-92bacffe95ea41f9.webp",
+    "variantId": "24147341796USA",
+    "selection": "Forum comparison retailer; product selected for monitoring",
+    "selectionSource": "https://www.reddit.com/r/MacysStores/comments/1s6moq1/macys_policy_results_in_lost_sale/",
+    "history": [
+      {
+        "date": "2026-11-30T03:01:13+00:00",
+        "price": 475.0,
+        "reference": null,
+        "source": "https://www.macys.com/shop/product/le-creuset-signature-enameled-cast-iron-8-qt-oval-dutch-oven?ID=20343623"
+      }
+    ]
+  },
+  {
+    "store": "Honey Birdette",
+    "name": "Charlotta Sky Blue Bra",
+    "variant": "30 / A",
+    "url": "https://us.honeybirdette.com/products/charlotta-contour-cup-sky-blue?variant=43120708747360",
+    "price": 145.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:45+00:00",
+    "source": "https://us.honeybirdette.com/products/charlotta-contour-cup-sky-blue.js",
+    "variantId": "43120708747360",
+    "image": "img/variant-6585a9e46c528c3d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://us.honeybirdette.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:45+00:00",
+        "price": 145.0,
+        "reference": null,
+        "source": "https://us.honeybirdette.com/products/charlotta-contour-cup-sky-blue.js"
+      }
+    ]
+  },
+  {
+    "store": "Honey Birdette",
+    "name": "Charlotta Sky Blue Garter Belt",
+    "variant": "XXS",
+    "url": "https://us.honeybirdette.com/products/charlotta-suspender-slim-sky-blue?variant=43120723984480",
+    "price": 120.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:45+00:00",
+    "source": "https://us.honeybirdette.com/products/charlotta-suspender-slim-sky-blue.js",
+    "variantId": "43120723984480",
+    "image": "img/variant-d3ef7f0acd1c4827.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://us.honeybirdette.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:45+00:00",
+        "price": 120.0,
+        "reference": null,
+        "source": "https://us.honeybirdette.com/products/charlotta-suspender-slim-sky-blue.js"
+      }
+    ]
+  },
+  {
+    "store": "Honey Birdette",
+    "name": "Charlotta Sky Blue Panty",
+    "variant": "XXS",
+    "url": "https://us.honeybirdette.com/products/charlotta-sky-blue-brazilian?variant=43120734928992",
+    "price": 105.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:45+00:00",
+    "source": "https://us.honeybirdette.com/products/charlotta-sky-blue-brazilian.js",
+    "variantId": "43120734928992",
+    "image": "img/variant-352053d67888d866.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://us.honeybirdette.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:45+00:00",
+        "price": 105.0,
+        "reference": null,
+        "source": "https://us.honeybirdette.com/products/charlotta-sky-blue-brazilian.js"
+      }
+    ]
+  },
+  {
+    "store": "Princess Polly",
+    "name": "1800 Get A Life Graphic Racer Back Tank Grey / Red",
+    "variant": "US 0 / Grey / Red",
+    "url": "https://us.princesspolly.com/products/1800-get-a-life-graphic-racer-back-tank-grey-red?variant=45390345535572",
+    "price": 22.5,
+    "reference": 45.0,
+    "observed": "2026-11-30T02:58:45+00:00",
+    "source": "https://us.princesspolly.com/products/1800-get-a-life-graphic-racer-back-tank-grey-red.js",
+    "variantId": "45390345535572",
+    "image": "img/variant-dd9ff8942bd7715a.webp",
+    "currency": "USD",
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://us.princesspolly.com/collections/all",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:45+00:00",
+        "price": 22.5,
+        "reference": 45.0,
+        "source": "https://us.princesspolly.com/products/1800-get-a-life-graphic-racer-back-tank-grey-red.js"
+      }
+    ]
+  },
+  {
+    "store": "Princess Polly",
+    "name": "62 Varsity Long Sleeve Graphic Top Khaki Multi",
+    "variant": "US 8 / Khaki Multi",
+    "url": "https://us.princesspolly.com/products/62-varsity-long-sleeve-graphic-top-khaki-multi?variant=47411267797076",
+    "price": 59.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:45+00:00",
+    "source": "https://us.princesspolly.com/products/62-varsity-long-sleeve-graphic-top-khaki-multi.js",
+    "variantId": "47411267797076",
+    "image": "img/variant-445320013dc4b27d.webp",
+    "currency": "USD",
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://us.princesspolly.com/collections/all",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:45+00:00",
+        "price": 59.0,
+        "reference": null,
+        "source": "https://us.princesspolly.com/products/62-varsity-long-sleeve-graphic-top-khaki-multi.js"
+      }
+    ]
+  },
+  {
+    "store": "Princess Polly",
+    "name": "96 Charm Studded Graphic Baby Tee Yellow",
+    "variant": "US 0 / Yellow",
+    "url": "https://us.princesspolly.com/products/96-charm-studded-graphic-baby-tee-yellow?variant=42652062875732",
+    "price": 13.5,
+    "reference": 45.0,
+    "observed": "2026-11-30T02:58:46+00:00",
+    "source": "https://us.princesspolly.com/products/96-charm-studded-graphic-baby-tee-yellow.js",
+    "variantId": "42652062875732",
+    "image": "img/variant-3fb86c00ccf061ef.webp",
+    "currency": "USD",
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://us.princesspolly.com/collections/all",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:46+00:00",
+        "price": 13.5,
+        "reference": 45.0,
+        "source": "https://us.princesspolly.com/products/96-charm-studded-graphic-baby-tee-yellow.js"
+      }
+    ]
+  },
+  {
+    "store": "Gymshark",
+    "name": "Training Leggings 2.0",
+    "variant": "Black \u00b7 advertised before size selection",
+    "url": "https://www.gymshark.com/products/gymshark-training-legging-2-0-leggings-black-aw25",
+    "price": null,
+    "reference": null,
+    "observed": null,
+    "source": "https://www.gymshark.com/products/gymshark-training-legging-2-0-leggings-black-aw25",
+    "image": null,
+    "currency": "USD",
+    "selection": "Retailer product listing; sales rank unverified",
+    "selectionSource": "https://www.gymshark.com/products/gymshark-training-legging-2-0-leggings-black-aw25",
+    "history": []
+  },
+  {
+    "store": "Gymshark",
+    "name": "Everyday Seamless T-Shirt",
+    "variant": "Black \u00b7 advertised before size selection",
+    "url": "https://www.gymshark.com/products/gymshark-everyday-seamless-t-shirt-black-ss24",
+    "price": null,
+    "reference": null,
+    "observed": null,
+    "source": "https://www.gymshark.com/products/gymshark-everyday-seamless-t-shirt-black-ss24",
+    "image": null,
+    "currency": "USD",
+    "selection": "Retailer product listing; sales rank unverified",
+    "selectionSource": "https://www.gymshark.com/products/gymshark-everyday-seamless-t-shirt-black-ss24",
+    "history": []
+  },
+  {
+    "store": "Gymshark",
+    "name": "Arrival 7\" Shorts",
+    "variant": "Black \u00b7 advertised before size selection",
+    "url": "https://www.gymshark.com/products/gymshark-arrival-7-shorts-black-ss22",
+    "price": null,
+    "reference": null,
+    "observed": null,
+    "source": "https://www.gymshark.com/products/gymshark-arrival-7-shorts-black-ss22",
+    "image": null,
+    "currency": "USD",
+    "selection": "Retailer product listing; sales rank unverified",
+    "selectionSource": "https://www.gymshark.com/products/gymshark-arrival-7-shorts-black-ss22",
+    "history": []
+  },
+  {
+    "store": "Fashion Nova",
+    "name": "Cornell Slim Jeans",
+    "variant": "Khaki \u00b7 advertised before size selection",
+    "url": "https://www.fashionnova.com/products/cornell-slim-jeans?color=khaki",
+    "price": null,
+    "reference": null,
+    "observed": null,
+    "source": "https://www.fashionnova.com/products/cornell-slim-jeans?color=khaki",
+    "image": null,
+    "currency": "USD",
+    "selection": "Retailer product listing; sales rank unverified",
+    "selectionSource": "https://www.fashionnova.com/products/cornell-slim-jeans?color=khaki",
+    "history": []
+  },
+  {
+    "store": "Fashion Nova",
+    "name": "Classic High Waist Skinny Jeans",
+    "variant": "Light Blue \u00b7 advertised before size selection",
+    "url": "https://www.fashionnova.com/products/classic-high-waist-skinny-jeans?color=light-blue",
+    "price": null,
+    "reference": null,
+    "observed": null,
+    "source": "https://www.fashionnova.com/products/classic-high-waist-skinny-jeans?color=light-blue",
+    "image": null,
+    "currency": "USD",
+    "selection": "Retailer product listing; sales rank unverified",
+    "selectionSource": "https://www.fashionnova.com/products/classic-high-waist-skinny-jeans?color=light-blue",
+    "history": []
+  },
+  {
+    "store": "Fashion Nova",
+    "name": "Marilyn Lace Midi Dress",
+    "variant": "Black Combo \u00b7 advertised before size selection",
+    "url": "https://www.fashionnova.com/products/marilyn-lace-midi-dress?color=black-combo&variant=39273130262652",
+    "price": null,
+    "reference": null,
+    "observed": null,
+    "source": "https://www.fashionnova.com/products/marilyn-lace-midi-dress?color=black-combo&variant=39273130262652",
+    "image": null,
+    "currency": "USD",
+    "selection": "Retailer product listing; sales rank unverified",
+    "selectionSource": "https://www.fashionnova.com/products/marilyn-lace-midi-dress?color=black-combo&variant=39273130262652",
+    "history": []
+  },
+  {
+    "store": "Dolls Kill",
+    "name": "F is For Fairies Handkerchief Dress - Black",
+    "variant": "BLACK / XX-SMALL",
+    "url": "https://www.dollskill.com/products/f-is-for-fairies-handkerchief-dress?variant=42672180756737",
+    "price": 19.0,
+    "reference": 49.0,
+    "observed": "2026-11-30T02:58:45+00:00",
+    "source": "https://www.dollskill.com/products/f-is-for-fairies-handkerchief-dress.js",
+    "variantId": "42672180756737",
+    "image": "img/variant-f9bcc160aeb6f908.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.dollskill.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:45+00:00",
+        "price": 19.0,
+        "reference": 49.0,
+        "source": "https://www.dollskill.com/products/f-is-for-fairies-handkerchief-dress.js"
+      }
+    ]
+  },
+  {
+    "store": "Dolls Kill",
+    "name": "Vamp Thigh Highs",
+    "variant": "BLACK / ONE SIZE",
+    "url": "https://www.dollskill.com/products/vamp-thigh-highs?variant=42837084635393",
+    "price": 19.0,
+    "reference": 19.0,
+    "observed": "2026-11-30T02:58:45+00:00",
+    "source": "https://www.dollskill.com/products/vamp-thigh-highs.js",
+    "variantId": "42837084635393",
+    "image": "img/variant-b1dc6787c8596c8e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.dollskill.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:45+00:00",
+        "price": 19.0,
+        "reference": 19.0,
+        "source": "https://www.dollskill.com/products/vamp-thigh-highs.js"
+      }
+    ]
+  },
+  {
+    "store": "Dolls Kill",
+    "name": "Plus F Is For Fairies Handkerchief Dress",
+    "variant": "BLACK / 1X",
+    "url": "https://www.dollskill.com/products/plus-f-is-for-fairies-handkerchief-dress?variant=42677430190337",
+    "price": 19.0,
+    "reference": 49.0,
+    "observed": "2026-11-30T02:58:45+00:00",
+    "source": "https://www.dollskill.com/products/plus-f-is-for-fairies-handkerchief-dress.js",
+    "variantId": "42677430190337",
+    "image": "img/variant-4a8e1c4bbb4a4517.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.dollskill.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:45+00:00",
+        "price": 19.0,
+        "reference": 49.0,
+        "source": "https://www.dollskill.com/products/plus-f-is-for-fairies-handkerchief-dress.js"
+      }
+    ]
+  },
+  {
+    "store": "Halara",
+    "name": "Halara UltraSculpt\u2122 High Waisted Scrunch Butt Lifting Tummy Control Shaping Training Leggings with Pockets",
+    "variant": "Style 262120 \u00b7 advertised before size selection",
+    "url": "https://www.halara.com/products/socinched-high-waisted-butt-lifting-tummy-control-side-pocket-shaping-training-ultrasculpt-leggings",
+    "price": 39.95,
+    "reference": null,
+    "observed": "2026-11-30T03:01:49+00:00",
+    "source": "https://www.halara.com/collections/best-sellers",
+    "image": "img/variant-a10eabcf1a3ef5ed.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.halara.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T03:01:49+00:00",
+        "price": 39.95,
+        "reference": null,
+        "source": "https://www.halara.com/collections/best-sellers"
+      }
+    ]
+  },
+  {
+    "store": "Halara",
+    "name": "Halara Flex\u2122 DayStretch High Waisted Pocket Straight Leg Work Pants",
+    "variant": "Style 205377 \u00b7 advertised before size selection",
+    "url": "https://www.halara.com/products/ecocloudful\u2122-fabric-high-waisted-plicated-side-pocket-straight-leg-work-pants",
+    "price": 39.95,
+    "reference": null,
+    "observed": "2026-11-30T03:01:49+00:00",
+    "source": "https://www.halara.com/collections/best-sellers",
+    "image": "img/variant-6dca4da62b42234c.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.halara.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T03:01:49+00:00",
+        "price": 39.95,
+        "reference": null,
+        "source": "https://www.halara.com/collections/best-sellers"
+      }
+    ]
+  },
+  {
+    "store": "Halara",
+    "name": "Halara Flex\u2122 High Waisted Pockets Washed Casual Bootcut Jeans",
+    "variant": "Style 267668 \u00b7 advertised before size selection",
+    "url": "https://www.halara.com/products/halaramagic\u2122-high-waisted-multiple-pockets-washed-stretchy-knit-casual-bootcut-jeans-2",
+    "price": 44.95,
+    "reference": null,
+    "observed": "2026-11-30T03:01:49+00:00",
+    "source": "https://www.halara.com/collections/best-sellers",
+    "image": "img/variant-6646d02e75e17005.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.halara.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T03:01:49+00:00",
+        "price": 44.95,
+        "reference": null,
+        "source": "https://www.halara.com/collections/best-sellers"
+      }
+    ]
+  },
+  {
+    "store": "The Oodie",
+    "name": "Unicorn",
+    "variant": "OOD",
+    "url": "https://us.theoodie.com/products/unicorn-wearable-hooded-blanket?variant=52747027775853",
+    "price": 62.0,
+    "reference": 89.0,
+    "observed": "2026-11-30T02:59:49+00:00",
+    "source": "https://us.theoodie.com/products/unicorn-wearable-hooded-blanket.js",
+    "variantId": "52747027775853",
+    "image": "img/variant-9564cdd91d9bbb1d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://us.theoodie.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:49+00:00",
+        "price": 62.0,
+        "reference": 89.0,
+        "source": "https://us.theoodie.com/products/unicorn-wearable-hooded-blanket.js"
+      }
+    ]
+  },
+  {
+    "store": "The Oodie",
+    "name": "Avocado",
+    "variant": "KOAVOCADO",
+    "url": "https://us.theoodie.com/products/avocado-kids-oodie?variant=37793954955429",
+    "price": 55.0,
+    "reference": 79.0,
+    "observed": "2026-11-30T02:59:50+00:00",
+    "source": "https://us.theoodie.com/products/avocado-kids-oodie.js",
+    "variantId": "37793954955429",
+    "image": "img/variant-0b7dc7078e3c841d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://us.theoodie.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:50+00:00",
+        "price": 55.0,
+        "reference": 79.0,
+        "source": "https://us.theoodie.com/products/avocado-kids-oodie.js"
+      }
+    ]
+  },
+  {
+    "store": "The Oodie",
+    "name": "Pok\u00e9mon Gengar",
+    "variant": "S/M",
+    "url": "https://us.theoodie.com/products/pokemon-gengar-oodie?variant=51765868790125",
+    "price": 87.0,
+    "reference": 109.0,
+    "observed": "2026-11-30T02:59:50+00:00",
+    "source": "https://us.theoodie.com/products/pokemon-gengar-oodie.js",
+    "variantId": "51765868790125",
+    "image": "img/variant-2b71ffc72fb09436.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://us.theoodie.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:50+00:00",
+        "price": 87.0,
+        "reference": 109.0,
+        "source": "https://us.theoodie.com/products/pokemon-gengar-oodie.js"
+      }
+    ]
+  },
+  {
+    "store": "WinkBeds",
+    "name": "The LUXURY FIRM WinkBed",
+    "variant": "Queen",
+    "url": "https://www.winkbeds.com/products/the-luxury-firm-winkbed?variant=33210297618",
+    "price": 1799.0,
+    "reference": 2570.0,
+    "observed": "2026-11-30T03:00:29+00:00",
+    "source": "https://www.winkbeds.com/products/the-luxury-firm-winkbed.js",
+    "variantId": "33210297618",
+    "image": "img/variant-eee9b0e3a0d08e90.webp",
+    "currency": "USD",
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://www.winkbeds.com/collections/all",
+    "history": [
+      {
+        "date": "2026-11-30T03:00:29+00:00",
+        "price": 1799.0,
+        "reference": 2570.0,
+        "source": "https://www.winkbeds.com/products/the-luxury-firm-winkbed.js"
+      }
+    ]
+  },
+  {
+    "store": "WinkBeds",
+    "name": "The EcoCloud Hybrid",
+    "variant": "Queen",
+    "url": "https://www.winkbeds.com/products/the-ecocloud?variant=29053761585231",
+    "price": 1999.0,
+    "reference": 2856.0,
+    "observed": "2026-11-30T03:00:29+00:00",
+    "source": "https://www.winkbeds.com/products/the-ecocloud.js",
+    "variantId": "29053761585231",
+    "image": "img/variant-794e4a861e9b00f6.webp",
+    "currency": "USD",
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://www.winkbeds.com/collections/all",
+    "history": [
+      {
+        "date": "2026-11-30T03:00:29+00:00",
+        "price": 1999.0,
+        "reference": 2856.0,
+        "source": "https://www.winkbeds.com/products/the-ecocloud.js"
+      }
+    ]
+  },
+  {
+    "store": "WinkBeds",
+    "name": "The GravityLux Medium",
+    "variant": "Queen",
+    "url": "https://www.winkbeds.com/products/the-gravitylux-medium?variant=29053016932431",
+    "price": 1799.0,
+    "reference": 2570.0,
+    "observed": "2026-11-30T03:00:29+00:00",
+    "source": "https://www.winkbeds.com/products/the-gravitylux-medium.js",
+    "variantId": "29053016932431",
+    "image": "img/variant-434f478e142bb50c.webp",
+    "currency": "USD",
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://www.winkbeds.com/collections/all",
+    "history": [
+      {
+        "date": "2026-11-30T03:00:29+00:00",
+        "price": 1799.0,
+        "reference": 2570.0,
+        "source": "https://www.winkbeds.com/products/the-gravitylux-medium.js"
+      }
+    ]
+  },
+  {
+    "store": "Rugs USA",
+    "name": "Keyara Spill Proof Washable Rug | Stone",
+    "variant": "2' x 3'",
+    "url": "https://www.rugsusa.com/products/keyara-spill-proof-washable-rug-stone?variant=48384394035256",
+    "price": 49.0,
+    "reference": 56.0,
+    "observed": "2026-11-30T02:59:50+00:00",
+    "source": "https://www.rugsusa.com/products/keyara-spill-proof-washable-rug-stone.js",
+    "variantId": "48384394035256",
+    "image": "img/variant-fedf7747f7fe62f1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.rugsusa.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:50+00:00",
+        "price": 49.0,
+        "reference": 56.0,
+        "source": "https://www.rugsusa.com/products/keyara-spill-proof-washable-rug-stone.js"
+      }
+    ]
+  },
+  {
+    "store": "Rugs USA",
+    "name": "Perfect Handwoven Jute-Blend Rug | Natural",
+    "variant": "2' x 3'",
+    "url": "https://www.rugsusa.com/products/perfect-handwoven-juteblend-rug-natural?variant=47055529607224",
+    "price": 49.0,
+    "reference": 90.0,
+    "observed": "2026-11-30T02:59:50+00:00",
+    "source": "https://www.rugsusa.com/products/perfect-handwoven-juteblend-rug-natural.js",
+    "variantId": "47055529607224",
+    "image": "img/variant-fbff60ba61fa3266.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.rugsusa.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:50+00:00",
+        "price": 49.0,
+        "reference": 90.0,
+        "source": "https://www.rugsusa.com/products/perfect-handwoven-juteblend-rug-natural.js"
+      }
+    ]
+  },
+  {
+    "store": "Rugs USA",
+    "name": "Striped Border Indoor/Outdoor Flatweave Rug | Light Brown",
+    "variant": "2' x 3'",
+    "url": "https://www.rugsusa.com/products/striped-border-indoor-outdoor-flatweave-rug-light-brown?variant=47064685772856",
+    "price": 34.0,
+    "reference": 60.0,
+    "observed": "2026-11-30T02:59:50+00:00",
+    "source": "https://www.rugsusa.com/products/striped-border-indoor-outdoor-flatweave-rug-light-brown.js",
+    "variantId": "47064685772856",
+    "image": "img/variant-9e40a5a6188f74f3.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.rugsusa.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:50+00:00",
+        "price": 34.0,
+        "reference": 60.0,
+        "source": "https://www.rugsusa.com/products/striped-border-indoor-outdoor-flatweave-rug-light-brown.js"
+      }
+    ]
+  },
+  {
+    "store": "Oliver Cabell",
+    "name": "Driver | Black Pebbled",
+    "variant": "Driver / Black Pebbled / 9",
+    "url": "https://olivercabell.com/products/driver-black-pebbled-mens?variant=42470943064253",
+    "price": 179.99,
+    "reference": null,
+    "observed": "2026-11-30T03:00:30+00:00",
+    "source": "https://olivercabell.com/products/driver-black-pebbled-mens.js",
+    "variantId": "42470943064253",
+    "image": "img/variant-0cb0996b5fde8f34.webp",
+    "currency": "USD",
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://olivercabell.com/collections/all",
+    "history": [
+      {
+        "date": "2026-11-30T03:00:30+00:00",
+        "price": 179.99,
+        "reference": null,
+        "source": "https://olivercabell.com/products/driver-black-pebbled-mens.js"
+      }
+    ]
+  },
+  {
+    "store": "Oliver Cabell",
+    "name": "Low 1 DS | Black / Black",
+    "variant": "Women's / DS | Black / Black / 9",
+    "url": "https://olivercabell.com/products/low-1-ds-black-black-womens?variant=46837717795005",
+    "price": 199.99,
+    "reference": null,
+    "observed": "2026-11-30T03:00:30+00:00",
+    "source": "https://olivercabell.com/products/low-1-ds-black-black-womens.js",
+    "variantId": "46837717795005",
+    "image": "img/variant-19bf500cf0f70532.webp",
+    "currency": "USD",
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://olivercabell.com/collections/all",
+    "history": [
+      {
+        "date": "2026-11-30T03:00:30+00:00",
+        "price": 199.99,
+        "reference": null,
+        "source": "https://olivercabell.com/products/low-1-ds-black-black-womens.js"
+      }
+    ]
+  },
+  {
+    "store": "Oliver Cabell",
+    "name": "Cameron Cord Bracelet | Black",
+    "variant": "OC-AC-JL-0201",
+    "url": "https://olivercabell.com/products/cameron-cord-bracelet-black?variant=31803212562505",
+    "price": 49.99,
+    "reference": null,
+    "observed": "2026-11-30T02:59:50+00:00",
+    "source": "https://olivercabell.com/products/cameron-cord-bracelet-black.js",
+    "variantId": "31803212562505",
+    "image": "img/variant-995b71de63c9d731.webp",
+    "currency": "USD",
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://olivercabell.com/collections/all",
+    "history": [
+      {
+        "date": "2026-11-30T02:59:50+00:00",
+        "price": 49.99,
+        "reference": null,
+        "source": "https://olivercabell.com/products/cameron-cord-bracelet-black.js"
+      }
+    ]
+  },
+  {
+    "store": "Indochino",
+    "name": "Milano Burgundy Suit",
+    "variant": "Burgundy \u00b7 advertised before size selection",
+    "url": "https://www.indochino.com/product/milano-burgundy-suit",
+    "price": 909.0,
+    "reference": null,
+    "observed": "2026-11-30T03:01:49+00:00",
+    "source": "https://www.indochino.com/product/milano-burgundy-suit",
+    "image": "https://i8.amplience.net/i/indochino/15017072_0_0/burgundy-solid-design-milano-suit.jpg?$suit-pdpV2-desk$",
+    "currency": "USD",
+    "selection": "Retailer product listing; sales rank unverified",
+    "selectionSource": "https://www.indochino.com/product/milano-burgundy-suit",
+    "history": [
+      {
+        "date": "2026-11-30T03:01:49+00:00",
+        "price": 909.0,
+        "reference": null,
+        "source": "https://www.indochino.com/product/milano-burgundy-suit"
+      }
+    ]
+  },
+  {
+    "store": "Indochino",
+    "name": "Hyde Navy Shirt",
+    "variant": "Navy \u00b7 advertised before size selection",
+    "url": "https://www.indochino.com/product/hyde-navy-shirt",
+    "price": 119.0,
+    "reference": null,
+    "observed": "2026-11-30T03:01:49+00:00",
+    "source": "https://www.indochino.com/product/hyde-navy-shirt",
+    "image": "https://i8.amplience.net/i/indochino/15015043_0_0/blue-solid-design-hyde-shirt.jpg?$shirt-pdpV2-desk$",
+    "currency": "USD",
+    "selection": "Retailer product listing; sales rank unverified",
+    "selectionSource": "https://www.indochino.com/product/hyde-navy-shirt",
+    "history": [
+      {
+        "date": "2026-11-30T03:01:49+00:00",
+        "price": 119.0,
+        "reference": null,
+        "source": "https://www.indochino.com/product/hyde-navy-shirt"
+      }
+    ]
+  },
+  {
+    "store": "Indochino",
+    "name": "Hedon Windowpane Navy Shirt",
+    "variant": "Navy \u00b7 advertised before size selection",
+    "url": "https://www.indochino.com/product/hedon-windowpane-navy-shirt",
+    "price": 111.0,
+    "reference": null,
+    "observed": "2026-11-30T03:01:49+00:00",
+    "source": "https://www.indochino.com/product/hedon-windowpane-navy-shirt",
+    "image": "https://i8.amplience.net/i/indochino/15014557_0_0/navy-checked-design-shirt.jpg?$shirt-pdpV2-desk$",
+    "currency": "USD",
+    "selection": "Retailer product listing; sales rank unverified",
+    "selectionSource": "https://www.indochino.com/product/hedon-windowpane-navy-shirt",
+    "history": [
+      {
+        "date": "2026-11-30T03:01:49+00:00",
+        "price": 111.0,
+        "reference": null,
+        "source": "https://www.indochino.com/product/hedon-windowpane-navy-shirt"
+      }
+    ]
+  },
+  {
+    "store": "Albany Park",
+    "name": "Kova Pillow Modular 3-Piece Sofa + Ottoman",
+    "variant": "Almond Performance Velvet",
+    "url": "https://albanypark.com/products/kova-pillow-modular-3-piece-sofa-plus-ottoman?variant=44933203296307",
+    "price": 3009.0,
+    "reference": 4299.0,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://albanypark.com/products/kova-pillow-modular-3-piece-sofa-plus-ottoman.js",
+    "variantId": "44933203296307",
+    "image": "img/variant-d045d767548f0c8c.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://albanypark.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 3009.0,
+        "reference": 4299.0,
+        "source": "https://albanypark.com/products/kova-pillow-modular-3-piece-sofa-plus-ottoman.js"
+      }
+    ]
+  },
+  {
+    "store": "Albany Park",
+    "name": "Kova Pillow Modular Ottoman",
+    "variant": "Almond Performance Velvet",
+    "url": "https://albanypark.com/products/kova-pillow-modular-ottoman?variant=44933185667123",
+    "price": 678.0,
+    "reference": 969.0,
+    "observed": "2026-11-30T02:58:01+00:00",
+    "source": "https://albanypark.com/products/kova-pillow-modular-ottoman.js",
+    "variantId": "44933185667123",
+    "image": "img/variant-a2fd2f712501164f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://albanypark.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:01+00:00",
+        "price": 678.0,
+        "reference": 969.0,
+        "source": "https://albanypark.com/products/kova-pillow-modular-ottoman.js"
+      }
+    ]
+  },
+  {
+    "store": "Albany Park",
+    "name": "Kova Box Modular 6-Piece Pit Sectional",
+    "variant": "Almond Performance Velvet",
+    "url": "https://albanypark.com/products/kova-box-modular-6-piece-pit-sectional?variant=44933223743539",
+    "price": 4591.0,
+    "reference": 6559.0,
+    "observed": "2026-11-30T02:58:01+00:00",
+    "source": "https://albanypark.com/products/kova-box-modular-6-piece-pit-sectional.js",
+    "variantId": "44933223743539",
+    "image": "img/variant-7a0e60e6519e8dcf.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://albanypark.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:01+00:00",
+        "price": 4591.0,
+        "reference": 6559.0,
+        "source": "https://albanypark.com/products/kova-box-modular-6-piece-pit-sectional.js"
+      }
+    ]
+  },
+  {
+    "store": "Juvia's Place",
+    "name": "Culture Palette",
+    "variant": "1002041",
+    "url": "https://www.juviasplace.com/products/culture-eyeshadow-palette?variant=39613256630375",
+    "price": 22.8,
+    "reference": 38.0,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://www.juviasplace.com/products/culture-eyeshadow-palette.js",
+    "variantId": "39613256630375",
+    "image": "img/variant-8630ef751d58a72c.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.juviasplace.com/collections/makeup-bundle-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 22.8,
+        "reference": 38.0,
+        "source": "https://www.juviasplace.com/products/culture-eyeshadow-palette.js"
+      }
+    ]
+  },
+  {
+    "store": "Juvia's Place",
+    "name": "The Rebel Greys Palette",
+    "variant": "1001712",
+    "url": "https://www.juviasplace.com/products/the-rebel-grey?variant=39392735199335",
+    "price": 3.6,
+    "reference": 12.0,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.juviasplace.com/products/the-rebel-grey.js",
+    "variantId": "39392735199335",
+    "image": "img/variant-7bfb96f205686046.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.juviasplace.com/collections/makeup-bundle-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 3.6,
+        "reference": 12.0,
+        "source": "https://www.juviasplace.com/products/the-rebel-grey.js"
+      }
+    ]
+  },
+  {
+    "store": "Juvia's Place",
+    "name": "The Rebel Mints Palette",
+    "variant": "1001715",
+    "url": "https://www.juviasplace.com/products/the-rebel-mint?variant=39392736149607",
+    "price": 3.6,
+    "reference": 12.0,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.juviasplace.com/products/the-rebel-mint.js",
+    "variantId": "39392736149607",
+    "image": "img/variant-d18792c9de74938f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.juviasplace.com/collections/makeup-bundle-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 3.6,
+        "reference": 12.0,
+        "source": "https://www.juviasplace.com/products/the-rebel-mint.js"
+      }
+    ]
+  },
+  {
+    "store": "Xero Shoes",
+    "name": "Pagosa - Men",
+    "variant": "Black / 6.5",
+    "url": "https://xeroshoes.com/products/pagosa-men?variant=45761257930930",
+    "price": 44.99,
+    "reference": 74.99,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://xeroshoes.com/products/pagosa-men.js",
+    "variantId": "45761257930930",
+    "image": "img/variant-b273461049c79bbd.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://xeroshoes.com/collections/25-discount-eligible-excludes-30-off-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 44.99,
+        "reference": 74.99,
+        "source": "https://xeroshoes.com/products/pagosa-men.js"
+      }
+    ]
+  },
+  {
+    "store": "Xero Shoes",
+    "name": "360 Rally - Men",
+    "variant": "White / Asphalt / 6.5",
+    "url": "https://xeroshoes.com/products/360-rally-men?variant=46919191625906",
+    "price": 96.99,
+    "reference": 129.99,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://xeroshoes.com/products/360-rally-men.js",
+    "variantId": "46919191625906",
+    "image": "img/variant-bb0284f32eda67e8.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://xeroshoes.com/collections/25-discount-eligible-excludes-30-off-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 96.99,
+        "reference": 129.99,
+        "source": "https://xeroshoes.com/products/360-rally-men.js"
+      }
+    ]
+  },
+  {
+    "store": "Xero Shoes",
+    "name": "Glenn City - Men",
+    "variant": "Brown / 6.5",
+    "url": "https://xeroshoes.com/products/glenn-city-men?variant=45761228701874",
+    "price": 97.99,
+    "reference": 139.99,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://xeroshoes.com/products/glenn-city-men.js",
+    "variantId": "45761228701874",
+    "image": "img/variant-d0bc3b30e195abbe.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://xeroshoes.com/collections/25-discount-eligible-excludes-30-off-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 97.99,
+        "reference": 139.99,
+        "source": "https://xeroshoes.com/products/glenn-city-men.js"
+      }
+    ]
+  },
+  {
+    "store": "Corridor",
+    "name": "Garment Dye Tee - Wine",
+    "variant": "Wine / XS",
+    "url": "https://corridornyc.com/products/garment-dye-tee-burgundy?variant=51801908609387",
+    "price": 95.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:47+00:00",
+    "source": "https://corridornyc.com/products/garment-dye-tee-burgundy.js",
+    "variantId": "51801908609387",
+    "image": "img/variant-c44f9f66645b9d86.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://corridornyc.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:47+00:00",
+        "price": 95.0,
+        "reference": null,
+        "source": "https://corridornyc.com/products/garment-dye-tee-burgundy.js"
+      }
+    ]
+  },
+  {
+    "store": "Corridor",
+    "name": "Wide Twill Pant - Navy",
+    "variant": "Navy / 28",
+    "url": "https://corridornyc.com/products/wide-twill-pant-navy?variant=53995340235115",
+    "price": 265.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://corridornyc.com/products/wide-twill-pant-navy.js",
+    "variantId": "53995340235115",
+    "image": "img/variant-cd419b32effc0b60.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://corridornyc.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 265.0,
+        "reference": null,
+        "source": "https://corridornyc.com/products/wide-twill-pant-navy.js"
+      }
+    ]
+  },
+  {
+    "store": "Corridor",
+    "name": "LS Pique Polo - Navy",
+    "variant": "Navy / M",
+    "url": "https://corridornyc.com/products/ls-pique-polo-navy?variant=53400400462187",
+    "price": 165.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://corridornyc.com/products/ls-pique-polo-navy.js",
+    "variantId": "53400400462187",
+    "image": "img/variant-4adc9368cfde8f7b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://corridornyc.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 165.0,
+        "reference": null,
+        "source": "https://corridornyc.com/products/ls-pique-polo-navy.js"
+      }
+    ]
+  },
+  {
+    "store": "Starface",
+    "name": "hydro-stars\u00ae + big yellow",
+    "variant": "111000",
+    "url": "https://starface.world/products/hydro-stars-big-yellow?variant=31344717234247",
+    "price": 14.99,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://starface.world/products/hydro-stars-big-yellow.js",
+    "variantId": "31344717234247",
+    "image": "img/variant-f581cf32ade04036.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://starface.world/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 14.99,
+        "reference": null,
+        "source": "https://starface.world/products/hydro-stars-big-yellow.js"
+      }
+    ]
+  },
+  {
+    "store": "Starface",
+    "name": "hydro-stars\u00ae + big blue",
+    "variant": "111144",
+    "url": "https://starface.world/products/big-blue?variant=40003726344263",
+    "price": 16.99,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://starface.world/products/big-blue.js",
+    "variantId": "40003726344263",
+    "image": "img/variant-90b000e358c9f114.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://starface.world/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 16.99,
+        "reference": null,
+        "source": "https://starface.world/products/big-blue.js"
+      }
+    ]
+  },
+  {
+    "store": "Starface",
+    "name": "hydro-stars\u00ae + big pink",
+    "variant": "111246",
+    "url": "https://starface.world/products/big-pink?variant=41515558305863",
+    "price": 14.99,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://starface.world/products/big-pink.js",
+    "variantId": "41515558305863",
+    "image": "img/variant-907ecb910c6105c3.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://starface.world/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 14.99,
+        "reference": null,
+        "source": "https://starface.world/products/big-pink.js"
+      }
+    ]
+  },
+  {
+    "store": "Local Eclectic",
+    "name": "Sonnet Safety Pin Charm Holder Necklace",
+    "variant": "PPNK04",
+    "url": "https://www.localeclectic.com/products/sonnet-safety-pin-charm-holder-necklace?variant=44570150338736",
+    "price": 205.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://www.localeclectic.com/products/sonnet-safety-pin-charm-holder-necklace.js",
+    "variantId": "44570150338736",
+    "image": "img/variant-6bee843b1e913fdb.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.localeclectic.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 205.0,
+        "reference": null,
+        "source": "https://www.localeclectic.com/products/sonnet-safety-pin-charm-holder-necklace.js"
+      }
+    ]
+  },
+  {
+    "store": "Local Eclectic",
+    "name": "Shades of You Ombre Birthstone Ring",
+    "variant": "January / 5",
+    "url": "https://www.localeclectic.com/products/shades-of-you-ombre-birthstone-ring?variant=43791841689776",
+    "price": 85.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://www.localeclectic.com/products/shades-of-you-ombre-birthstone-ring.js",
+    "variantId": "43791841689776",
+    "image": "img/variant-2a80465e9a90a54f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.localeclectic.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 85.0,
+        "reference": null,
+        "source": "https://www.localeclectic.com/products/shades-of-you-ombre-birthstone-ring.js"
+      }
+    ]
+  },
+  {
+    "store": "Local Eclectic",
+    "name": "Solid Gold Anniversaire Charm",
+    "variant": "1 Year Gold",
+    "url": "https://www.localeclectic.com/products/solid-gold-anniversaire-charm?variant=42970081001648",
+    "price": 135.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://www.localeclectic.com/products/solid-gold-anniversaire-charm.js",
+    "variantId": "42970081001648",
+    "image": "img/variant-37044cb5c7d33527.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.localeclectic.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 135.0,
+        "reference": null,
+        "source": "https://www.localeclectic.com/products/solid-gold-anniversaire-charm.js"
+      }
+    ]
+  },
+  {
+    "store": "Negative Underwear",
+    "name": "Sieve Dipped Brief in White",
+    "variant": "M / White / Single",
+    "url": "https://negativeunderwear.com/products/white-sieve-dipped-brief?variant=46348069798065",
+    "price": 38.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://negativeunderwear.com/products/white-sieve-dipped-brief.js",
+    "variantId": "46348069798065",
+    "image": "img/variant-3ba1d5a46a200cd8.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://negativeunderwear.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://negativeunderwear.com/products/white-sieve-dipped-brief.js"
+      }
+    ]
+  },
+  {
+    "store": "Negative Underwear",
+    "name": "Whipped Long Sleeve in White",
+    "variant": "M / White / Single",
+    "url": "https://negativeunderwear.com/products/white-whipped-long-sleeve?variant=18345660514377",
+    "price": 120.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://negativeunderwear.com/products/white-whipped-long-sleeve.js",
+    "variantId": "18345660514377",
+    "image": "img/variant-8c53c1304ed5be02.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://negativeunderwear.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 120.0,
+        "reference": null,
+        "source": "https://negativeunderwear.com/products/white-whipped-long-sleeve.js"
+      }
+    ]
+  },
+  {
+    "store": "Negative Underwear",
+    "name": "Whipped Henley in Black",
+    "variant": "M / Black / Single",
+    "url": "https://negativeunderwear.com/products/black-whipped-henley?variant=42173748478129",
+    "price": 135.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://negativeunderwear.com/products/black-whipped-henley.js",
+    "variantId": "42173748478129",
+    "image": "img/variant-309557d270fcce58.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://negativeunderwear.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 135.0,
+        "reference": null,
+        "source": "https://negativeunderwear.com/products/black-whipped-henley.js"
+      }
+    ]
+  },
+  {
+    "store": "Benchmade",
+    "name": "Bugout\u00ae | Taiga Green | Drop-Point",
+    "variant": "535FE-2602",
+    "url": "https://benchmade.com/products/535fe-2602?variant=42703481110576",
+    "price": 320.0,
+    "reference": 400.0,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://benchmade.com/products/535fe-2602.js",
+    "variantId": "42703481110576",
+    "image": "img/variant-24ba325424ade1df.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://benchmade.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 320.0,
+        "reference": 400.0,
+        "source": "https://benchmade.com/products/535fe-2602.js"
+      }
+    ]
+  },
+  {
+    "store": "Benchmade",
+    "name": "Osborne | Taiga Green | Reverse Tanto",
+    "variant": "940FE-2601",
+    "url": "https://benchmade.com/products/940fe-2601?variant=43309913407536",
+    "price": 260.0,
+    "reference": 325.0,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://benchmade.com/products/940fe-2601.js",
+    "variantId": "43309913407536",
+    "image": "img/variant-d9ccd928de6b670f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://benchmade.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 260.0,
+        "reference": 325.0,
+        "source": "https://benchmade.com/products/940fe-2601.js"
+      }
+    ]
+  },
+  {
+    "store": "Benchmade",
+    "name": "Bailout\u00ae | Taiga Green | Tanto",
+    "variant": "537FE-2601",
+    "url": "https://benchmade.com/products/537fe-2601?variant=43309913374768",
+    "price": 280.0,
+    "reference": 350.0,
+    "observed": "2026-11-30T02:58:06+00:00",
+    "source": "https://benchmade.com/products/537fe-2601.js",
+    "variantId": "43309913374768",
+    "image": "img/variant-c19b0498574250a9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://benchmade.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:06+00:00",
+        "price": 280.0,
+        "reference": 350.0,
+        "source": "https://benchmade.com/products/537fe-2601.js"
+      }
+    ]
+  },
+  {
+    "store": "Noah",
+    "name": "Classic Core Logo Tote",
+    "variant": "B001NOAHNVY",
+    "url": "https://noahny.com/products/core-logo-tote?variant=39898862583947",
+    "price": 38.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://noahny.com/products/core-logo-tote.js",
+    "variantId": "39898862583947",
+    "image": "img/variant-881567166682030e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://noahny.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://noahny.com/products/core-logo-tote.js"
+      }
+    ]
+  },
+  {
+    "store": "Noah",
+    "name": "Classic Pocket Tee",
+    "variant": "Pepper / M",
+    "url": "https://noahny.com/products/classic-pocket-tee?variant=47977484320907",
+    "price": 58.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://noahny.com/products/classic-pocket-tee.js",
+    "variantId": "47977484320907",
+    "image": "img/variant-0e23774ea5a54904.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://noahny.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 58.0,
+        "reference": null,
+        "source": "https://noahny.com/products/classic-pocket-tee.js"
+      }
+    ]
+  },
+  {
+    "store": "Noah",
+    "name": "Classic Long Sleeve Pocket Tee",
+    "variant": "Navy / M",
+    "url": "https://noahny.com/products/classic-long-sleeve-pocket-tee?variant=41159184416907",
+    "price": 62.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://noahny.com/products/classic-long-sleeve-pocket-tee.js",
+    "variantId": "41159184416907",
+    "image": "img/variant-c13088296ab1a6cd.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://noahny.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 62.0,
+        "reference": null,
+        "source": "https://noahny.com/products/classic-long-sleeve-pocket-tee.js"
+      }
+    ]
+  },
+  {
+    "store": "Moment",
+    "name": "Camera Case II for iPhone 18",
+    "variant": "iPhone 18 Pro Max / Black",
+    "url": "https://shopmoment.com/products/camera-case-for-iphone-18-pro-compatible-with-magsafe?variant=51639247012155",
+    "price": 38.5,
+    "reference": 55.0,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://shopmoment.com/products/camera-case-for-iphone-18-pro-compatible-with-magsafe.js",
+    "variantId": "51639247012155",
+    "image": "img/variant-ee72cb23c986c5ba.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://shopmoment.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 38.5,
+        "reference": 55.0,
+        "source": "https://shopmoment.com/products/camera-case-for-iphone-18-pro-compatible-with-magsafe.js"
+      }
+    ]
+  },
+  {
+    "store": "Moment",
+    "name": "VND QuickLock Filter",
+    "variant": "iPhone 18 Pro Max / 2-5 Stops II",
+    "url": "https://shopmoment.com/products/moment-vnd-quicklock-filter?variant=51652245291323",
+    "price": 67.5,
+    "reference": 90.0,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://shopmoment.com/products/moment-vnd-quicklock-filter.js",
+    "variantId": "51652245291323",
+    "image": "img/variant-8c019d1055d3df99.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://shopmoment.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 67.5,
+        "reference": 90.0,
+        "source": "https://shopmoment.com/products/moment-vnd-quicklock-filter.js"
+      }
+    ]
+  },
+  {
+    "store": "Moment",
+    "name": "AntiGlare CPL QuickLock Filter",
+    "variant": "iPhone 18 Pro Max",
+    "url": "https://shopmoment.com/products/moment-antiglare-cpl-quicklock-filter?variant=51652247519547",
+    "price": 56.25,
+    "reference": 75.0,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://shopmoment.com/products/moment-antiglare-cpl-quicklock-filter.js",
+    "variantId": "51652247519547",
+    "image": "img/variant-5e4d126fa6ebfc6c.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://shopmoment.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 56.25,
+        "reference": 75.0,
+        "source": "https://shopmoment.com/products/moment-antiglare-cpl-quicklock-filter.js"
+      }
+    ]
+  },
+  {
+    "store": "Sanuk",
+    "name": "Yoga Mat II - Women",
+    "variant": "Ebony / 5",
+    "url": "https://sanuk.com/products/w-yoga-mat-ii?variant=45673882157291",
+    "price": 23.97,
+    "reference": 39.95,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://sanuk.com/products/w-yoga-mat-ii.js",
+    "variantId": "45673882157291",
+    "image": "img/variant-5c175265ceeec043.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sanuk.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 23.97,
+        "reference": 39.95,
+        "source": "https://sanuk.com/products/w-yoga-mat-ii.js"
+      }
+    ]
+  },
+  {
+    "store": "Sanuk",
+    "name": "Beer Cozy IV - Men",
+    "variant": "Navy / 7",
+    "url": "https://sanuk.com/products/beer-cozy-iv-men?variant=68065951416555",
+    "price": 26.97,
+    "reference": 44.95,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://sanuk.com/products/beer-cozy-iv-men.js",
+    "variantId": "68065951416555",
+    "image": "img/variant-1bcd4189897cfb1b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sanuk.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 26.97,
+        "reference": 44.95,
+        "source": "https://sanuk.com/products/beer-cozy-iv-men.js"
+      }
+    ]
+  },
+  {
+    "store": "Sanuk",
+    "name": "Yoga Joy II - Women",
+    "variant": "Black / 5",
+    "url": "https://sanuk.com/products/w-yoga-joy-ii?variant=45673879929067",
+    "price": 23.97,
+    "reference": 39.95,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://sanuk.com/products/w-yoga-joy-ii.js",
+    "variantId": "45673879929067",
+    "image": "img/variant-3b8fd303090a3467.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sanuk.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 23.97,
+        "reference": 39.95,
+        "source": "https://sanuk.com/products/w-yoga-joy-ii.js"
+      }
+    ]
+  },
+  {
+    "store": "Hill House Home",
+    "name": "The Scarlett Nap Dress - Hydrangea Blue Textured Clip Dot",
+    "variant": "Hydrangea Blue Textured Clip Dot / XXS",
+    "url": "https://www.hillhousehome.com/products/the-scarlett-midi-nap-dress-hydrangea-blue-textured-dot?variant=40988047310891",
+    "price": 179.0,
+    "reference": 218.0,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://www.hillhousehome.com/products/the-scarlett-midi-nap-dress-hydrangea-blue-textured-dot.js",
+    "variantId": "40988047310891",
+    "image": "img/variant-dfce78c3d6b982bd.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.hillhousehome.com/collections/2-15-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 179.0,
+        "reference": 218.0,
+        "source": "https://www.hillhousehome.com/products/the-scarlett-midi-nap-dress-hydrangea-blue-textured-dot.js"
+      }
+    ]
+  },
+  {
+    "store": "Hill House Home",
+    "name": "The Ellie Nap Dress - Blue Botanical",
+    "variant": "Blue Botanical / M",
+    "url": "https://www.hillhousehome.com/products/the-ellie-nap-dress-blue-botanical?variant=39988405731371",
+    "price": 99.0,
+    "reference": 178.0,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://www.hillhousehome.com/products/the-ellie-nap-dress-blue-botanical.js",
+    "variantId": "39988405731371",
+    "image": "img/variant-f8a494b53dd83bdc.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.hillhousehome.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 99.0,
+        "reference": 178.0,
+        "source": "https://www.hillhousehome.com/products/the-ellie-nap-dress-blue-botanical.js"
+      }
+    ]
+  },
+  {
+    "store": "Hill House Home",
+    "name": "The Ellie Maxi Nap Dress - Peppermint Tartan",
+    "variant": "Peppermint Tartan / M",
+    "url": "https://www.hillhousehome.com/products/the-ellie-maxi-nap-dress-crystalline-plaid-ivory-multi?variant=45251537502251",
+    "price": 198.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:49+00:00",
+    "source": "https://www.hillhousehome.com/products/the-ellie-maxi-nap-dress-crystalline-plaid-ivory-multi.js",
+    "variantId": "45251537502251",
+    "image": "img/variant-0afd97b4138ae57f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.hillhousehome.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:49+00:00",
+        "price": 198.0,
+        "reference": null,
+        "source": "https://www.hillhousehome.com/products/the-ellie-maxi-nap-dress-crystalline-plaid-ivory-multi.js"
+      }
+    ]
+  },
+  {
+    "store": "Bread Beauty Supply",
+    "name": "everyday gloss",
+    "variant": "100ml",
+    "url": "https://breadbeautysupply.com/products/hair-body-oil?variant=48917566390485",
+    "price": 24.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://breadbeautysupply.com/products/hair-body-oil.js",
+    "variantId": "48917566390485",
+    "image": "img/variant-6283b8feb440575b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://breadbeautysupply.com/collections/summer-scents",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 24.0,
+        "reference": null,
+        "source": "https://breadbeautysupply.com/products/hair-body-oil.js"
+      }
+    ]
+  },
+  {
+    "store": "Bread Beauty Supply",
+    "name": "slick-hold gel",
+    "variant": "BREAD68",
+    "url": "https://breadbeautysupply.com/products/slick-hold-gel?variant=53591103340757",
+    "price": 16.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://breadbeautysupply.com/products/slick-hold-gel.js",
+    "variantId": "53591103340757",
+    "image": "img/variant-3373451fad46bc46.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://breadbeautysupply.com/collections/summer-scents",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 16.0,
+        "reference": null,
+        "source": "https://breadbeautysupply.com/products/slick-hold-gel.js"
+      }
+    ]
+  },
+  {
+    "store": "Bread Beauty Supply",
+    "name": "hair-wash",
+    "variant": "100ml",
+    "url": "https://breadbeautysupply.com/products/hair-wash?variant=48917589754069",
+    "price": 12.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://breadbeautysupply.com/products/hair-wash.js",
+    "variantId": "48917589754069",
+    "image": "img/variant-e1f12463c0b0dd3f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://breadbeautysupply.com/collections/summer-scents",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 12.0,
+        "reference": null,
+        "source": "https://breadbeautysupply.com/products/hair-wash.js"
+      }
+    ]
+  },
+  {
+    "store": "Glorious",
+    "name": "Model O Eternal Wired Mouse",
+    "variant": "Wired / Black",
+    "url": "https://gloriousgaming.com/products/model-o-eternal?variant=45130446241967",
+    "price": 27.99,
+    "reference": 39.99,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://gloriousgaming.com/products/model-o-eternal.js",
+    "variantId": "45130446241967",
+    "image": "img/variant-102ff8dd1b8030a6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://gloriousgaming.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 27.99,
+        "reference": 39.99,
+        "source": "https://gloriousgaming.com/products/model-o-eternal.js"
+      }
+    ]
+  },
+  {
+    "store": "Glorious",
+    "name": "GMBK 75% Keyboard",
+    "variant": "Black / English (US)",
+    "url": "https://gloriousgaming.com/products/gmbk-75-keyboard?variant=45782024781999",
+    "price": 44.99,
+    "reference": 59.99,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://gloriousgaming.com/products/gmbk-75-keyboard.js",
+    "variantId": "45782024781999",
+    "image": "img/variant-b49fe9adfffbb3b7.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://gloriousgaming.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 44.99,
+        "reference": 59.99,
+        "source": "https://gloriousgaming.com/products/gmbk-75-keyboard.js"
+      }
+    ]
+  },
+  {
+    "store": "Glorious",
+    "name": "Polychroma V2 RGB Keycaps",
+    "variant": "Translucent / English (US)",
+    "url": "https://gloriousgaming.com/products/polychroma-rgb-keycaps?variant=44247934107823",
+    "price": 29.99,
+    "reference": 49.99,
+    "observed": "2026-11-30T02:58:04+00:00",
+    "source": "https://gloriousgaming.com/products/polychroma-rgb-keycaps.js",
+    "variantId": "44247934107823",
+    "image": "img/variant-97f2bf34cc39670f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://gloriousgaming.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:04+00:00",
+        "price": 29.99,
+        "reference": 49.99,
+        "source": "https://gloriousgaming.com/products/polychroma-rgb-keycaps.js"
+      }
+    ]
+  },
+  {
+    "store": "Roller Rabbit",
+    "name": "Starlight Magic Polo Pajamas",
+    "variant": "BLUE / L",
+    "url": "https://rollerrabbit.com/products/starlight-magic-polo-pajamas?variant=62884427464863",
+    "price": 148.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:49+00:00",
+    "source": "https://rollerrabbit.com/products/starlight-magic-polo-pajamas.js",
+    "variantId": "62884427464863",
+    "image": "img/variant-492f789faf48cb6f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://rollerrabbit.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:49+00:00",
+        "price": 148.0,
+        "reference": null,
+        "source": "https://rollerrabbit.com/products/starlight-magic-polo-pajamas.js"
+      }
+    ]
+  },
+  {
+    "store": "Roller Rabbit",
+    "name": "Jemina Hearts Wyatt Polo Pajamas",
+    "variant": "PINK AND LIME / M",
+    "url": "https://rollerrabbit.com/products/jemina-hearts-wyatt-polo-pajamas?variant=62847023218847",
+    "price": 138.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:49+00:00",
+    "source": "https://rollerrabbit.com/products/jemina-hearts-wyatt-polo-pajamas.js",
+    "variantId": "62847023218847",
+    "image": "img/variant-47a570a51327aea5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://rollerrabbit.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:49+00:00",
+        "price": 138.0,
+        "reference": null,
+        "source": "https://rollerrabbit.com/products/jemina-hearts-wyatt-polo-pajamas.js"
+      }
+    ]
+  },
+  {
+    "store": "Roller Rabbit",
+    "name": "Deck The Halls Long Sleeve Polo Pajamas",
+    "variant": "GREEN / XL",
+    "url": "https://rollerrabbit.com/products/deck-the-halls-long-sleeve-polo-pajamas?variant=62847018533023",
+    "price": 158.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:49+00:00",
+    "source": "https://rollerrabbit.com/products/deck-the-halls-long-sleeve-polo-pajamas.js",
+    "variantId": "62847018533023",
+    "image": "img/variant-7c6f528c70d477d5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://rollerrabbit.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:49+00:00",
+        "price": 158.0,
+        "reference": null,
+        "source": "https://rollerrabbit.com/products/deck-the-halls-long-sleeve-polo-pajamas.js"
+      }
+    ]
+  },
+  {
+    "store": "MagicLinen",
+    "name": "Natural linen sheet set (4 pcs)",
+    "variant": "Twin / Standard pocket / Standard",
+    "url": "https://magiclinen.com/products/natural-linen-sheet-set?variant=42852866785539",
+    "price": 314.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://magiclinen.com/products/natural-linen-sheet-set.js",
+    "variantId": "42852866785539",
+    "image": "img/variant-728e97afdfe102b4.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://magiclinen.com/collections/our-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 314.0,
+        "reference": null,
+        "source": "https://magiclinen.com/products/natural-linen-sheet-set.js"
+      }
+    ]
+  },
+  {
+    "store": "MagicLinen",
+    "name": "Men's linen pants PALERMO in Natural melange",
+    "variant": "M",
+    "url": "https://magiclinen.com/products/mens-linen-pants-palermo-in-natural-melange?variant=43586615279875",
+    "price": 106.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://magiclinen.com/products/mens-linen-pants-palermo-in-natural-melange.js",
+    "variantId": "43586615279875",
+    "image": "img/variant-17c46350b7fad50c.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://magiclinen.com/collections/our-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 106.0,
+        "reference": null,
+        "source": "https://magiclinen.com/products/mens-linen-pants-palermo-in-natural-melange.js"
+      }
+    ]
+  },
+  {
+    "store": "MagicLinen",
+    "name": "Royal TOSCANA linen dress in White",
+    "variant": "M",
+    "url": "https://magiclinen.com/products/royal-toscana-linen-dress?variant=42852885922051",
+    "price": 109.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://magiclinen.com/products/royal-toscana-linen-dress.js",
+    "variantId": "42852885922051",
+    "image": "img/variant-34c63e48572a7e0f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://magiclinen.com/collections/our-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 109.0,
+        "reference": null,
+        "source": "https://magiclinen.com/products/royal-toscana-linen-dress.js"
+      }
+    ]
+  },
+  {
+    "store": "Fulton & Roark",
+    "name": "Calle Ocho Extrait de Parfum",
+    "variant": "EDPCO50",
+    "url": "https://fultonandroark.com/products/calle-ocho-extrait-de-parfum?variant=40827146109011",
+    "price": 225.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://fultonandroark.com/products/calle-ocho-extrait-de-parfum.js",
+    "variantId": "40827146109011",
+    "image": "img/variant-ca239201817f685d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://fultonandroark.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 225.0,
+        "reference": null,
+        "source": "https://fultonandroark.com/products/calle-ocho-extrait-de-parfum.js"
+      }
+    ]
+  },
+  {
+    "store": "Fulton & Roark",
+    "name": "Hwy 190 Extrait de Parfum",
+    "variant": "EDPHY50",
+    "url": "https://fultonandroark.com/products/hwy-190-extrait-de-parfum?variant=40827146338387",
+    "price": 225.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://fultonandroark.com/products/hwy-190-extrait-de-parfum.js",
+    "variantId": "40827146338387",
+    "image": "img/variant-3f4b937a4a74895f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://fultonandroark.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 225.0,
+        "reference": null,
+        "source": "https://fultonandroark.com/products/hwy-190-extrait-de-parfum.js"
+      }
+    ]
+  },
+  {
+    "store": "Fulton & Roark",
+    "name": "Cloudland Extrait de Parfum",
+    "variant": "EDPCD50",
+    "url": "https://fultonandroark.com/products/cloudland-extrait-de-parfum?variant=40827146141779",
+    "price": 225.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://fultonandroark.com/products/cloudland-extrait-de-parfum.js",
+    "variantId": "40827146141779",
+    "image": "img/variant-599479de9cd4ee8f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://fultonandroark.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 225.0,
+        "reference": null,
+        "source": "https://fultonandroark.com/products/cloudland-extrait-de-parfum.js"
+      }
+    ]
+  },
+  {
+    "store": "Hero Cosmetics",
+    "name": "Mighty Patch\u2122 Original patch",
+    "variant": "36 Count",
+    "url": "https://www.herocosmetics.us/products/mighty-patch-original?variant=11723218878506",
+    "price": 12.99,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://www.herocosmetics.us/products/mighty-patch-original.js",
+    "variantId": "11723218878506",
+    "image": "img/variant-888560d8f67184a5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.herocosmetics.us/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 12.99,
+        "reference": null,
+        "source": "https://www.herocosmetics.us/products/mighty-patch-original.js"
+      }
+    ]
+  },
+  {
+    "store": "Hero Cosmetics",
+    "name": "Mighty Patch\u2122 for Early-Stage Blemishes",
+    "variant": "MP017",
+    "url": "https://www.herocosmetics.us/products/mighty-patch-for-early-stage-blemishes?variant=40463561981994",
+    "price": 10.99,
+    "reference": 12.99,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://www.herocosmetics.us/products/mighty-patch-for-early-stage-blemishes.js",
+    "variantId": "40463561981994",
+    "image": "img/variant-3b2ea18ad863efc1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.herocosmetics.us/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 10.99,
+        "reference": 12.99,
+        "source": "https://www.herocosmetics.us/products/mighty-patch-for-early-stage-blemishes.js"
+      }
+    ]
+  },
+  {
+    "store": "Hero Cosmetics",
+    "name": "Superlight Sunscreen SPF 30",
+    "variant": "50 ml",
+    "url": "https://www.herocosmetics.us/products/superlight-sunscreen-spf-30?variant=39999009652778",
+    "price": 19.99,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://www.herocosmetics.us/products/superlight-sunscreen-spf-30.js",
+    "variantId": "39999009652778",
+    "image": "img/variant-9ae57c2fdeb96768.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.herocosmetics.us/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 19.99,
+        "reference": null,
+        "source": "https://www.herocosmetics.us/products/superlight-sunscreen-spf-30.js"
+      }
+    ]
+  },
+  {
+    "store": "Tea Collection",
+    "name": "Wrap Neck Baby Romper",
+    "variant": "Hollyhock Garden / 0-3M",
+    "url": "https://www.teacollection.com/products/wrap-neck-baby-romper-hollyhock-garden-26w32501?variant=45241939394669",
+    "price": 45.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:49+00:00",
+    "source": "https://www.teacollection.com/products/wrap-neck-baby-romper-hollyhock-garden-26w32501.js",
+    "variantId": "45241939394669",
+    "image": "img/variant-4b254d993315812f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.teacollection.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:49+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.teacollection.com/products/wrap-neck-baby-romper-hollyhock-garden-26w32501.js"
+      }
+    ]
+  },
+  {
+    "store": "Tea Collection",
+    "name": "Ruffle Shoulder Baby Romper",
+    "variant": "Tea Party Floral / 9-12M",
+    "url": "https://www.teacollection.com/products/ruffle-shoulder-baby-romper-tea-party-floral-26w32500?variant=45241937330285",
+    "price": 45.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.teacollection.com/products/ruffle-shoulder-baby-romper-tea-party-floral-26w32500.js",
+    "variantId": "45241937330285",
+    "image": "img/variant-1e8288eabb2da90b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.teacollection.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.teacollection.com/products/ruffle-shoulder-baby-romper-tea-party-floral-26w32500.js"
+      }
+    ]
+  },
+  {
+    "store": "Tea Collection",
+    "name": "Long Sleeve Pocket Baby Romper",
+    "variant": "Moose Crossing / 9-12M",
+    "url": "https://www.teacollection.com/products/long-sleeve-pocket-baby-romper-moose-crossing-26w42500?variant=45241944080493",
+    "price": 45.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.teacollection.com/products/long-sleeve-pocket-baby-romper-moose-crossing-26w42500.js",
+    "variantId": "45241944080493",
+    "image": "img/variant-2391a95102b12465.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.teacollection.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.teacollection.com/products/long-sleeve-pocket-baby-romper-moose-crossing-26w42500.js"
+      }
+    ]
+  },
+  {
+    "store": "Wigwam",
+    "name": "At Work Crew 3-Pack Midweight Socks",
+    "variant": "Black / Medium",
+    "url": "https://www.wigwam.com/products/at-work-crew-3-pack-s1221?variant=46486653042819",
+    "price": 22.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.wigwam.com/products/at-work-crew-3-pack-s1221.js",
+    "variantId": "46486653042819",
+    "image": "img/variant-63625545b6ba1af9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.wigwam.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 22.0,
+        "reference": null,
+        "source": "https://www.wigwam.com/products/at-work-crew-3-pack-s1221.js"
+      }
+    ]
+  },
+  {
+    "store": "Wigwam",
+    "name": "40 Below II Wool Heavyweight Boot Outdoor Sock",
+    "variant": "Black / Medium",
+    "url": "https://www.wigwam.com/products/40-below-ii-f2034?variant=45261006307459",
+    "price": 21.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.wigwam.com/products/40-below-ii-f2034.js",
+    "variantId": "45261006307459",
+    "image": "img/variant-dfa36783eb509eee.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.wigwam.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 21.0,
+        "reference": null,
+        "source": "https://www.wigwam.com/products/40-below-ii-f2034.js"
+      }
+    ]
+  },
+  {
+    "store": "Wigwam",
+    "name": "Merino Comfort Hiker Midweight Crew Sock",
+    "variant": "Charcoal II / Medium",
+    "url": "https://www.wigwam.com/products/merino-comfort-hiker-f2322?variant=45261014401155",
+    "price": 20.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.wigwam.com/products/merino-comfort-hiker-f2322.js",
+    "variantId": "45261014401155",
+    "image": "img/variant-5d860b5b1a6809a3.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.wigwam.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://www.wigwam.com/products/merino-comfort-hiker-f2322.js"
+      }
+    ]
+  },
+  {
+    "store": "Beckett Simonon",
+    "name": "Nolan Brogue Boots - Men's",
+    "variant": "Black / 7",
+    "url": "https://www.beckettsimonon.com/products/nolan-brogue-boots?variant=29574780387407",
+    "price": 279.0,
+    "reference": 420.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.beckettsimonon.com/products/nolan-brogue-boots.js",
+    "variantId": "29574780387407",
+    "image": "img/variant-f1b5546b079ea538.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.beckettsimonon.com/collections/best-seller-lace-up-boots-lp",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 279.0,
+        "reference": 420.0,
+        "source": "https://www.beckettsimonon.com/products/nolan-brogue-boots.js"
+      }
+    ]
+  },
+  {
+    "store": "Beckett Simonon",
+    "name": "Dowler Boots - Men's",
+    "variant": "Black / 7",
+    "url": "https://www.beckettsimonon.com/products/dowler-boots?variant=29574281855055",
+    "price": 279.0,
+    "reference": 420.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.beckettsimonon.com/products/dowler-boots.js",
+    "variantId": "29574281855055",
+    "image": "img/variant-2ec2c0db8e5c0444.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.beckettsimonon.com/collections/best-seller-lace-up-boots-lp",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 279.0,
+        "reference": 420.0,
+        "source": "https://www.beckettsimonon.com/products/dowler-boots.js"
+      }
+    ]
+  },
+  {
+    "store": "Beckett Simonon",
+    "name": "Elliot Balmoral Boots - Men's",
+    "variant": "Black / 7",
+    "url": "https://www.beckettsimonon.com/products/elliot-balmoral-boots?variant=29574546980943",
+    "price": 279.0,
+    "reference": 420.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.beckettsimonon.com/products/elliot-balmoral-boots.js",
+    "variantId": "29574546980943",
+    "image": "img/variant-68b603627d7acb24.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.beckettsimonon.com/collections/best-seller-lace-up-boots-lp",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 279.0,
+        "reference": 420.0,
+        "source": "https://www.beckettsimonon.com/products/elliot-balmoral-boots.js"
+      }
+    ]
+  },
+  {
+    "store": "Raaka Chocolate",
+    "name": "Mini Doses Box of 30",
+    "variant": "Pure Cacao & Dates & Vanilla",
+    "url": "https://raakachocolate.com/products/doses?variant=44188868542551",
+    "price": 30.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://raakachocolate.com/products/doses.js",
+    "variantId": "44188868542551",
+    "image": "img/variant-00c137ec632b0fb2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://raakachocolate.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 30.0,
+        "reference": null,
+        "source": "https://raakachocolate.com/products/doses.js"
+      }
+    ]
+  },
+  {
+    "store": "Raaka Chocolate",
+    "name": "Waffle Crunch Minis Bag of 40",
+    "variant": "WCMD-40CT",
+    "url": "https://raakachocolate.com/products/waffle-crunch-minis-bag?variant=39917322174551",
+    "price": 40.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://raakachocolate.com/products/waffle-crunch-minis-bag.js",
+    "variantId": "39917322174551",
+    "image": "img/variant-4fea93120656b1c2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://raakachocolate.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 40.0,
+        "reference": null,
+        "source": "https://raakachocolate.com/products/waffle-crunch-minis-bag.js"
+      }
+    ]
+  },
+  {
+    "store": "Raaka Chocolate",
+    "name": "Pure Cacao & Dates & Vanilla",
+    "variant": "One Bar",
+    "url": "https://raakachocolate.com/products/pure-cacao-dates-vanilla?variant=43902533173335",
+    "price": 8.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://raakachocolate.com/products/pure-cacao-dates-vanilla.js",
+    "variantId": "43902533173335",
+    "image": "img/variant-23977637d1a17015.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://raakachocolate.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 8.0,
+        "reference": null,
+        "source": "https://raakachocolate.com/products/pure-cacao-dates-vanilla.js"
+      }
+    ]
+  },
+  {
+    "store": "Tom Bihn",
+    "name": "Synik 30",
+    "variant": "Bordeaux 420 Spectron/Northwest Sky 200 Halcyon",
+    "url": "https://tombihn.com/products/synik-30?variant=46397976936637",
+    "price": 355.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:01+00:00",
+    "source": "https://tombihn.com/products/synik-30.js",
+    "variantId": "46397976936637",
+    "image": "img/variant-8fb16e3079813879.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tombihn.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:01+00:00",
+        "price": 355.0,
+        "reference": null,
+        "source": "https://tombihn.com/products/synik-30.js"
+      }
+    ]
+  },
+  {
+    "store": "Tom Bihn",
+    "name": "Synik 26",
+    "variant": "Bordeaux 420 Spectron/Persimmon 210 Cerylon",
+    "url": "https://tombihn.com/products/synik-26?variant=46515035766973",
+    "price": 350.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:01+00:00",
+    "source": "https://tombihn.com/products/synik-26.js",
+    "variantId": "46515035766973",
+    "image": "img/variant-c55faef7fc534d57.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tombihn.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:01+00:00",
+        "price": 350.0,
+        "reference": null,
+        "source": "https://tombihn.com/products/synik-26.js"
+      }
+    ]
+  },
+  {
+    "store": "Tom Bihn",
+    "name": "Synapse 25",
+    "variant": "Sapphire 420 Spectron/Cantaloupe 200 Halcyon",
+    "url": "https://tombihn.com/products/synapse-25?variant=48352661536957",
+    "price": 265.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://tombihn.com/products/synapse-25.js",
+    "variantId": "48352661536957",
+    "image": "img/variant-9526d6932838cb81.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tombihn.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 265.0,
+        "reference": null,
+        "source": "https://tombihn.com/products/synapse-25.js"
+      }
+    ]
+  },
+  {
+    "store": "Nicks Handmade Boots",
+    "name": "BuilderPro\u00ae HD - Quick Ship!",
+    "variant": "BPHD",
+    "url": "https://nicksboots.com/products/builderpro-hd?variant=44226978545804",
+    "price": 684.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://nicksboots.com/products/builderpro-hd.js",
+    "variantId": "44226978545804",
+    "image": "img/variant-77b202bc039afbbe.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://nicksboots.com/collections/best-sellers-1",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 684.0,
+        "reference": null,
+        "source": "https://nicksboots.com/products/builderpro-hd.js"
+      }
+    ]
+  },
+  {
+    "store": "Nicks Handmade Boots",
+    "name": "Moc Toe Wedge- Quick Ship!",
+    "variant": "MOCTWEDGE",
+    "url": "https://nicksboots.com/products/moc-toe-wedge-work-boot?variant=44223638372492",
+    "price": 644.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://nicksboots.com/products/moc-toe-wedge-work-boot.js",
+    "variantId": "44223638372492",
+    "image": "img/variant-3f7b8ce6e2ce6d8c.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://nicksboots.com/collections/best-sellers-1",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 644.0,
+        "reference": null,
+        "source": "https://nicksboots.com/products/moc-toe-wedge-work-boot.js"
+      }
+    ]
+  },
+  {
+    "store": "Nicks Handmade Boots",
+    "name": "Falcon",
+    "variant": "FALHNW",
+    "url": "https://nicksboots.com/products/falcon-boot?variant=44226432270476",
+    "price": 634.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://nicksboots.com/products/falcon-boot.js",
+    "variantId": "44226432270476",
+    "image": "img/variant-7556e326d3964c69.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://nicksboots.com/collections/best-sellers-1",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 634.0,
+        "reference": null,
+        "source": "https://nicksboots.com/products/falcon-boot.js"
+      }
+    ]
+  },
+  {
+    "store": "Hudson Jeans",
+    "name": "Walker Kick Flare",
+    "variant": "RETREAT / 28",
+    "url": "https://www.hudsonjeans.com/products/walker-kick-flare-retreat?variant=42570876780646",
+    "price": 99.0,
+    "reference": 245.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.hudsonjeans.com/products/walker-kick-flare-retreat.js",
+    "variantId": "42570876780646",
+    "image": "img/variant-eb8907b8d7e43529.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.hudsonjeans.com/collections/mens-best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 99.0,
+        "reference": 245.0,
+        "source": "https://www.hudsonjeans.com/products/walker-kick-flare-retreat.js"
+      }
+    ]
+  },
+  {
+    "store": "Hudson Jeans",
+    "name": "Leo Cut-Off Tee",
+    "variant": "DUSK BLACK / M",
+    "url": "https://www.hudsonjeans.com/products/leo-cut-off-tee-dusk-black?variant=45573922586726",
+    "price": 98.0,
+    "reference": 98.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.hudsonjeans.com/products/leo-cut-off-tee-dusk-black.js",
+    "variantId": "45573922586726",
+    "image": "img/variant-38fecea0bc4cab86.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.hudsonjeans.com/collections/mens-best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 98.0,
+        "reference": 98.0,
+        "source": "https://www.hudsonjeans.com/products/leo-cut-off-tee-dusk-black.js"
+      }
+    ]
+  },
+  {
+    "store": "Hudson Jeans",
+    "name": "Walker Trouser",
+    "variant": "CAMDEN / 28",
+    "url": "https://www.hudsonjeans.com/products/walker-trouser-camden?variant=45573904826470",
+    "price": 99.0,
+    "reference": 245.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.hudsonjeans.com/products/walker-trouser-camden.js",
+    "variantId": "45573904826470",
+    "image": "img/variant-f50c6d11d0157b80.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.hudsonjeans.com/collections/mens-best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 99.0,
+        "reference": 245.0,
+        "source": "https://www.hudsonjeans.com/products/walker-trouser-camden.js"
+      }
+    ]
+  },
+  {
+    "store": "Nisolo",
+    "name": "Smooth Leather Care Kit",
+    "variant": "AA-0001-DFL-001",
+    "url": "https://nisolo.com/products/leather-care-kit-smooth?variant=32689402970192",
+    "price": 35.0,
+    "reference": 35.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://nisolo.com/products/leather-care-kit-smooth.js",
+    "variantId": "32689402970192",
+    "image": "img/variant-d9444ebaf1a5c00e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://nisolo.com/collections/mens-and-womens-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 35.0,
+        "reference": 35.0,
+        "source": "https://nisolo.com/products/leather-care-kit-smooth.js"
+      }
+    ]
+  },
+  {
+    "store": "Nisolo",
+    "name": "Go-To Lug Chelsea Boot 2.0 Black",
+    "variant": "5",
+    "url": "https://nisolo.com/products/go-to-lug-chelsea-boot-2-0-black?variant=44565143879861",
+    "price": 248.0,
+    "reference": 248.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://nisolo.com/products/go-to-lug-chelsea-boot-2-0-black.js",
+    "variantId": "44565143879861",
+    "image": "img/variant-f72de0bb29aad83b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://nisolo.com/collections/mens-and-womens-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 248.0,
+        "reference": 248.0,
+        "source": "https://nisolo.com/products/go-to-lug-chelsea-boot-2-0-black.js"
+      }
+    ]
+  },
+  {
+    "store": "Nisolo",
+    "name": "Men's Huarache Sandal 2.0 Brown",
+    "variant": "9",
+    "url": "https://nisolo.com/products/mens-huarache-sandal-2-0-brown?variant=52181703426229",
+    "price": 150.0,
+    "reference": 150.0,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://nisolo.com/products/mens-huarache-sandal-2-0-brown.js",
+    "variantId": "52181703426229",
+    "image": "img/variant-d0af369a13371742.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://nisolo.com/collections/mens-and-womens-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 150.0,
+        "reference": 150.0,
+        "source": "https://nisolo.com/products/mens-huarache-sandal-2-0-brown.js"
+      }
+    ]
+  },
+  {
+    "store": "Momofuku Goods",
+    "name": "Chili Crunch",
+    "variant": "MMFK-CCK-016-MCF",
+    "url": "https://shop.momofuku.com/products/chili-crunch?variant=39745806368944",
+    "price": 13.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://shop.momofuku.com/products/chili-crunch.js",
+    "variantId": "39745806368944",
+    "image": "img/variant-a76b33ef0e4c5c98.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://shop.momofuku.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 13.0,
+        "reference": null,
+        "source": "https://shop.momofuku.com/products/chili-crunch.js"
+      }
+    ]
+  },
+  {
+    "store": "Momofuku Goods",
+    "name": "Black Truffle Chili Crunch",
+    "variant": "MMFK-CCK-015-MCF",
+    "url": "https://shop.momofuku.com/products/black-truffle-chili-crunch?variant=40938293100720",
+    "price": 15.0,
+    "reference": 20.0,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://shop.momofuku.com/products/black-truffle-chili-crunch.js",
+    "variantId": "40938293100720",
+    "image": "img/variant-560d612b3a560261.webp",
+    "currency": "USD",
+    "selection": "Retailer popularity tag",
+    "selectionSource": "https://shop.momofuku.com/collections/all",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 15.0,
+        "reference": 20.0,
+        "source": "https://shop.momofuku.com/products/black-truffle-chili-crunch.js"
+      }
+    ]
+  },
+  {
+    "store": "Momofuku Goods",
+    "name": "Chili Crunch Sauce",
+    "variant": "MMFK-SAU-002-MCF",
+    "url": "https://shop.momofuku.com/products/chili-crunch-sauce?variant=45447397671088",
+    "price": 10.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://shop.momofuku.com/products/chili-crunch-sauce.js",
+    "variantId": "45447397671088",
+    "image": "img/variant-982024ff9f3030a2.webp",
+    "currency": "USD",
+    "selection": "Retailer popularity tag",
+    "selectionSource": "https://shop.momofuku.com/collections/all",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 10.0,
+        "reference": null,
+        "source": "https://shop.momofuku.com/products/chili-crunch-sauce.js"
+      }
+    ]
+  },
+  {
+    "store": "Eva NYC",
+    "name": "Best Sellers Bundle",
+    "variant": "EV45.22039",
+    "url": "https://eva-nyc.com/products/best-sellers-bundle?variant=41926861455427",
+    "price": 43.0,
+    "reference": 48.0,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://eva-nyc.com/products/best-sellers-bundle.js",
+    "variantId": "41926861455427",
+    "image": "img/variant-f4365e026be1fecd.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://eva-nyc.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 43.0,
+        "reference": 48.0,
+        "source": "https://eva-nyc.com/products/best-sellers-bundle.js"
+      }
+    ]
+  },
+  {
+    "store": "Eva NYC",
+    "name": "Therapy Session Argan Oil & Vegan Protein Deep Conditioning Hair Mask",
+    "variant": "EV50.20996",
+    "url": "https://eva-nyc.com/products/therapy-session-deep-conditioning-hair-mask?variant=41926667272259",
+    "price": 18.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://eva-nyc.com/products/therapy-session-deep-conditioning-hair-mask.js",
+    "variantId": "41926667272259",
+    "image": "img/variant-a99784140e3acb21.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://eva-nyc.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 18.0,
+        "reference": null,
+        "source": "https://eva-nyc.com/products/therapy-session-deep-conditioning-hair-mask.js"
+      }
+    ]
+  },
+  {
+    "store": "Eva NYC",
+    "name": "Mini Travel Size Hair Mask Trio",
+    "variant": "EV41.22648",
+    "url": "https://eva-nyc.com/products/hair-mask-trio?variant=43240769945667",
+    "price": 19.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://eva-nyc.com/products/hair-mask-trio.js",
+    "variantId": "43240769945667",
+    "image": "img/variant-58187675c838094f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://eva-nyc.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 19.0,
+        "reference": null,
+        "source": "https://eva-nyc.com/products/hair-mask-trio.js"
+      }
+    ]
+  },
+  {
+    "store": "BOTE",
+    "name": "Hangout Sling Chair",
+    "variant": "2-Pack",
+    "url": "https://boteboard.com/products/inflatable-hangout-sling-chair-classic?variant=50600391835787",
+    "price": 349.0,
+    "reference": 498.0,
+    "observed": "2026-11-30T02:58:04+00:00",
+    "source": "https://boteboard.com/products/inflatable-hangout-sling-chair-classic.js",
+    "variantId": "50600391835787",
+    "image": "img/variant-eed00216a2d4dac8.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://boteboard.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:04+00:00",
+        "price": 349.0,
+        "reference": 498.0,
+        "source": "https://boteboard.com/products/inflatable-hangout-sling-chair-classic.js"
+      }
+    ]
+  },
+  {
+    "store": "BOTE",
+    "name": "WULF Aero",
+    "variant": "10'4\" / Native Glacier",
+    "url": "https://boteboard.com/products/wulf-aero-inflatable-paddle-board?variant=45541655806091",
+    "price": 399.0,
+    "reference": 579.0,
+    "observed": "2026-11-30T02:58:04+00:00",
+    "source": "https://boteboard.com/products/wulf-aero-inflatable-paddle-board.js",
+    "variantId": "45541655806091",
+    "image": "img/variant-a6ec39b43c0669a6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://boteboard.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:04+00:00",
+        "price": 399.0,
+        "reference": 579.0,
+        "source": "https://boteboard.com/products/wulf-aero-inflatable-paddle-board.js"
+      }
+    ]
+  },
+  {
+    "store": "BOTE",
+    "name": "Hangout Chair",
+    "variant": "2-Pack",
+    "url": "https://boteboard.com/products/inflatable-hangout-chair-classic?variant=50600387149963",
+    "price": 549.0,
+    "reference": 798.0,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://boteboard.com/products/inflatable-hangout-chair-classic.js",
+    "variantId": "50600387149963",
+    "image": "img/variant-43d3afcaf6ab0b9b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://boteboard.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 549.0,
+        "reference": 798.0,
+        "source": "https://boteboard.com/products/inflatable-hangout-chair-classic.js"
+      }
+    ]
+  },
+  {
+    "store": "Freshly Picked",
+    "name": "Aspen Classic Stroller Clips",
+    "variant": "BASCASPENN-OS",
+    "url": "https://freshlypicked.com/products/aspen-classic-stroller-clip?variant=39563071094833",
+    "price": 5.0,
+    "reference": 29.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://freshlypicked.com/products/aspen-classic-stroller-clip.js",
+    "variantId": "39563071094833",
+    "image": "img/variant-8f730c2cbadc6749.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://freshlypicked.com/collections/2025-bestsellers-accessories",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 5.0,
+        "reference": 29.0,
+        "source": "https://freshlypicked.com/products/aspen-classic-stroller-clip.js"
+      }
+    ]
+  },
+  {
+    "store": "Freshly Picked",
+    "name": "Sage Classic Stroller Clips",
+    "variant": "BASCSGREEN-OS",
+    "url": "https://freshlypicked.com/products/sage-classic-stroller-clip?variant=39563067981873",
+    "price": 5.0,
+    "reference": 29.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://freshlypicked.com/products/sage-classic-stroller-clip.js",
+    "variantId": "39563067981873",
+    "image": "img/variant-7d4bdc5202729b1b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://freshlypicked.com/collections/2025-bestsellers-accessories",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 5.0,
+        "reference": 29.0,
+        "source": "https://freshlypicked.com/products/sage-classic-stroller-clip.js"
+      }
+    ]
+  },
+  {
+    "store": "Freshly Picked",
+    "name": "Leopard Changing Pad",
+    "variant": "BACMLEOPRD-OS",
+    "url": "https://freshlypicked.com/products/leopard-changing-pad?variant=32521996828721",
+    "price": 5.0,
+    "reference": 25.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://freshlypicked.com/products/leopard-changing-pad.js",
+    "variantId": "32521996828721",
+    "image": "img/variant-498350d1cb4f0e75.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://freshlypicked.com/collections/2025-bestsellers-accessories",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 5.0,
+        "reference": 25.0,
+        "source": "https://freshlypicked.com/products/leopard-changing-pad.js"
+      }
+    ]
+  },
+  {
+    "store": "Toadfish",
+    "name": "Smartgrip 4-in-1 Can Cooler",
+    "variant": "Teal / No",
+    "url": "https://toadfish.com/products/smartgrip-4-in-1-can-cooler-speaker?variant=46506613866632",
+    "price": 28.0,
+    "reference": 30.0,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://toadfish.com/products/smartgrip-4-in-1-can-cooler-speaker.js",
+    "variantId": "46506613866632",
+    "image": "img/variant-a49a1879c69a0656.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://toadfish.com/collections/best-sellers-homepage",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 28.0,
+        "reference": 30.0,
+        "source": "https://toadfish.com/products/smartgrip-4-in-1-can-cooler-speaker.js"
+      }
+    ]
+  },
+  {
+    "store": "Toadfish",
+    "name": "Smartgrip Tumbler 32oz",
+    "variant": "Teal / No",
+    "url": "https://toadfish.com/products/smartgrip-tumbler-32oz-speaker?variant=46525603414152",
+    "price": 48.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://toadfish.com/products/smartgrip-tumbler-32oz-speaker.js",
+    "variantId": "46525603414152",
+    "image": "img/variant-140f511c6b7d95b1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://toadfish.com/collections/best-sellers-homepage",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 48.0,
+        "reference": null,
+        "source": "https://toadfish.com/products/smartgrip-tumbler-32oz-speaker.js"
+      }
+    ]
+  },
+  {
+    "store": "Toadfish",
+    "name": "Smartgrip Tumbler 24oz",
+    "variant": "White / No",
+    "url": "https://toadfish.com/products/smartgrip-tumbler-24oz-speaker?variant=46525717348488",
+    "price": 45.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:04+00:00",
+    "source": "https://toadfish.com/products/smartgrip-tumbler-24oz-speaker.js",
+    "variantId": "46525717348488",
+    "image": "img/variant-ab0a335200a04246.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://toadfish.com/collections/best-sellers-homepage",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:04+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://toadfish.com/products/smartgrip-tumbler-24oz-speaker.js"
+      }
+    ]
+  },
+  {
+    "store": "Klymit",
+    "name": "Insulated Static V Peak\u2122 Sleeping Pads",
+    "variant": "Regular / Red Rock",
+    "url": "https://klymit.com/products/insulated-static-v-peak-sleeping-pads?variant=52704800604528",
+    "price": 99.95,
+    "reference": 99.95,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://klymit.com/products/insulated-static-v-peak-sleeping-pads.js",
+    "variantId": "52704800604528",
+    "image": "img/variant-980afef72bbc2daa.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://klymit.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 99.95,
+        "reference": 99.95,
+        "source": "https://klymit.com/products/insulated-static-v-peak-sleeping-pads.js"
+      }
+    ]
+  },
+  {
+    "store": "Klymit",
+    "name": "Static V Base\u2122 Sleeping Pad",
+    "variant": "Ocean Depths",
+    "url": "https://klymit.com/products/static-v-base-sleeping-pad?variant=52707347497328",
+    "price": 49.95,
+    "reference": 49.95,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://klymit.com/products/static-v-base-sleeping-pad.js",
+    "variantId": "52707347497328",
+    "image": "img/variant-0d90b0bafe9809d2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://klymit.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 49.95,
+        "reference": 49.95,
+        "source": "https://klymit.com/products/static-v-base-sleeping-pad.js"
+      }
+    ]
+  },
+  {
+    "store": "Klymit",
+    "name": "Static V Summit\u2122 Sleeping Pads",
+    "variant": "Regular / Chartreuse",
+    "url": "https://klymit.com/products/static-v-summit-sleeping-pads?variant=52704806568304",
+    "price": 79.95,
+    "reference": 79.95,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://klymit.com/products/static-v-summit-sleeping-pads.js",
+    "variantId": "52704806568304",
+    "image": "img/variant-e5a1bd32c097ec6a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://klymit.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 79.95,
+        "reference": 79.95,
+        "source": "https://klymit.com/products/static-v-summit-sleeping-pads.js"
+      }
+    ]
+  },
+  {
+    "store": "Askinosie Chocolate",
+    "name": "Dark Chocolate + Red Raspberry CollaBARation\u2122 Bar",
+    "variant": "Raspberry-Bar",
+    "url": "https://askinosie.com/products/dark-chocolate-red-raspberry-collabaration-bar?variant=39366417285291",
+    "price": 11.5,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://askinosie.com/products/dark-chocolate-red-raspberry-collabaration-bar.js",
+    "variantId": "39366417285291",
+    "image": "img/variant-d7809b1f09615318.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://askinosie.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 11.5,
+        "reference": null,
+        "source": "https://askinosie.com/products/dark-chocolate-red-raspberry-collabaration-bar.js"
+      }
+    ]
+  },
+  {
+    "store": "Askinosie Chocolate",
+    "name": "62% Dark Milk Chocolate + Fleur de Sel Sea Salt Bar",
+    "variant": "Dark-Milk-Bar",
+    "url": "https://askinosie.com/products/62-dark-milk-chocolate-bar-fleur-de-sel-sea-salt-bar?variant=39366365446315",
+    "price": 11.5,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://askinosie.com/products/62-dark-milk-chocolate-bar-fleur-de-sel-sea-salt-bar.js",
+    "variantId": "39366365446315",
+    "image": "img/variant-dec2e4d7b3e28178.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://askinosie.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 11.5,
+        "reference": null,
+        "source": "https://askinosie.com/products/62-dark-milk-chocolate-bar-fleur-de-sel-sea-salt-bar.js"
+      }
+    ]
+  },
+  {
+    "store": "Askinosie Chocolate",
+    "name": "77% Davao, Philippines Dark Chocolate Bar",
+    "variant": "Davao-Bar",
+    "url": "https://askinosie.com/products/77-davao-philippines-dark-chocolate-bar?variant=39844735254699",
+    "price": 11.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://askinosie.com/products/77-davao-philippines-dark-chocolate-bar.js",
+    "variantId": "39844735254699",
+    "image": "img/variant-115b7b1c47f1cce0.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://askinosie.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 11.0,
+        "reference": null,
+        "source": "https://askinosie.com/products/77-davao-philippines-dark-chocolate-bar.js"
+      }
+    ]
+  },
+  {
+    "store": "Sperry",
+    "name": "Authentic Original\u2122 2-Eye Boat Shoe",
+    "variant": "5 / Regular",
+    "url": "https://www.sperry.com/products/authentic-original-2-eye-boat-shoe-royal-brown-13890203?variant=47145468461227",
+    "price": 110.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://www.sperry.com/products/authentic-original-2-eye-boat-shoe-royal-brown-13890203.js",
+    "variantId": "47145468461227",
+    "image": "img/variant-c7ef4444a8533d23.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.sperry.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 110.0,
+        "reference": null,
+        "source": "https://www.sperry.com/products/authentic-original-2-eye-boat-shoe-royal-brown-13890203.js"
+      }
+    ]
+  },
+  {
+    "store": "Sperry",
+    "name": "Billfish\u2122 3-Eye Boat Shoe",
+    "variant": "7 / Extra Wide",
+    "url": "https://www.sperry.com/products/billfish-3-eye-boat-shoe-cognac?variant=45431030939819",
+    "price": 125.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.sperry.com/products/billfish-3-eye-boat-shoe-cognac.js",
+    "variantId": "45431030939819",
+    "image": "img/variant-5f927ea7278ae6c5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.sperry.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 125.0,
+        "reference": null,
+        "source": "https://www.sperry.com/products/billfish-3-eye-boat-shoe-cognac.js"
+      }
+    ]
+  },
+  {
+    "store": "Sperry",
+    "name": "Angelfish 1 Eye Boat Shoe",
+    "variant": "5 / Regular",
+    "url": "https://www.sperry.com/products/angelfish-1-eye-boat-shoe-linen-oat?variant=46212595318955",
+    "price": 100.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.sperry.com/products/angelfish-1-eye-boat-shoe-linen-oat.js",
+    "variantId": "46212595318955",
+    "image": "img/variant-703b810747e6b803.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.sperry.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 100.0,
+        "reference": null,
+        "source": "https://www.sperry.com/products/angelfish-1-eye-boat-shoe-linen-oat.js"
+      }
+    ]
+  },
+  {
+    "store": "Stone and Strand",
+    "name": "Teeny Diamond Stud",
+    "variant": "10K Yellow Gold / Single",
+    "url": "https://www.stoneandstrand.com/products/teeny-diamond-stud?variant=32801840726113",
+    "price": 90.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://www.stoneandstrand.com/products/teeny-diamond-stud.js",
+    "variantId": "32801840726113",
+    "image": "img/variant-82343e6067f6e4ab.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.stoneandstrand.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 90.0,
+        "reference": null,
+        "source": "https://www.stoneandstrand.com/products/teeny-diamond-stud.js"
+      }
+    ]
+  },
+  {
+    "store": "Stone and Strand",
+    "name": "Dainty White Diamond Pave Huggie Earrings",
+    "variant": "10K Yellow Gold / Pair",
+    "url": "https://www.stoneandstrand.com/products/white-diamond-pave-huggie-earrings?variant=32807874035809",
+    "price": 390.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://www.stoneandstrand.com/products/white-diamond-pave-huggie-earrings.js",
+    "variantId": "32807874035809",
+    "image": "img/variant-656cb43fafd61147.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.stoneandstrand.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 390.0,
+        "reference": null,
+        "source": "https://www.stoneandstrand.com/products/white-diamond-pave-huggie-earrings.js"
+      }
+    ]
+  },
+  {
+    "store": "Stone and Strand",
+    "name": "Large Pave Diamond Initial Charm Necklace",
+    "variant": "M / With Chain",
+    "url": "https://www.stoneandstrand.com/products/large-pave-diamond-initial-charm-necklace?variant=32811401445473",
+    "price": 590.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://www.stoneandstrand.com/products/large-pave-diamond-initial-charm-necklace.js",
+    "variantId": "32811401445473",
+    "image": "img/variant-c4d86b33f182160c.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.stoneandstrand.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 590.0,
+        "reference": null,
+        "source": "https://www.stoneandstrand.com/products/large-pave-diamond-initial-charm-necklace.js"
+      }
+    ]
+  },
+  {
+    "store": "KraveBeauty",
+    "name": "Barrier Boosting Duo",
+    "variant": "K270-00-000",
+    "url": "https://kravebeauty.com/products/barrier-boosting-duo?variant=67303825637451",
+    "price": 35.0,
+    "reference": 47.0,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://kravebeauty.com/products/barrier-boosting-duo.js",
+    "variantId": "67303825637451",
+    "image": "img/variant-75a4ca3d2fbd6517.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kravebeauty.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 35.0,
+        "reference": 47.0,
+        "source": "https://kravebeauty.com/products/barrier-boosting-duo.js"
+      }
+    ]
+  },
+  {
+    "store": "KraveBeauty",
+    "name": "Barrier On-The-Go Mini Kit",
+    "variant": "K242-00-0000",
+    "url": "https://kravebeauty.com/products/barrier-on-the-go-kit?variant=42175892160587",
+    "price": 45.0,
+    "reference": 66.0,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://kravebeauty.com/products/barrier-on-the-go-kit.js",
+    "variantId": "42175892160587",
+    "image": "img/variant-2dd3d67d20fb84b1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kravebeauty.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 45.0,
+        "reference": 66.0,
+        "source": "https://kravebeauty.com/products/barrier-on-the-go-kit.js"
+      }
+    ]
+  },
+  {
+    "store": "KraveBeauty",
+    "name": "Duo Beet The Sun SPF 40 PA+++",
+    "variant": "K241-00-0000",
+    "url": "https://kravebeauty.com/products/duo-beet-the-sun-spf-40-sunscreen?variant=42175689654347",
+    "price": 30.0,
+    "reference": 40.0,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://kravebeauty.com/products/duo-beet-the-sun-spf-40-sunscreen.js",
+    "variantId": "42175689654347",
+    "image": "img/variant-0da147a72799a682.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kravebeauty.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 30.0,
+        "reference": 40.0,
+        "source": "https://kravebeauty.com/products/duo-beet-the-sun-spf-40-sunscreen.js"
+      }
+    ]
+  },
+  {
+    "store": "Westman Atelier",
+    "name": "Liquid Super Loaded Tinted Highlight - Peau de Petal",
+    "variant": "1oz/30ml",
+    "url": "https://www.westman-atelier.com/products/liquid-super-loaded-tinted-highlight-peau-de-petal?variant=44130896117942",
+    "price": 58.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://www.westman-atelier.com/products/liquid-super-loaded-tinted-highlight-peau-de-petal.js",
+    "variantId": "44130896117942",
+    "image": "img/variant-902b5a68dda5897e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.westman-atelier.com/collections/august-bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 58.0,
+        "reference": null,
+        "source": "https://www.westman-atelier.com/products/liquid-super-loaded-tinted-highlight-peau-de-petal.js"
+      }
+    ]
+  },
+  {
+    "store": "Westman Atelier",
+    "name": "Skin Activator Serum",
+    "variant": "20mL / Full Size",
+    "url": "https://www.westman-atelier.com/products/skin-activator-serum?variant=42122878550198",
+    "price": 150.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://www.westman-atelier.com/products/skin-activator-serum.js",
+    "variantId": "42122878550198",
+    "image": "img/variant-00afb52abe038be9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.westman-atelier.com/collections/august-bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 150.0,
+        "reference": null,
+        "source": "https://www.westman-atelier.com/products/skin-activator-serum.js"
+      }
+    ]
+  },
+  {
+    "store": "Westman Atelier",
+    "name": "Baby Cheeks Blush Stick - Mimi",
+    "variant": "ORIGINAL",
+    "url": "https://www.westman-atelier.com/products/baby-cheeks-blush-stick-mimi?variant=43394757951670",
+    "price": 48.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.westman-atelier.com/products/baby-cheeks-blush-stick-mimi.js",
+    "variantId": "43394757951670",
+    "image": "img/variant-ea50702135472cc6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.westman-atelier.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 48.0,
+        "reference": null,
+        "source": "https://www.westman-atelier.com/products/baby-cheeks-blush-stick-mimi.js"
+      }
+    ]
+  },
+  {
+    "store": "BenchMade Modern",
+    "name": "Eva Sofa",
+    "variant": "T_0641",
+    "url": "https://benchmademodern.com/products/eva-sofa?variant=45072030138558",
+    "price": 3975.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://benchmademodern.com/products/eva-sofa.js",
+    "variantId": "45072030138558",
+    "image": "img/variant-f70e9db1e6fe4b68.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://benchmademodern.com/collections/best-selling-designs",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 3975.0,
+        "reference": null,
+        "source": "https://benchmademodern.com/products/eva-sofa.js"
+      }
+    ]
+  },
+  {
+    "store": "BenchMade Modern",
+    "name": "Skinny Fat Sofa",
+    "variant": "T_0125",
+    "url": "https://benchmademodern.com/products/skinny-fat-sofa?variant=45080639897790",
+    "price": 4400.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://benchmademodern.com/products/skinny-fat-sofa.js",
+    "variantId": "45080639897790",
+    "image": "img/variant-390aba829c0dbb8d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://benchmademodern.com/collections/best-selling-designs",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 4400.0,
+        "reference": null,
+        "source": "https://benchmademodern.com/products/skinny-fat-sofa.js"
+      }
+    ]
+  },
+  {
+    "store": "BenchMade Modern",
+    "name": "The MCM Sofa Bed",
+    "variant": "T_0265",
+    "url": "https://benchmademodern.com/products/the-mcm-sofa-bed?variant=45074035835070",
+    "price": 4900.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:01+00:00",
+    "source": "https://benchmademodern.com/products/the-mcm-sofa-bed.js",
+    "variantId": "45074035835070",
+    "image": "img/variant-a823cc8a875ab127.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://benchmademodern.com/collections/best-selling-designs",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:01+00:00",
+        "price": 4900.0,
+        "reference": null,
+        "source": "https://benchmademodern.com/products/the-mcm-sofa-bed.js"
+      }
+    ]
+  },
+  {
+    "store": "Ceremonia",
+    "name": "Pre-Shampoo Scalp Remedy Oil",
+    "variant": "2 Fl. Oz. | 60 Ml.",
+    "url": "https://ceremonia.com/products/aceite-de-moska?variant=36084202373284",
+    "price": 38.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://ceremonia.com/products/aceite-de-moska.js",
+    "variantId": "36084202373284",
+    "image": "img/variant-00ad25ee1c3aa464.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ceremonia.com/collections/best-seller-internal-use",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://ceremonia.com/products/aceite-de-moska.js"
+      }
+    ]
+  },
+  {
+    "store": "Ceremonia",
+    "name": "Papaya Scalp Scrub",
+    "variant": "8 Fl. Oz. | 236 mL.",
+    "url": "https://ceremonia.com/products/scalp-scrub?variant=41812465287332",
+    "price": 39.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://ceremonia.com/products/scalp-scrub.js",
+    "variantId": "41812465287332",
+    "image": "img/variant-561d50ca3c4d3bc1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ceremonia.com/collections/best-seller-internal-use",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 39.0,
+        "reference": null,
+        "source": "https://ceremonia.com/products/scalp-scrub.js"
+      }
+    ]
+  },
+  {
+    "store": "Ceremonia",
+    "name": "Guava Repair Mask",
+    "variant": "7.8 fl. oz. | 230 ml.",
+    "url": "https://ceremonia.com/products/mascarilla-de-guava?variant=44865800143012",
+    "price": 39.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://ceremonia.com/products/mascarilla-de-guava.js",
+    "variantId": "44865800143012",
+    "image": "img/variant-285f2b23c3ac869f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ceremonia.com/collections/best-seller-internal-use",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 39.0,
+        "reference": null,
+        "source": "https://ceremonia.com/products/mascarilla-de-guava.js"
+      }
+    ]
+  },
+  {
+    "store": "Soko Glam",
+    "name": "Yuzu Vitamin C Sleep Mask",
+    "variant": "50 ml",
+    "url": "https://sokoglam.com/products/yuzu-vitamin-c-sleep-mask?variant=43914437722181",
+    "price": 29.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://sokoglam.com/products/yuzu-vitamin-c-sleep-mask.js",
+    "variantId": "43914437722181",
+    "image": "img/variant-f7d1f5912a3de599.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sokoglam.com/collections/40-off-saturday-skin-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 29.0,
+        "reference": null,
+        "source": "https://sokoglam.com/products/yuzu-vitamin-c-sleep-mask.js"
+      }
+    ]
+  },
+  {
+    "store": "Soko Glam",
+    "name": "Yuzu Vitamin C Bright Eye Cream",
+    "variant": "SAT222188",
+    "url": "https://sokoglam.com/products/saturday_skin_yuzu-vitamin-c-bright-eye-cream?variant=32051836092485",
+    "price": 32.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://sokoglam.com/products/saturday_skin_yuzu-vitamin-c-bright-eye-cream.js",
+    "variantId": "32051836092485",
+    "image": "img/variant-56d8362ca17c9b4e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sokoglam.com/collections/40-off-saturday-skin-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 32.0,
+        "reference": null,
+        "source": "https://sokoglam.com/products/saturday_skin_yuzu-vitamin-c-bright-eye-cream.js"
+      }
+    ]
+  },
+  {
+    "store": "Soko Glam",
+    "name": "Rise + Shine Gentle Cleanser",
+    "variant": "SAT100924",
+    "url": "https://sokoglam.com/products/saturday-skin-rise-shine-gentle-cleanser?variant=40483704602693",
+    "price": 26.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://sokoglam.com/products/saturday-skin-rise-shine-gentle-cleanser.js",
+    "variantId": "40483704602693",
+    "image": "img/variant-899131d51d1c3bd9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sokoglam.com/collections/40-off-saturday-skin-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 26.0,
+        "reference": null,
+        "source": "https://sokoglam.com/products/saturday-skin-rise-shine-gentle-cleanser.js"
+      }
+    ]
+  },
+  {
+    "store": "Rowing Blazers",
+    "name": "Cotton NY Hot Dog Sweater Navy",
+    "variant": "Navy / M",
+    "url": "https://rowingblazers.com/products/mens-cotton-ny-hot-dog-sweater-navy?variant=43851004411938",
+    "price": 228.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://rowingblazers.com/products/mens-cotton-ny-hot-dog-sweater-navy.js",
+    "variantId": "43851004411938",
+    "image": "img/variant-2e974db40b13dee2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://rowingblazers.com/collections/best-sellers-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 228.0,
+        "reference": null,
+        "source": "https://rowingblazers.com/products/mens-cotton-ny-hot-dog-sweater-navy.js"
+      }
+    ]
+  },
+  {
+    "store": "Rowing Blazers",
+    "name": "Babar Jardinier Cashmere Sweater Green",
+    "variant": "Green / L",
+    "url": "https://rowingblazers.com/products/mens-cashmere-babar-jardinier-sweater-green?variant=44745318006818",
+    "price": 298.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://rowingblazers.com/products/mens-cashmere-babar-jardinier-sweater-green.js",
+    "variantId": "44745318006818",
+    "image": "img/variant-01a7e38de1bf0120.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://rowingblazers.com/collections/best-sellers-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 298.0,
+        "reference": null,
+        "source": "https://rowingblazers.com/products/mens-cashmere-babar-jardinier-sweater-green.js"
+      }
+    ]
+  },
+  {
+    "store": "Rowing Blazers",
+    "name": "Cotton Football Sweater Green",
+    "variant": "Green / M",
+    "url": "https://rowingblazers.com/products/mens-cotton-football-sweater-green?variant=44745331310626",
+    "price": 136.8,
+    "reference": 228.0,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://rowingblazers.com/products/mens-cotton-football-sweater-green.js",
+    "variantId": "44745331310626",
+    "image": "img/variant-b6aa2e71aeca38ed.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://rowingblazers.com/collections/best-sellers-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 136.8,
+        "reference": 228.0,
+        "source": "https://rowingblazers.com/products/mens-cotton-football-sweater-green.js"
+      }
+    ]
+  },
+  {
+    "store": "Kosterina",
+    "name": "Extra Virgin Duo Gift Set, Happy Holidays",
+    "variant": "KOS-724",
+    "url": "https://kosterina.com/products/holiday-extra-virgin-duo-gift-set?variant=51650085486958",
+    "price": 67.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://kosterina.com/products/holiday-extra-virgin-duo-gift-set.js",
+    "variantId": "51650085486958",
+    "image": "img/variant-60cab8cb06cfc26d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kosterina.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 67.0,
+        "reference": null,
+        "source": "https://kosterina.com/products/holiday-extra-virgin-duo-gift-set.js"
+      }
+    ]
+  },
+  {
+    "store": "Kosterina",
+    "name": "Dipping Duo Gift Set, Extra Cheer",
+    "variant": "KOS-767",
+    "url": "https://kosterina.com/products/dipping-duo-gift-set-extra-cheer?variant=67775942263150",
+    "price": 55.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://kosterina.com/products/dipping-duo-gift-set-extra-cheer.js",
+    "variantId": "67775942263150",
+    "image": "img/variant-49e3220870ab25f9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kosterina.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 55.0,
+        "reference": null,
+        "source": "https://kosterina.com/products/dipping-duo-gift-set-extra-cheer.js"
+      }
+    ]
+  },
+  {
+    "store": "Kosterina",
+    "name": "Original EVOO Gifting Set (6 Bottles)",
+    "variant": "KOS-056",
+    "url": "https://kosterina.com/products/original-evoo-gifting-set-6-bottle?variant=40833804009508",
+    "price": 185.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://kosterina.com/products/original-evoo-gifting-set-6-bottle.js",
+    "variantId": "40833804009508",
+    "image": "img/variant-a5af1fde7d6fca41.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kosterina.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 185.0,
+        "reference": null,
+        "source": "https://kosterina.com/products/original-evoo-gifting-set-6-bottle.js"
+      }
+    ]
+  },
+  {
+    "store": "Burt's Bees Baby",
+    "name": "Ski Slopes Family Matching Organic Cotton Two-Piece Pajamas",
+    "variant": "2T",
+    "url": "https://www.burtsbeesbaby.com/products/ski-slopes-organic-cotton-two-piece-pajamas?variant=61745270784370",
+    "price": 7.0,
+    "reference": 21.95,
+    "observed": "2026-11-30T02:57:49+00:00",
+    "source": "https://www.burtsbeesbaby.com/products/ski-slopes-organic-cotton-two-piece-pajamas.js",
+    "variantId": "61745270784370",
+    "image": "img/variant-5f99fca9cdfd102f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.burtsbeesbaby.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:49+00:00",
+        "price": 7.0,
+        "reference": 21.95,
+        "source": "https://www.burtsbeesbaby.com/products/ski-slopes-organic-cotton-two-piece-pajamas.js"
+      }
+    ]
+  },
+  {
+    "store": "Burt's Bees Baby",
+    "name": "Hello Moon Quarry Organic Lightweight Beekeeper Wearable Baby Blanket",
+    "variant": "M",
+    "url": "https://www.burtsbeesbaby.com/products/hello-moon-organic-lightweight-beekeeper-wearable-baby-blanket?variant=51885671809394",
+    "price": 22.46,
+    "reference": 29.95,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.burtsbeesbaby.com/products/hello-moon-organic-lightweight-beekeeper-wearable-baby-blanket.js",
+    "variantId": "51885671809394",
+    "image": "img/variant-9693c5411ae10222.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.burtsbeesbaby.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 22.46,
+        "reference": 29.95,
+        "source": "https://www.burtsbeesbaby.com/products/hello-moon-organic-lightweight-beekeeper-wearable-baby-blanket.js"
+      }
+    ]
+  },
+  {
+    "store": "Burt's Bees Baby",
+    "name": "Nice On Ice Organic Cotton Two-Piece Pajamas",
+    "variant": "12M",
+    "url": "https://www.burtsbeesbaby.com/products/nice-on-ice-organic-cotton-two-piece-pajamas?variant=61745317347698",
+    "price": 16.46,
+    "reference": 21.95,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.burtsbeesbaby.com/products/nice-on-ice-organic-cotton-two-piece-pajamas.js",
+    "variantId": "61745317347698",
+    "image": "img/variant-f036b566bd2c8cec.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.burtsbeesbaby.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 16.46,
+        "reference": 21.95,
+        "source": "https://www.burtsbeesbaby.com/products/nice-on-ice-organic-cotton-two-piece-pajamas.js"
+      }
+    ]
+  },
+  {
+    "store": "Sockwell",
+    "name": "Women's Circulator | Moderate Graduated Compression Socks",
+    "variant": "S/M / Black Stripe",
+    "url": "https://sockwellusa.com/products/womens-circulator?variant=9061781700655",
+    "price": 32.95,
+    "reference": 32.95,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://sockwellusa.com/products/womens-circulator.js",
+    "variantId": "9061781700655",
+    "image": "img/variant-73d5298cb9efa170.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sockwellusa.com/collections/best-selling-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 32.95,
+        "reference": 32.95,
+        "source": "https://sockwellusa.com/products/womens-circulator.js"
+      }
+    ]
+  },
+  {
+    "store": "Sockwell",
+    "name": "Men's Elevation | Firm Graduated Compression Socks",
+    "variant": "M/L / Navy",
+    "url": "https://sockwellusa.com/products/mens-elevation?variant=9460551516207",
+    "price": 32.95,
+    "reference": 32.95,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://sockwellusa.com/products/mens-elevation.js",
+    "variantId": "9460551516207",
+    "image": "img/variant-671338dfc06d352b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sockwellusa.com/collections/best-selling-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 32.95,
+        "reference": 32.95,
+        "source": "https://sockwellusa.com/products/mens-elevation.js"
+      }
+    ]
+  },
+  {
+    "store": "Sockwell",
+    "name": "Men's Circulator | Moderate Graduated Compression Socks",
+    "variant": "M/L / Navy",
+    "url": "https://sockwellusa.com/products/mens-circulator?variant=9454971158575",
+    "price": 32.95,
+    "reference": 32.95,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://sockwellusa.com/products/mens-circulator.js",
+    "variantId": "9454971158575",
+    "image": "img/variant-01b659f05dfa2b8b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sockwellusa.com/collections/best-selling-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 32.95,
+        "reference": 32.95,
+        "source": "https://sockwellusa.com/products/mens-circulator.js"
+      }
+    ]
+  },
+  {
+    "store": "Hanky Panky",
+    "name": "Signature Lace\u00ae Crossover Bralette Chai",
+    "variant": "Chai / CHAI / M / Flat",
+    "url": "https://www.hankypanky.com/products/signature-lace-crossover-bralette-basics-chai?variant=41471618187460",
+    "price": 48.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.hankypanky.com/products/signature-lace-crossover-bralette-basics-chai.js",
+    "variantId": "41471618187460",
+    "image": "img/variant-e89daa7521757565.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.hankypanky.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 48.0,
+        "reference": null,
+        "source": "https://www.hankypanky.com/products/signature-lace-crossover-bralette-basics-chai.js"
+      }
+    ]
+  },
+  {
+    "store": "Hanky Panky",
+    "name": "BreatheSoft\u2122 Boyshort Taupe",
+    "variant": "Taupe / TAUPE / XS",
+    "url": "https://www.hankypanky.com/products/breathesoft-boyshort-taupe?variant=42325457666244",
+    "price": 29.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.hankypanky.com/products/breathesoft-boyshort-taupe.js",
+    "variantId": "42325457666244",
+    "image": "img/variant-bf3f8f8e8ab25fa9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.hankypanky.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 29.0,
+        "reference": null,
+        "source": "https://www.hankypanky.com/products/breathesoft-boyshort-taupe.js"
+      }
+    ]
+  },
+  {
+    "store": "Hanky Panky",
+    "name": "BreatheSoft\u2122 Boyshort Bliss Pink",
+    "variant": "Bliss Pink / Bliss Pink / M",
+    "url": "https://www.hankypanky.com/products/breathesoft-boyshort-bliss-pink?variant=45529495470276",
+    "price": 29.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:47+00:00",
+    "source": "https://www.hankypanky.com/products/breathesoft-boyshort-bliss-pink.js",
+    "variantId": "45529495470276",
+    "image": "img/variant-9ffac76d129d2f35.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.hankypanky.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:47+00:00",
+        "price": 29.0,
+        "reference": null,
+        "source": "https://www.hankypanky.com/products/breathesoft-boyshort-bliss-pink.js"
+      }
+    ]
+  },
+  {
+    "store": "Hyperlite Mountain Gear",
+    "name": "Shoulder Pocket",
+    "variant": "White",
+    "url": "https://hyperlitemountaingear.com/products/shoulder-pocket?variant=41825870938157",
+    "price": 60.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://hyperlitemountaingear.com/products/shoulder-pocket.js",
+    "variantId": "41825870938157",
+    "image": "img/variant-8f101bd5b3de6499.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://hyperlitemountaingear.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 60.0,
+        "reference": null,
+        "source": "https://hyperlitemountaingear.com/products/shoulder-pocket.js"
+      }
+    ]
+  },
+  {
+    "store": "Hyperlite Mountain Gear",
+    "name": "Drawstring Stuff Sacks",
+    "variant": "0.3L / Gray",
+    "url": "https://hyperlitemountaingear.com/products/drawstring-stuff-sacks?variant=7376541417517",
+    "price": 15.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://hyperlitemountaingear.com/products/drawstring-stuff-sacks.js",
+    "variantId": "7376541417517",
+    "image": "img/variant-f41fc38a8e63e813.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://hyperlitemountaingear.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 15.0,
+        "reference": null,
+        "source": "https://hyperlitemountaingear.com/products/drawstring-stuff-sacks.js"
+      }
+    ]
+  },
+  {
+    "store": "Hyperlite Mountain Gear",
+    "name": "Versa",
+    "variant": "White",
+    "url": "https://hyperlitemountaingear.com/products/versa-fanny-pack?variant=40342754230317",
+    "price": 85.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://hyperlitemountaingear.com/products/versa-fanny-pack.js",
+    "variantId": "40342754230317",
+    "image": "img/variant-2886083a6bd82de9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://hyperlitemountaingear.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 85.0,
+        "reference": null,
+        "source": "https://hyperlitemountaingear.com/products/versa-fanny-pack.js"
+      }
+    ]
+  },
+  {
+    "store": "White's Boots",
+    "name": "C350 Chelsea",
+    "variant": "Standard",
+    "url": "https://whitesboots.com/products/c350-chelsea?variant=51137686536490",
+    "price": 600.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://whitesboots.com/products/c350-chelsea.js",
+    "variantId": "51137686536490",
+    "image": "img/variant-cdf6a29878ef9dd7.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://whitesboots.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 600.0,
+        "reference": null,
+        "source": "https://whitesboots.com/products/c350-chelsea.js"
+      }
+    ]
+  },
+  {
+    "store": "White's Boots",
+    "name": "C350 Chelsea (4014)",
+    "variant": "Standard",
+    "url": "https://whitesboots.com/products/c350-chelsea-4014?variant=50643990642986",
+    "price": 600.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://whitesboots.com/products/c350-chelsea-4014.js",
+    "variantId": "50643990642986",
+    "image": "img/variant-2532c840ebe20615.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://whitesboots.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 600.0,
+        "reference": null,
+        "source": "https://whitesboots.com/products/c350-chelsea-4014.js"
+      }
+    ]
+  },
+  {
+    "store": "White's Boots",
+    "name": "Nomad",
+    "variant": "Standard",
+    "url": "https://whitesboots.com/products/nomad?variant=50051774808362",
+    "price": 800.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://whitesboots.com/products/nomad.js",
+    "variantId": "50051774808362",
+    "image": "img/variant-44a9d899f23b8d85.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://whitesboots.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 800.0,
+        "reference": null,
+        "source": "https://whitesboots.com/products/nomad.js"
+      }
+    ]
+  },
+  {
+    "store": "Red Bay Coffee",
+    "name": "Coltrane | Colombian Medium Roast",
+    "variant": "10 oz. bag / Whole Beans",
+    "url": "https://redbaycoffee.com/products/coltrane?variant=28407497392227",
+    "price": 19.88,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://redbaycoffee.com/products/coltrane.js",
+    "variantId": "28407497392227",
+    "image": "img/variant-8d58ca67b3f524a1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://redbaycoffee.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 19.88,
+        "reference": null,
+        "source": "https://redbaycoffee.com/products/coltrane.js"
+      }
+    ]
+  },
+  {
+    "store": "Red Bay Coffee",
+    "name": "East Fourteenth | Tanzanian Dark Roast",
+    "variant": "10 oz. bag / Whole Beans",
+    "url": "https://redbaycoffee.com/products/east-fourteenth?variant=25258370177",
+    "price": 19.88,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://redbaycoffee.com/products/east-fourteenth.js",
+    "variantId": "25258370177",
+    "image": "img/variant-21c73191a70fcf38.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://redbaycoffee.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 19.88,
+        "reference": null,
+        "source": "https://redbaycoffee.com/products/east-fourteenth.js"
+      }
+    ]
+  },
+  {
+    "store": "Red Bay Coffee",
+    "name": "Brazilian Cake Lady | Brazilian Medium Roast",
+    "variant": "10 oz. bag / Whole Beans",
+    "url": "https://redbaycoffee.com/products/brazilian-cake-lady?variant=27339790593",
+    "price": 19.88,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://redbaycoffee.com/products/brazilian-cake-lady.js",
+    "variantId": "27339790593",
+    "image": "img/variant-130a8781727cdaa0.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://redbaycoffee.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 19.88,
+        "reference": null,
+        "source": "https://redbaycoffee.com/products/brazilian-cake-lady.js"
+      }
+    ]
+  },
+  {
+    "store": "BK Beauty",
+    "name": "101 Contoured Foundation",
+    "variant": "BKB101",
+    "url": "https://www.bkbeauty.com/products/101-contoured-foundation?variant=28054662971492",
+    "price": 23.8,
+    "reference": 34.0,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.bkbeauty.com/products/101-contoured-foundation.js",
+    "variantId": "28054662971492",
+    "image": "img/variant-9eb9c719e8ddc82b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.bkbeauty.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 23.8,
+        "reference": 34.0,
+        "source": "https://www.bkbeauty.com/products/101-contoured-foundation.js"
+      }
+    ]
+  },
+  {
+    "store": "BK Beauty",
+    "name": "Angie Hot & Flashy A506 Concealer",
+    "variant": "BK-X-HOF-A506",
+    "url": "https://www.bkbeauty.com/products/angie-hot-flashy-a506-concealer-brush?variant=39524410065058",
+    "price": 14.4,
+    "reference": 24.0,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.bkbeauty.com/products/angie-hot-flashy-a506-concealer-brush.js",
+    "variantId": "39524410065058",
+    "image": "img/variant-d251d6e5de7415c5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.bkbeauty.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 14.4,
+        "reference": 24.0,
+        "source": "https://www.bkbeauty.com/products/angie-hot-flashy-a506-concealer-brush.js"
+      }
+    ]
+  },
+  {
+    "store": "BK Beauty",
+    "name": "Nikki La Rose N19 Ultimate Coverage",
+    "variant": "BK-X-NIKKI2-N19",
+    "url": "https://www.bkbeauty.com/products/nikki-la-rose-n19-ultimate-coverage-brush?variant=45561025396898",
+    "price": 28.5,
+    "reference": 38.0,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.bkbeauty.com/products/nikki-la-rose-n19-ultimate-coverage-brush.js",
+    "variantId": "45561025396898",
+    "image": "img/variant-08f36d608e263b15.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.bkbeauty.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 28.5,
+        "reference": 38.0,
+        "source": "https://www.bkbeauty.com/products/nikki-la-rose-n19-ultimate-coverage-brush.js"
+      }
+    ]
+  },
+  {
+    "store": "Rancourt",
+    "name": "Harrison Boot - Arizona Black",
+    "variant": "10 / D / Arizona Black",
+    "url": "https://www.rancourtandcompany.com/products/harrison-boot-redux-arizona-black?variant=52870538363012",
+    "price": 398.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.rancourtandcompany.com/products/harrison-boot-redux-arizona-black.js",
+    "variantId": "52870538363012",
+    "image": "img/variant-522984bb06bae7fe.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.rancourtandcompany.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 398.0,
+        "reference": null,
+        "source": "https://www.rancourtandcompany.com/products/harrison-boot-redux-arizona-black.js"
+      }
+    ]
+  },
+  {
+    "store": "Rancourt",
+    "name": "Baxter Ranger Moc - Arizona Black",
+    "variant": "8 / D / Arizona Black",
+    "url": "https://www.rancourtandcompany.com/products/baxter-ranger-moc-arizona-black?variant=52675552379012",
+    "price": 348.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.rancourtandcompany.com/products/baxter-ranger-moc-arizona-black.js",
+    "variantId": "52675552379012",
+    "image": "img/variant-d19764df0ca7db74.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.rancourtandcompany.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 348.0,
+        "reference": null,
+        "source": "https://www.rancourtandcompany.com/products/baxter-ranger-moc-arizona-black.js"
+      }
+    ]
+  },
+  {
+    "store": "Rancourt",
+    "name": "Cup Sole Penny - Burnt Chiptan Bison",
+    "variant": "8 / D / Burnt Chiptan Bison",
+    "url": "https://www.rancourtandcompany.com/products/cup-sole-penny-burnt-chiptan-bison?variant=52666740473988",
+    "price": 298.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.rancourtandcompany.com/products/cup-sole-penny-burnt-chiptan-bison.js",
+    "variantId": "52666740473988",
+    "image": "img/variant-88378e9d3cfc461a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.rancourtandcompany.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 298.0,
+        "reference": null,
+        "source": "https://www.rancourtandcompany.com/products/cup-sole-penny-burnt-chiptan-bison.js"
+      }
+    ]
+  },
+  {
+    "store": "Ursa Major",
+    "name": "Golden Hour Recovery Cream",
+    "variant": "1.57 FL OZ",
+    "url": "https://www.ursamajorvt.com/products/golden-hour-recovery-cream?variant=15937966997594",
+    "price": 54.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://www.ursamajorvt.com/products/golden-hour-recovery-cream.js",
+    "variantId": "15937966997594",
+    "image": "img/variant-14d3081c2fafe5ed.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.ursamajorvt.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 54.0,
+        "reference": null,
+        "source": "https://www.ursamajorvt.com/products/golden-hour-recovery-cream.js"
+      }
+    ]
+  },
+  {
+    "store": "Ursa Major",
+    "name": "Mountain Glow Serum",
+    "variant": "1 FL OZ",
+    "url": "https://www.ursamajorvt.com/products/mountain-glow-golden-serum?variant=39984960733274",
+    "price": 84.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://www.ursamajorvt.com/products/mountain-glow-golden-serum.js",
+    "variantId": "39984960733274",
+    "image": "img/variant-cfe0bc6c9150c1b2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.ursamajorvt.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 84.0,
+        "reference": null,
+        "source": "https://www.ursamajorvt.com/products/mountain-glow-golden-serum.js"
+      }
+    ]
+  },
+  {
+    "store": "Ursa Major",
+    "name": "Brighten Up Vitamin C Serum",
+    "variant": "1 FL OZ",
+    "url": "https://www.ursamajorvt.com/products/brighten-up-vitamin-c-serum?variant=15937963786330",
+    "price": 56.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://www.ursamajorvt.com/products/brighten-up-vitamin-c-serum.js",
+    "variantId": "15937963786330",
+    "image": "img/variant-1a11c2b594df16a1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.ursamajorvt.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 56.0,
+        "reference": null,
+        "source": "https://www.ursamajorvt.com/products/brighten-up-vitamin-c-serum.js"
+      }
+    ]
+  },
+  {
+    "store": "LYS Beauty",
+    "name": "Bright Start Creamy Buildable Coverage Airbrush Concealer",
+    "variant": "DPN6",
+    "url": "https://lysbeauty.com/products/bright-start-creamy-buildable-airbrush-concealer?variant=46563250995453",
+    "price": 24.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://lysbeauty.com/products/bright-start-creamy-buildable-airbrush-concealer.js",
+    "variantId": "46563250995453",
+    "image": "img/variant-a751acf98833799d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://lysbeauty.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 24.0,
+        "reference": null,
+        "source": "https://lysbeauty.com/products/bright-start-creamy-buildable-airbrush-concealer.js"
+      }
+    ]
+  },
+  {
+    "store": "LYS Beauty",
+    "name": "Speak Love Lip-Plumping Glossy Lip Balm",
+    "variant": "Diva",
+    "url": "https://lysbeauty.com/products/speak-love-lipplumping-glossy-lip-balm?variant=46006046130429",
+    "price": 20.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://lysbeauty.com/products/speak-love-lipplumping-glossy-lip-balm.js",
+    "variantId": "46006046130429",
+    "image": "img/variant-51d650badece6e75.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://lysbeauty.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://lysbeauty.com/products/speak-love-lipplumping-glossy-lip-balm.js"
+      }
+    ]
+  },
+  {
+    "store": "LYS Beauty",
+    "name": "Triple Fix Blurring Skin Tint Foundation Stick",
+    "variant": "DPP6",
+    "url": "https://lysbeauty.com/products/triple-fix-blurring-skin-tint-foundation-stick?variant=45546323968253",
+    "price": 28.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://lysbeauty.com/products/triple-fix-blurring-skin-tint-foundation-stick.js",
+    "variantId": "45546323968253",
+    "image": "img/variant-6300fdd42c6398af.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://lysbeauty.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 28.0,
+        "reference": null,
+        "source": "https://lysbeauty.com/products/triple-fix-blurring-skin-tint-foundation-stick.js"
+      }
+    ]
+  },
+  {
+    "store": "Bubble",
+    "name": "Slam Dunk",
+    "variant": "Full (1.7 FL OZ)",
+    "url": "https://hellobubble.com/products/slam-dunk-hydrating-moisturizer?variant=41823816876185",
+    "price": 16.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://hellobubble.com/products/slam-dunk-hydrating-moisturizer.js",
+    "variantId": "41823816876185",
+    "image": "img/variant-90d461e72eb30718.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://hellobubble.com/collections/fan-faves",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 16.0,
+        "reference": null,
+        "source": "https://hellobubble.com/products/slam-dunk-hydrating-moisturizer.js"
+      }
+    ]
+  },
+  {
+    "store": "Bubble",
+    "name": "Fresh Start",
+    "variant": "Full (4.2 FL OZ)",
+    "url": "https://hellobubble.com/products/fresh-start-gel-cleanser-1?variant=43244234866841",
+    "price": 17.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://hellobubble.com/products/fresh-start-gel-cleanser-1.js",
+    "variantId": "43244234866841",
+    "image": "img/variant-8988da596be8847f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://hellobubble.com/collections/fan-faves",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 17.0,
+        "reference": null,
+        "source": "https://hellobubble.com/products/fresh-start-gel-cleanser-1.js"
+      }
+    ]
+  },
+  {
+    "store": "Bubble",
+    "name": "Bounce Back",
+    "variant": "103000",
+    "url": "https://hellobubble.com/products/bounce-back-spray-toner?variant=32732419195012",
+    "price": 13.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://hellobubble.com/products/bounce-back-spray-toner.js",
+    "variantId": "32732419195012",
+    "image": "img/variant-e4e0b6ab11341fc1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://hellobubble.com/collections/fan-faves",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 13.0,
+        "reference": null,
+        "source": "https://hellobubble.com/products/bounce-back-spray-toner.js"
+      }
+    ]
+  },
+  {
+    "store": "Joe's Jeans",
+    "name": "THE ASHER",
+    "variant": "28 / DOHENY",
+    "url": "https://www.joesjeans.com/products/the-asher-doheny?variant=41859052601387",
+    "price": 99.0,
+    "reference": 198.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.joesjeans.com/products/the-asher-doheny.js",
+    "variantId": "41859052601387",
+    "image": "img/variant-366e389fe6c21571.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.joesjeans.com/collections/men-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 99.0,
+        "reference": 198.0,
+        "source": "https://www.joesjeans.com/products/the-asher-doheny.js"
+      }
+    ]
+  },
+  {
+    "store": "Joe's Jeans",
+    "name": "BESPOKE TEE",
+    "variant": "M / OPTIC WHITE",
+    "url": "https://www.joesjeans.com/products/bespoke-tee-optic-white?variant=41244872114219",
+    "price": 54.6,
+    "reference": 78.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.joesjeans.com/products/bespoke-tee-optic-white.js",
+    "variantId": "41244872114219",
+    "image": "img/variant-3209969ae80a8fda.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.joesjeans.com/collections/men-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 54.6,
+        "reference": 78.0,
+        "source": "https://www.joesjeans.com/products/bespoke-tee-optic-white.js"
+      }
+    ]
+  },
+  {
+    "store": "Joe's Jeans",
+    "name": "THE BRIXTON",
+    "variant": "29 / MAHREZ",
+    "url": "https://www.joesjeans.com/products/the-brixton-tdfmaz8437-mahrez?variant=31897488392235",
+    "price": 99.0,
+    "reference": 168.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.joesjeans.com/products/the-brixton-tdfmaz8437-mahrez.js",
+    "variantId": "31897488392235",
+    "image": "img/variant-0c54c5f0e5f2efa2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.joesjeans.com/collections/men-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 99.0,
+        "reference": 168.0,
+        "source": "https://www.joesjeans.com/products/the-brixton-tdfmaz8437-mahrez.js"
+      }
+    ]
+  },
+  {
+    "store": "Sabai",
+    "name": "The Eclipse Sleeper Sofa in Recycled Velvet",
+    "variant": "Amber",
+    "url": "https://sabai.design/products/the-eclipse-sofa-in-recycled-velvet?variant=51909027594603",
+    "price": 2595.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://sabai.design/products/the-eclipse-sofa-in-recycled-velvet.js",
+    "variantId": "51909027594603",
+    "image": "img/variant-3b9bb05c13194a79.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sabai.design/collections/best_sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 2595.0,
+        "reference": null,
+        "source": "https://sabai.design/products/the-eclipse-sofa-in-recycled-velvet.js"
+      }
+    ]
+  },
+  {
+    "store": "Sabai",
+    "name": "The Essential Sofa in Recycled Velvet",
+    "variant": "Indigo / Natural Legs / Bench Cushion",
+    "url": "https://sabai.design/products/the-essential-sofa-in-recycled-velvet?variant=43036480307360",
+    "price": 1745.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://sabai.design/products/the-essential-sofa-in-recycled-velvet.js",
+    "variantId": "43036480307360",
+    "image": "img/variant-5f04491890bdc018.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sabai.design/collections/best_sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 1745.0,
+        "reference": null,
+        "source": "https://sabai.design/products/the-essential-sofa-in-recycled-velvet.js"
+      }
+    ]
+  },
+  {
+    "store": "Sabai",
+    "name": "The Elevate 86\" Sofa in Recycled Velvet",
+    "variant": "Moss",
+    "url": "https://sabai.design/products/the-elevate-86-sofa-in-recycled-velvet?variant=50530982559904",
+    "price": 2895.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://sabai.design/products/the-elevate-86-sofa-in-recycled-velvet.js",
+    "variantId": "50530982559904",
+    "image": "img/variant-e9887d6469df5f19.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sabai.design/collections/best_sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 2895.0,
+        "reference": null,
+        "source": "https://sabai.design/products/the-elevate-86-sofa-in-recycled-velvet.js"
+      }
+    ]
+  },
+  {
+    "store": "Sea to Summit",
+    "name": "Ether Light XR Insulated Air Sleeping Pad",
+    "variant": "Small",
+    "url": "https://seatosummit.com/products/ether-light-xr-insulated-air-sleeping-pad?variant=44032184909997",
+    "price": 189.0,
+    "reference": 189.0,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://seatosummit.com/products/ether-light-xr-insulated-air-sleeping-pad.js",
+    "variantId": "44032184909997",
+    "image": "img/variant-4c26e861da0e0c0d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://seatosummit.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 189.0,
+        "reference": 189.0,
+        "source": "https://seatosummit.com/products/ether-light-xr-insulated-air-sleeping-pad.js"
+      }
+    ]
+  },
+  {
+    "store": "Sea to Summit",
+    "name": "Spark Women's Down Sleeping Bag",
+    "variant": "45\u00b0F / Regular",
+    "url": "https://seatosummit.com/products/spark-womens-down-sleeping-bag?variant=42585356009645",
+    "price": 349.0,
+    "reference": 349.0,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://seatosummit.com/products/spark-womens-down-sleeping-bag.js",
+    "variantId": "42585356009645",
+    "image": "img/variant-3056b9a8a6a64322.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://seatosummit.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 349.0,
+        "reference": 349.0,
+        "source": "https://seatosummit.com/products/spark-womens-down-sleeping-bag.js"
+      }
+    ]
+  },
+  {
+    "store": "Sea to Summit",
+    "name": "Lightweight Dry Bag",
+    "variant": "1.5L / Burnt Olive",
+    "url": "https://seatosummit.com/products/lightweight-dry-bag?variant=42126630584493",
+    "price": 11.96,
+    "reference": 15.95,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://seatosummit.com/products/lightweight-dry-bag.js",
+    "variantId": "42126630584493",
+    "image": "img/variant-740ddc588b29ca92.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://seatosummit.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 11.96,
+        "reference": 15.95,
+        "source": "https://seatosummit.com/products/lightweight-dry-bag.js"
+      }
+    ]
+  },
+  {
+    "store": "Therm-a-Rest",
+    "name": "Hubba Hubba\u2122 LT 2-Person Backpacking Tent",
+    "variant": "13937",
+    "url": "https://thermarest.com/products/hubba-hubba-lt-2-person-tent?variant=41335104340102",
+    "price": 549.95,
+    "reference": null,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://thermarest.com/products/hubba-hubba-lt-2-person-tent.js",
+    "variantId": "41335104340102",
+    "image": "img/variant-0b8f5f63514fa137.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thermarest.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 549.95,
+        "reference": null,
+        "source": "https://thermarest.com/products/hubba-hubba-lt-2-person-tent.js"
+      }
+    ]
+  },
+  {
+    "store": "Therm-a-Rest",
+    "name": "NeoAir\u00ae XLite\u2122 NXT Sleeping Pad",
+    "variant": "Regular Short",
+    "url": "https://thermarest.com/products/neoair-xlite-nxt-sleeping-pad?variant=41317184602246",
+    "price": 199.95,
+    "reference": null,
+    "observed": "2026-11-30T02:58:06+00:00",
+    "source": "https://thermarest.com/products/neoair-xlite-nxt-sleeping-pad.js",
+    "variantId": "41317184602246",
+    "image": "img/variant-c58987d926250ac5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thermarest.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:06+00:00",
+        "price": 199.95,
+        "reference": null,
+        "source": "https://thermarest.com/products/neoair-xlite-nxt-sleeping-pad.js"
+      }
+    ]
+  },
+  {
+    "store": "Therm-a-Rest",
+    "name": "PocketRocket\u00ae Deluxe Stove",
+    "variant": "10955",
+    "url": "https://thermarest.com/products/pocketrocket-deluxe-stove?variant=41263778496646",
+    "price": 84.95,
+    "reference": null,
+    "observed": "2026-11-30T02:58:06+00:00",
+    "source": "https://thermarest.com/products/pocketrocket-deluxe-stove.js",
+    "variantId": "41263778496646",
+    "image": "img/variant-ca4e8b6881255899.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thermarest.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:06+00:00",
+        "price": 84.95,
+        "reference": null,
+        "source": "https://thermarest.com/products/pocketrocket-deluxe-stove.js"
+      }
+    ]
+  },
+  {
+    "store": "Luv AJ",
+    "name": "Amalfi Tube Hoops- Gold",
+    "variant": "Gold",
+    "url": "https://www.luvaj.com/products/amalfi-tube-hoops-gold?variant=38121482897",
+    "price": 55.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://www.luvaj.com/products/amalfi-tube-hoops-gold.js",
+    "variantId": "38121482897",
+    "image": "img/variant-ef9adf67cef49187.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.luvaj.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 55.0,
+        "reference": null,
+        "source": "https://www.luvaj.com/products/amalfi-tube-hoops-gold.js"
+      }
+    ]
+  },
+  {
+    "store": "Luv AJ",
+    "name": "Amalfi Tube Hoops- Silver",
+    "variant": "Silver",
+    "url": "https://www.luvaj.com/products/amalfi-tube-hoops-silver?variant=38121476177",
+    "price": 55.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://www.luvaj.com/products/amalfi-tube-hoops-silver.js",
+    "variantId": "38121476177",
+    "image": "img/variant-695fc71ac319258f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.luvaj.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 55.0,
+        "reference": null,
+        "source": "https://www.luvaj.com/products/amalfi-tube-hoops-silver.js"
+      }
+    ]
+  },
+  {
+    "store": "Luv AJ",
+    "name": "Baby Amalfi Tube Hoops- Gold",
+    "variant": "Gold",
+    "url": "https://www.luvaj.com/products/baby-amalfi-tube-hoops-gold?variant=45079145447587",
+    "price": 45.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://www.luvaj.com/products/baby-amalfi-tube-hoops-gold.js",
+    "variantId": "45079145447587",
+    "image": "img/variant-cf49296b31bbccf5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.luvaj.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.luvaj.com/products/baby-amalfi-tube-hoops-gold.js"
+      }
+    ]
+  },
+  {
+    "store": "Tate + Yoko",
+    "name": "Strong Guy - Natural Indigo Selvedge",
+    "variant": "27",
+    "url": "https://tateandyoko.com/products/strong-guy-natural-indigo-selvedge?variant=43150324695198",
+    "price": 176.0,
+    "reference": 176.0,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://tateandyoko.com/products/strong-guy-natural-indigo-selvedge.js",
+    "variantId": "43150324695198",
+    "image": "img/variant-c91b52631a4aae3c.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tateandyoko.com/collections/best-selling-products",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 176.0,
+        "reference": 176.0,
+        "source": "https://tateandyoko.com/products/strong-guy-natural-indigo-selvedge.js"
+      }
+    ]
+  },
+  {
+    "store": "Tate + Yoko",
+    "name": "Groovy Guy - Natural Indigo Selvedge",
+    "variant": "27",
+    "url": "https://tateandyoko.com/products/groovy-guy-natural-indigo-selvedge?variant=13617047699530",
+    "price": 176.0,
+    "reference": 176.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://tateandyoko.com/products/groovy-guy-natural-indigo-selvedge.js",
+    "variantId": "13617047699530",
+    "image": "img/variant-05ad319a885b181d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tateandyoko.com/collections/best-selling-products",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 176.0,
+        "reference": 176.0,
+        "source": "https://tateandyoko.com/products/groovy-guy-natural-indigo-selvedge.js"
+      }
+    ]
+  },
+  {
+    "store": "Tate + Yoko",
+    "name": "Weird Guy  -  Solid Black Selvedge",
+    "variant": "28",
+    "url": "https://tateandyoko.com/products/naked-famous-weird-guy-solid-black-selvedge?variant=13617102749770",
+    "price": 193.0,
+    "reference": 193.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://tateandyoko.com/products/naked-famous-weird-guy-solid-black-selvedge.js",
+    "variantId": "13617102749770",
+    "image": "img/variant-e0855d9199e53ec4.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tateandyoko.com/collections/best-selling-products",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 193.0,
+        "reference": 193.0,
+        "source": "https://tateandyoko.com/products/naked-famous-weird-guy-solid-black-selvedge.js"
+      }
+    ]
+  },
+  {
+    "store": "Bean & Bean",
+    "name": "Downtown Blend, Organic & Fair Trade",
+    "variant": "10.9oz / Whole Bean",
+    "url": "https://beannbeancoffee.com/products/organic-downtown-blend?variant=31932513484869",
+    "price": 22.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://beannbeancoffee.com/products/organic-downtown-blend.js",
+    "variantId": "31932513484869",
+    "image": "img/variant-971f137b62452cb7.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://beannbeancoffee.com/collections/2024-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 22.0,
+        "reference": null,
+        "source": "https://beannbeancoffee.com/products/organic-downtown-blend.js"
+      }
+    ]
+  },
+  {
+    "store": "Bean & Bean",
+    "name": "Peru Las Damas, Organic & Fair Trade",
+    "variant": "10.9oz / Whole Bean",
+    "url": "https://beannbeancoffee.com/products/peru-las-damas-organic?variant=31932529606725",
+    "price": 23.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://beannbeancoffee.com/products/peru-las-damas-organic.js",
+    "variantId": "31932529606725",
+    "image": "img/variant-ddd2606cdcadf251.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://beannbeancoffee.com/collections/2024-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 23.0,
+        "reference": null,
+        "source": "https://beannbeancoffee.com/products/peru-las-damas-organic.js"
+      }
+    ]
+  },
+  {
+    "store": "Bean & Bean",
+    "name": "Fancy Diner Coffee",
+    "variant": "4oz / Whole Bean",
+    "url": "https://beannbeancoffee.com/products/fancy-diner-coffee?variant=47463952777491",
+    "price": 11.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://beannbeancoffee.com/products/fancy-diner-coffee.js",
+    "variantId": "47463952777491",
+    "image": "img/variant-c7de15412627cd0d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://beannbeancoffee.com/collections/2024-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 11.0,
+        "reference": null,
+        "source": "https://beannbeancoffee.com/products/fancy-diner-coffee.js"
+      }
+    ]
+  },
+  {
+    "store": "TomboyX",
+    "name": "Scoop Soft Bra - X= Black",
+    "variant": "Black / XS",
+    "url": "https://tomboyx.com/products/scoop-soft-bra-x-black?variant=59059644694609",
+    "price": 38.0,
+    "reference": 38.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://tomboyx.com/products/scoop-soft-bra-x-black.js",
+    "variantId": "59059644694609",
+    "image": "img/variant-2c46ce8035a0a4e2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tomboyx.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 38.0,
+        "reference": 38.0,
+        "source": "https://tomboyx.com/products/scoop-soft-bra-x-black.js"
+      }
+    ]
+  },
+  {
+    "store": "TomboyX",
+    "name": "Racerback Soft Bra - X= Black",
+    "variant": "X= Black / 3XS",
+    "url": "https://tomboyx.com/products/racerback-soft-bra-x-black?variant=39363423797329",
+    "price": 38.0,
+    "reference": 38.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://tomboyx.com/products/racerback-soft-bra-x-black.js",
+    "variantId": "39363423797329",
+    "image": "img/variant-81ea128fd7caf1f1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tomboyx.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 38.0,
+        "reference": 38.0,
+        "source": "https://tomboyx.com/products/racerback-soft-bra-x-black.js"
+      }
+    ]
+  },
+  {
+    "store": "TomboyX",
+    "name": "Iconic Briefs - X= Black",
+    "variant": "X= Black / 3XS",
+    "url": "https://tomboyx.com/products/iconic-briefs-x-black?variant=39363406004305",
+    "price": 26.0,
+    "reference": 26.0,
+    "observed": "2026-11-30T02:57:47+00:00",
+    "source": "https://tomboyx.com/products/iconic-briefs-x-black.js",
+    "variantId": "39363406004305",
+    "image": "img/variant-0813a27783740140.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tomboyx.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:47+00:00",
+        "price": 26.0,
+        "reference": 26.0,
+        "source": "https://tomboyx.com/products/iconic-briefs-x-black.js"
+      }
+    ]
+  },
+  {
+    "store": "Live Tinted",
+    "name": "HUEGUARD\u00ae 3-in-1 Mineral Sunscreen, Moisturizer, Primer SPF 30",
+    "variant": "ORIGINAL",
+    "url": "https://www.livetinted.com/products/hueguard?variant=42984145813689",
+    "price": 36.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.livetinted.com/products/hueguard.js",
+    "variantId": "42984145813689",
+    "image": "img/variant-1fee06acc000fa17.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.livetinted.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 36.0,
+        "reference": null,
+        "source": "https://www.livetinted.com/products/hueguard.js"
+      }
+    ]
+  },
+  {
+    "store": "Live Tinted",
+    "name": "HUEGUARD\u00ae Skin Tint SPF 50 Mineral Sunscreen Broad Spectrum",
+    "variant": "1 - Deep (Neutral Undertone) / ORIGINAL",
+    "url": "https://www.livetinted.com/products/skin-tint-spf-50-mineral-sunscreen-broad-spectrum?variant=44407131570361",
+    "price": 42.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.livetinted.com/products/skin-tint-spf-50-mineral-sunscreen-broad-spectrum.js",
+    "variantId": "44407131570361",
+    "image": "img/variant-1242ba2a3d4bc968.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.livetinted.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://www.livetinted.com/products/skin-tint-spf-50-mineral-sunscreen-broad-spectrum.js"
+      }
+    ]
+  },
+  {
+    "store": "Live Tinted",
+    "name": "HUELIGHTER Multi-Dimensional Highlighter",
+    "variant": "F0306",
+    "url": "https://www.livetinted.com/products/huelighter-highlighting-bronzer?variant=46641979916473",
+    "price": 42.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://www.livetinted.com/products/huelighter-highlighting-bronzer.js",
+    "variantId": "46641979916473",
+    "image": "img/variant-6825818c3a11b086.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.livetinted.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://www.livetinted.com/products/huelighter-highlighting-bronzer.js"
+      }
+    ]
+  },
+  {
+    "store": "OOFOS",
+    "name": "Women's OOmega OOlala Sandal - Black",
+    "variant": "5 / Black",
+    "url": "https://www.oofos.com/products/womens-oomega-oolala-sandal-black?variant=39872573669491",
+    "price": 71.96,
+    "reference": 89.95,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://www.oofos.com/products/womens-oomega-oolala-sandal-black.js",
+    "variantId": "39872573669491",
+    "image": "img/variant-99e9085c073d0b64.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.oofos.com/collections/top-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 71.96,
+        "reference": 89.95,
+        "source": "https://www.oofos.com/products/womens-oomega-oolala-sandal-black.js"
+      }
+    ]
+  },
+  {
+    "store": "OOFOS",
+    "name": "Men's OOriginal Sandal - Navy",
+    "variant": "3 / Navy",
+    "url": "https://www.oofos.com/products/mens-sandal-ooriginal-navy?variant=19100035205",
+    "price": 47.96,
+    "reference": 59.95,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.oofos.com/products/mens-sandal-ooriginal-navy.js",
+    "variantId": "19100035205",
+    "image": "img/variant-e42c00ee73fe0d23.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.oofos.com/collections/top-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 47.96,
+        "reference": 59.95,
+        "source": "https://www.oofos.com/products/mens-sandal-ooriginal-navy.js"
+      }
+    ]
+  },
+  {
+    "store": "OOFOS",
+    "name": "Men's OOcloog Luxe Clog - Moroccan Blue",
+    "variant": "3 / Nomad & Moroccan Blue",
+    "url": "https://www.oofos.com/products/mens-oocloog-luxe-clog-moroccan-blue?variant=45290488299635",
+    "price": 67.96,
+    "reference": 84.95,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.oofos.com/products/mens-oocloog-luxe-clog-moroccan-blue.js",
+    "variantId": "45290488299635",
+    "image": "img/variant-6f2ff5ac7bcb1a9a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.oofos.com/collections/top-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 67.96,
+        "reference": 84.95,
+        "source": "https://www.oofos.com/products/mens-oocloog-luxe-clog-moroccan-blue.js"
+      }
+    ]
+  },
+  {
+    "store": "Vosges Haut-Chocolat",
+    "name": "Caramel Marshmallows",
+    "variant": "CF-MAR-009",
+    "url": "https://vosgeschocolate.com/products/caramel-marshmallows-9-pieces?variant=18407973159008",
+    "price": 36.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://vosgeschocolate.com/products/caramel-marshmallows-9-pieces.js",
+    "variantId": "18407973159008",
+    "image": "img/variant-d094d756c13a6721.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://vosgeschocolate.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 36.0,
+        "reference": null,
+        "source": "https://vosgeschocolate.com/products/caramel-marshmallows-9-pieces.js"
+      }
+    ]
+  },
+  {
+    "store": "Vosges Haut-Chocolat",
+    "name": "Exotic Truffles, 32 pieces",
+    "variant": "TC-EXO-032",
+    "url": "https://vosgeschocolate.com/products/exotic-truffle-collection-32-pieces?variant=31827740328032",
+    "price": 98.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://vosgeschocolate.com/products/exotic-truffle-collection-32-pieces.js",
+    "variantId": "31827740328032",
+    "image": "img/variant-dcb835749eb89b8a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://vosgeschocolate.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 98.0,
+        "reference": null,
+        "source": "https://vosgeschocolate.com/products/exotic-truffle-collection-32-pieces.js"
+      }
+    ]
+  },
+  {
+    "store": "Vosges Haut-Chocolat",
+    "name": "Dark Chocolate Truffles, 16 pieces",
+    "variant": "TC-DAR-016",
+    "url": "https://vosgeschocolate.com/products/dark-chocolate-truffle-collection-16-pieces?variant=18407980269664",
+    "price": 58.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://vosgeschocolate.com/products/dark-chocolate-truffle-collection-16-pieces.js",
+    "variantId": "18407980269664",
+    "image": "img/variant-74ee99cedebcb6e5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://vosgeschocolate.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 58.0,
+        "reference": null,
+        "source": "https://vosgeschocolate.com/products/dark-chocolate-truffle-collection-16-pieces.js"
+      }
+    ]
+  },
+  {
+    "store": "Brain Dead",
+    "name": "Brain Dead Logohead T-shirt - Black",
+    "variant": "M",
+    "url": "https://wearebraindead.com/products/brain-dead-logohead-t-shirt-black?variant=44738380497027",
+    "price": 60.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://wearebraindead.com/products/brain-dead-logohead-t-shirt-black.js",
+    "variantId": "44738380497027",
+    "image": "img/variant-75128f1489af08ed.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://wearebraindead.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 60.0,
+        "reference": null,
+        "source": "https://wearebraindead.com/products/brain-dead-logohead-t-shirt-black.js"
+      }
+    ]
+  },
+  {
+    "store": "Brain Dead",
+    "name": "Wool Flannel LA Logo Head 6 Panel Hat - Blue",
+    "variant": "OS",
+    "url": "https://wearebraindead.com/products/wool-flannel-la-logo-head-6-panel-hat-blue?variant=44972225069187",
+    "price": 65.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://wearebraindead.com/products/wool-flannel-la-logo-head-6-panel-hat-blue.js",
+    "variantId": "44972225069187",
+    "image": "img/variant-e5e365d925effdfa.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://wearebraindead.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 65.0,
+        "reference": null,
+        "source": "https://wearebraindead.com/products/wool-flannel-la-logo-head-6-panel-hat-blue.js"
+      }
+    ]
+  },
+  {
+    "store": "Brain Dead",
+    "name": "Tani Post Modern Primitive Eye Protection - Tortoise",
+    "variant": "OS",
+    "url": "https://wearebraindead.com/products/tani-post-modern-primitive-eye-protection-tortoise-1?variant=46423685202051",
+    "price": 175.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://wearebraindead.com/products/tani-post-modern-primitive-eye-protection-tortoise-1.js",
+    "variantId": "46423685202051",
+    "image": "img/variant-000274b27c9c52b5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://wearebraindead.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 175.0,
+        "reference": null,
+        "source": "https://wearebraindead.com/products/tani-post-modern-primitive-eye-protection-tortoise-1.js"
+      }
+    ]
+  },
+  {
+    "store": "Tuckernuck",
+    "name": "Ambitious Sister Selvedge 501 Jean",
+    "variant": "Ambitious Sister Selvedge / 28",
+    "url": "https://tnuck.com/products/ambitious-sister-selvedge-501-jean?variant=47963854242014",
+    "price": 128.0,
+    "reference": 150.0,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://tnuck.com/products/ambitious-sister-selvedge-501-jean.js",
+    "variantId": "47963854242014",
+    "image": "img/variant-709086de7c40562e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tnuck.com/collections/best-seller-jeans",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 128.0,
+        "reference": 150.0,
+        "source": "https://tnuck.com/products/ambitious-sister-selvedge-501-jean.js"
+      }
+    ]
+  },
+  {
+    "store": "Tuckernuck",
+    "name": "Antivenom The Kick It",
+    "variant": "Antivenom / 25",
+    "url": "https://tnuck.com/products/antivenom-the-kick-it?variant=47884299534558",
+    "price": 194.0,
+    "reference": 228.0,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://tnuck.com/products/antivenom-the-kick-it.js",
+    "variantId": "47884299534558",
+    "image": "img/variant-e22f98557eac350f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tnuck.com/collections/best-seller-jeans",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 194.0,
+        "reference": 228.0,
+        "source": "https://tnuck.com/products/antivenom-the-kick-it.js"
+      }
+    ]
+  },
+  {
+    "store": "Tuckernuck",
+    "name": "Artisan Lexi Mid Rise Bowed Straight",
+    "variant": "Artisan / 27",
+    "url": "https://tnuck.com/products/artisan-lexi-mid-rise-bowed-straight?variant=47946300096734",
+    "price": 160.0,
+    "reference": 188.0,
+    "observed": "2026-11-30T02:57:49+00:00",
+    "source": "https://tnuck.com/products/artisan-lexi-mid-rise-bowed-straight.js",
+    "variantId": "47946300096734",
+    "image": "img/variant-2e39d89de29fff1b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://tnuck.com/collections/best-seller-jeans",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:49+00:00",
+        "price": 160.0,
+        "reference": 188.0,
+        "source": "https://tnuck.com/products/artisan-lexi-mid-rise-bowed-straight.js"
+      }
+    ]
+  },
+  {
+    "store": "ThirdLove",
+    "name": "24/7\u00ae Classic T-Shirt Bra",
+    "variant": "taupe / 32B\u00bd",
+    "url": "https://www.thirdlove.com/products/24-7-classic-t-shirt-bra-taupe?variant=5681628612",
+    "price": 65.0,
+    "reference": 74.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.thirdlove.com/products/24-7-classic-t-shirt-bra-taupe.js",
+    "variantId": "5681628612",
+    "image": "img/variant-51a960ea812e90bb.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.thirdlove.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 65.0,
+        "reference": 74.0,
+        "source": "https://www.thirdlove.com/products/24-7-classic-t-shirt-bra-taupe.js"
+      }
+    ]
+  },
+  {
+    "store": "ThirdLove",
+    "name": "24/7\u00ae Classic Smooth Wireless Minimizer Bra",
+    "variant": "taupe / 34D",
+    "url": "https://www.thirdlove.com/products/sculpting-wireless-minimizer-taupe?variant=40032187973734",
+    "price": 55.0,
+    "reference": 68.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.thirdlove.com/products/sculpting-wireless-minimizer-taupe.js",
+    "variantId": "40032187973734",
+    "image": "img/variant-8e8e4d48c005e86b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.thirdlove.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 55.0,
+        "reference": 68.0,
+        "source": "https://www.thirdlove.com/products/sculpting-wireless-minimizer-taupe.js"
+      }
+    ]
+  },
+  {
+    "store": "ThirdLove",
+    "name": "24/7\u00ae Classic Uplift Plunge Bra",
+    "variant": "taupe / 32A",
+    "url": "https://www.thirdlove.com/products/24-7-classic-contour-plunge-bra-taupe?variant=45826783707238",
+    "price": 65.0,
+    "reference": 74.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.thirdlove.com/products/24-7-classic-contour-plunge-bra-taupe.js",
+    "variantId": "45826783707238",
+    "image": "img/variant-8d3af84f4df79c44.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.thirdlove.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 65.0,
+        "reference": 74.0,
+        "source": "https://www.thirdlove.com/products/24-7-classic-contour-plunge-bra-taupe.js"
+      }
+    ]
+  },
+  {
+    "store": "OSEA",
+    "name": "Jumbo Body Care Duo",
+    "variant": "JBC-1",
+    "url": "https://oseamalibu.com/products/jumbo-body-care?variant=49368720736439",
+    "price": 142.0,
+    "reference": 200.0,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://oseamalibu.com/products/jumbo-body-care.js",
+    "variantId": "49368720736439",
+    "image": "img/variant-48c284c94f146373.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://oseamalibu.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 142.0,
+        "reference": 200.0,
+        "source": "https://oseamalibu.com/products/jumbo-body-care.js"
+      }
+    ]
+  },
+  {
+    "store": "OSEA",
+    "name": "Black Friday Exclusive Collection",
+    "variant": "BFEC-1",
+    "url": "https://oseamalibu.com/products/black-friday-exclusive-collection?variant=49368719261879",
+    "price": 230.0,
+    "reference": 308.0,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://oseamalibu.com/products/black-friday-exclusive-collection.js",
+    "variantId": "49368719261879",
+    "image": "img/variant-e9ea606166c87a4c.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://oseamalibu.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 230.0,
+        "reference": 308.0,
+        "source": "https://oseamalibu.com/products/black-friday-exclusive-collection.js"
+      }
+    ]
+  },
+  {
+    "store": "OSEA",
+    "name": "Undaria Body Collection",
+    "variant": "UBC-1",
+    "url": "https://oseamalibu.com/products/undaria-body-collection?variant=41812177977527",
+    "price": 142.0,
+    "reference": 180.0,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://oseamalibu.com/products/undaria-body-collection.js",
+    "variantId": "41812177977527",
+    "image": "img/variant-a6635d6dfbcbe672.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://oseamalibu.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 142.0,
+        "reference": 180.0,
+        "source": "https://oseamalibu.com/products/undaria-body-collection.js"
+      }
+    ]
+  },
+  {
+    "store": "Then I Met You",
+    "name": "Snail Mucin Eye Cream",
+    "variant": "TMY221312",
+    "url": "https://thenimetyou.com/products/snail-mucin-eye-cream?variant=42360862179417",
+    "price": 46.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://thenimetyou.com/products/snail-mucin-eye-cream.js",
+    "variantId": "42360862179417",
+    "image": "img/variant-53ca97e72b36c20d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thenimetyou.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 46.0,
+        "reference": null,
+        "source": "https://thenimetyou.com/products/snail-mucin-eye-cream.js"
+      }
+    ]
+  },
+  {
+    "store": "Then I Met You",
+    "name": "The Giving Essence Mist",
+    "variant": "TMY111208",
+    "url": "https://thenimetyou.com/products/the-giving-essence-mist-1?variant=47349414920281",
+    "price": 39.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://thenimetyou.com/products/the-giving-essence-mist-1.js",
+    "variantId": "47349414920281",
+    "image": "img/variant-23543ffcfa6e5abc.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thenimetyou.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 39.0,
+        "reference": null,
+        "source": "https://thenimetyou.com/products/the-giving-essence-mist-1.js"
+      }
+    ]
+  },
+  {
+    "store": "Then I Met You",
+    "name": "Living Cleansing Balm",
+    "variant": "Full Size - 90g",
+    "url": "https://thenimetyou.com/products/living-cleansing-balm?variant=41944863801433",
+    "price": 39.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://thenimetyou.com/products/living-cleansing-balm.js",
+    "variantId": "41944863801433",
+    "image": "img/variant-0c9059dc570b9f6a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thenimetyou.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 39.0,
+        "reference": null,
+        "source": "https://thenimetyou.com/products/living-cleansing-balm.js"
+      }
+    ]
+  },
+  {
+    "store": "Garage Grown Gear",
+    "name": "NB10000 Gen 4 Power Bank by Nitecore",
+    "variant": "Standard",
+    "url": "https://garagegrowngear.com/products/nb10000-gen-4-power-bank-by-nitecore-1?variant=46303050596539",
+    "price": 83.95,
+    "reference": null,
+    "observed": "2026-11-30T02:58:04+00:00",
+    "source": "https://garagegrowngear.com/products/nb10000-gen-4-power-bank-by-nitecore-1.js",
+    "variantId": "46303050596539",
+    "image": "img/variant-822583556ce6b082.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://garagegrowngear.com/collections/2024-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:04+00:00",
+        "price": 83.95,
+        "reference": null,
+        "source": "https://garagegrowngear.com/products/nb10000-gen-4-power-bank-by-nitecore-1.js"
+      }
+    ]
+  },
+  {
+    "store": "Garage Grown Gear",
+    "name": "M!GO Water Bottle by Mazama",
+    "variant": "Blue Moon",
+    "url": "https://garagegrowngear.com/products/m-go-water-bottle-by-mazama-designs?variant=46625440628923",
+    "price": 18.95,
+    "reference": null,
+    "observed": "2026-11-30T02:58:04+00:00",
+    "source": "https://garagegrowngear.com/products/m-go-water-bottle-by-mazama-designs.js",
+    "variantId": "46625440628923",
+    "image": "img/variant-722fe5a7cfd4a088.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://garagegrowngear.com/collections/2024-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:04+00:00",
+        "price": 18.95,
+        "reference": null,
+        "source": "https://garagegrowngear.com/products/m-go-water-bottle-by-mazama-designs.js"
+      }
+    ]
+  },
+  {
+    "store": "Garage Grown Gear",
+    "name": "Alpha Cruiser by FarPointe Outdoor Gear",
+    "variant": "Spruce 90gsm / Medium",
+    "url": "https://garagegrowngear.com/products/alpha-cruiser-by-farpointe-outdoor-gear?variant=68097975910587",
+    "price": 105.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://garagegrowngear.com/products/alpha-cruiser-by-farpointe-outdoor-gear.js",
+    "variantId": "68097975910587",
+    "image": "img/variant-d8b3acfb1e0b3ee8.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://garagegrowngear.com/collections/2024-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 105.0,
+        "reference": null,
+        "source": "https://garagegrowngear.com/products/alpha-cruiser-by-farpointe-outdoor-gear.js"
+      }
+    ]
+  },
+  {
+    "store": "Chrome Industries",
+    "name": "Kadet Max 15L Sling",
+    "variant": "Black Tarp",
+    "url": "https://chromeindustries.com/products/kadet-max?variant=43991415849020",
+    "price": 94.5,
+    "reference": 135.0,
+    "observed": "2026-11-30T02:58:01+00:00",
+    "source": "https://chromeindustries.com/products/kadet-max.js",
+    "variantId": "43991415849020",
+    "image": "img/variant-87e4eeb177e94778.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://chromeindustries.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:01+00:00",
+        "price": 94.5,
+        "reference": 135.0,
+        "source": "https://chromeindustries.com/products/kadet-max.js"
+      }
+    ]
+  },
+  {
+    "store": "Chrome Industries",
+    "name": "Barrage 22L Pack",
+    "variant": "Black",
+    "url": "https://chromeindustries.com/products/barrage-22l-pack?variant=41998338916412",
+    "price": 119.0,
+    "reference": 170.0,
+    "observed": "2026-11-30T02:58:01+00:00",
+    "source": "https://chromeindustries.com/products/barrage-22l-pack.js",
+    "variantId": "41998338916412",
+    "image": "img/variant-6bfdc8d18becd58b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://chromeindustries.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:01+00:00",
+        "price": 119.0,
+        "reference": 170.0,
+        "source": "https://chromeindustries.com/products/barrage-22l-pack.js"
+      }
+    ]
+  },
+  {
+    "store": "Chrome Industries",
+    "name": "Kadet 9L Sling",
+    "variant": "Black XRF",
+    "url": "https://chromeindustries.com/products/kadet-sling-bag?variant=40678138314812",
+    "price": 73.5,
+    "reference": 105.0,
+    "observed": "2026-11-30T02:58:01+00:00",
+    "source": "https://chromeindustries.com/products/kadet-sling-bag.js",
+    "variantId": "40678138314812",
+    "image": "img/variant-0951cff764bdd438.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://chromeindustries.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:01+00:00",
+        "price": 73.5,
+        "reference": 105.0,
+        "source": "https://chromeindustries.com/products/kadet-sling-bag.js"
+      }
+    ]
+  },
+  {
+    "store": "Retrospec",
+    "name": "Drifter Lightweight Snowshoes",
+    "variant": "Black Ice / 21 in: (80-120lbs)",
+    "url": "https://retrospec.com/products/drifter-snowshoe?variant=32659454853217",
+    "price": 49.99,
+    "reference": null,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://retrospec.com/products/drifter-snowshoe.js",
+    "variantId": "32659454853217",
+    "image": "img/variant-283b8cb7bdd544a6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://retrospec.com/collections/best-sellers-snow",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 49.99,
+        "reference": null,
+        "source": "https://retrospec.com/products/drifter-snowshoe.js"
+      }
+    ]
+  },
+  {
+    "store": "Retrospec",
+    "name": "Comstock Ski & Snowboard Helmet",
+    "variant": "Matte Black / S/M: 55-58cm",
+    "url": "https://retrospec.com/products/comstock-ski-snowboard-helmet?variant=40744705261740",
+    "price": 47.99,
+    "reference": null,
+    "observed": "2026-11-30T02:58:04+00:00",
+    "source": "https://retrospec.com/products/comstock-ski-snowboard-helmet.js",
+    "variantId": "40744705261740",
+    "image": "img/variant-1151f3d646984de6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://retrospec.com/collections/best-sellers-snow",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:04+00:00",
+        "price": 47.99,
+        "reference": null,
+        "source": "https://retrospec.com/products/comstock-ski-snowboard-helmet.js"
+      }
+    ]
+  },
+  {
+    "store": "Retrospec",
+    "name": "Comstock Kids Ski & Snowboard Helmet (Legacy)",
+    "variant": "Matte Forest / Kids: 48-51cm",
+    "url": "https://retrospec.com/products/comstock-kids-ski-snowboard-helmet-legacy?variant=18031301984353",
+    "price": 39.99,
+    "reference": null,
+    "observed": "2026-11-30T02:58:04+00:00",
+    "source": "https://retrospec.com/products/comstock-kids-ski-snowboard-helmet-legacy.js",
+    "variantId": "18031301984353",
+    "image": "img/variant-60ea75e17ffedfe7.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://retrospec.com/collections/best-sellers-snow",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:04+00:00",
+        "price": 39.99,
+        "reference": null,
+        "source": "https://retrospec.com/products/comstock-kids-ski-snowboard-helmet-legacy.js"
+      }
+    ]
+  },
+  {
+    "store": "Fishwife",
+    "name": "12 Days of Fishwife Advent Calendar",
+    "variant": "FBUMIX0137",
+    "url": "https://eatfishwife.com/products/12-days-of-fishwife-advent-calendar?variant=67614317576444",
+    "price": 150.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://eatfishwife.com/products/12-days-of-fishwife-advent-calendar.js",
+    "variantId": "67614317576444",
+    "image": "img/variant-c059b22b67cad643.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://eatfishwife.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 150.0,
+        "reference": null,
+        "source": "https://eatfishwife.com/products/12-days-of-fishwife-advent-calendar.js"
+      }
+    ]
+  },
+  {
+    "store": "Fishwife",
+    "name": "The Starter Pack",
+    "variant": "The Starter Pack with Gift Tin",
+    "url": "https://eatfishwife.com/products/the-starter-pack?variant=48121437323516",
+    "price": 88.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://eatfishwife.com/products/the-starter-pack.js",
+    "variantId": "48121437323516",
+    "image": "img/variant-57d9b9a4f58172a5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://eatfishwife.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 88.0,
+        "reference": null,
+        "source": "https://eatfishwife.com/products/the-starter-pack.js"
+      }
+    ]
+  },
+  {
+    "store": "Fishwife",
+    "name": "The Ultimate Tinned Fish Gift Pack",
+    "variant": "FBUMIX0225",
+    "url": "https://eatfishwife.com/products/the-ultimate-tinned-fish-gift-pack-1?variant=67614322000124",
+    "price": 120.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://eatfishwife.com/products/the-ultimate-tinned-fish-gift-pack-1.js",
+    "variantId": "67614322000124",
+    "image": "img/variant-cee951dfeaaec9de.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://eatfishwife.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 120.0,
+        "reference": null,
+        "source": "https://eatfishwife.com/products/the-ultimate-tinned-fish-gift-pack-1.js"
+      }
+    ]
+  },
+  {
+    "store": "Jacobsen Salt Co.",
+    "name": "Pure Kosher Sea Salt",
+    "variant": "KOSH(1#)",
+    "url": "https://jacobsensalt.com/products/pure-kosher-sea-salt?variant=31656634351639",
+    "price": 13.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://jacobsensalt.com/products/pure-kosher-sea-salt.js",
+    "variantId": "31656634351639",
+    "image": "img/variant-7c5808586d023af6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://jacobsensalt.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 13.0,
+        "reference": null,
+        "source": "https://jacobsensalt.com/products/pure-kosher-sea-salt.js"
+      }
+    ]
+  },
+  {
+    "store": "Jacobsen Salt Co.",
+    "name": "Infused Slide Tin Collection",
+    "variant": "TIN(COLLECTION)",
+    "url": "https://jacobsensalt.com/products/limited-edition-infused-slide-tin-collection?variant=40659217252375",
+    "price": 32.3,
+    "reference": 38.0,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://jacobsensalt.com/products/limited-edition-infused-slide-tin-collection.js",
+    "variantId": "40659217252375",
+    "image": "img/variant-6f871d41f8a8a82f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://jacobsensalt.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 32.3,
+        "reference": 38.0,
+        "source": "https://jacobsensalt.com/products/limited-edition-infused-slide-tin-collection.js"
+      }
+    ]
+  },
+  {
+    "store": "Jacobsen Salt Co.",
+    "name": "Best Sellers Trio",
+    "variant": "BEST_TRIO",
+    "url": "https://jacobsensalt.com/products/best-sellers-trio?variant=41797839683607",
+    "price": 35.7,
+    "reference": 42.0,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://jacobsensalt.com/products/best-sellers-trio.js",
+    "variantId": "41797839683607",
+    "image": "img/variant-a23e7b319ad2a504.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://jacobsensalt.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 35.7,
+        "reference": 42.0,
+        "source": "https://jacobsensalt.com/products/best-sellers-trio.js"
+      }
+    ]
+  },
+  {
+    "store": "Kinn Studio",
+    "name": "Jackson Pear Diamond Huggie Earrings",
+    "variant": "EA-MJ-HUG-PEAR-DIA-LAB-1.1CT-PA",
+    "url": "https://kinnstudio.com/products/14k-gold-jackson-pear-diamond-huggie-hoop-earrings?variant=48374611149058",
+    "price": 1380.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://kinnstudio.com/products/14k-gold-jackson-pear-diamond-huggie-hoop-earrings.js",
+    "variantId": "48374611149058",
+    "image": "img/variant-dfbc64f5c58b4623.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kinnstudio.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 1380.0,
+        "reference": null,
+        "source": "https://kinnstudio.com/products/14k-gold-jackson-pear-diamond-huggie-hoop-earrings.js"
+      }
+    ]
+  },
+  {
+    "store": "Kinn Studio",
+    "name": "Serena Baguette Tennis Link Bracelet Diamond",
+    "variant": "Lab Created / 6\"",
+    "url": "https://kinnstudio.com/products/serena-baguette-tennis-link-bracelet-diamond?variant=46455455187202",
+    "price": 2680.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://kinnstudio.com/products/serena-baguette-tennis-link-bracelet-diamond.js",
+    "variantId": "46455455187202",
+    "image": "img/variant-7956cecff3462d5d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kinnstudio.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 2680.0,
+        "reference": null,
+        "source": "https://kinnstudio.com/products/serena-baguette-tennis-link-bracelet-diamond.js"
+      }
+    ]
+  },
+  {
+    "store": "Kinn Studio",
+    "name": "Bobbi Baguette Diamond Huggie Earrings",
+    "variant": "Pair / Lab Created",
+    "url": "https://kinnstudio.com/products/bobbi-baguette-diamond-huggie-earrings?variant=43661594132738",
+    "price": 1980.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://kinnstudio.com/products/bobbi-baguette-diamond-huggie-earrings.js",
+    "variantId": "43661594132738",
+    "image": "img/variant-59eca5b2ce98a3b3.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kinnstudio.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 1980.0,
+        "reference": null,
+        "source": "https://kinnstudio.com/products/bobbi-baguette-diamond-huggie-earrings.js"
+      }
+    ]
+  },
+  {
+    "store": "Good American",
+    "name": "ALWAYS FITS GOOD LEGS STRAIGHT JEANS | INDIGO316",
+    "variant": "INDIGO316 / 00-4",
+    "url": "https://www.goodamerican.com/products/always-fits-good-legs-straight-indigo316?variant=40290601304147",
+    "price": 159.0,
+    "reference": 159.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.goodamerican.com/products/always-fits-good-legs-straight-indigo316.js",
+    "variantId": "40290601304147",
+    "image": "img/variant-2bf5708982040db9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.goodamerican.com/collections/15-off-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 159.0,
+        "reference": 159.0,
+        "source": "https://www.goodamerican.com/products/always-fits-good-legs-straight-indigo316.js"
+      }
+    ]
+  },
+  {
+    "store": "Good American",
+    "name": "SOFT TECH GOOD CLASSIC BOOTCUT JEANS | INDIGO627",
+    "variant": "INDIGO627 / Regular / 00",
+    "url": "https://www.goodamerican.com/products/soft-tech-good-classic-slim-bootcut-jeans-indigo627?variant=41121539522643",
+    "price": 168.0,
+    "reference": 168.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.goodamerican.com/products/soft-tech-good-classic-slim-bootcut-jeans-indigo627.js",
+    "variantId": "41121539522643",
+    "image": "img/variant-df7a40b1021a1296.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.goodamerican.com/collections/15-off-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 168.0,
+        "reference": 168.0,
+        "source": "https://www.goodamerican.com/products/soft-tech-good-classic-slim-bootcut-jeans-indigo627.js"
+      }
+    ]
+  },
+  {
+    "store": "Good American",
+    "name": "ALWAYS FITS GOOD CLASSIC BOOTCUT JEANS | INDIGO446",
+    "variant": "INDIGO446 / 00-4",
+    "url": "https://www.goodamerican.com/products/always-fits-good-classic-bootcut-jeans-indigo446?variant=40303712534611",
+    "price": 169.0,
+    "reference": 169.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.goodamerican.com/products/always-fits-good-classic-bootcut-jeans-indigo446.js",
+    "variantId": "40303712534611",
+    "image": "img/variant-85e6e8c7c727133c.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.goodamerican.com/collections/15-off-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 169.0,
+        "reference": 169.0,
+        "source": "https://www.goodamerican.com/products/always-fits-good-classic-bootcut-jeans-indigo446.js"
+      }
+    ]
+  },
+  {
+    "store": "Dropout Store",
+    "name": "Box of Doom Washed T-Shirt",
+    "variant": "5XL",
+    "url": "https://store.dropout.tv/products/box-of-doom-vintage-t-shirt-black?variant=47881304834293",
+    "price": 38.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://store.dropout.tv/products/box-of-doom-vintage-t-shirt-black.js",
+    "variantId": "47881304834293",
+    "image": "img/variant-3e59d5fd57f71fc9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://store.dropout.tv/collections/jr-best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://store.dropout.tv/products/box-of-doom-vintage-t-shirt-black.js"
+      }
+    ]
+  },
+  {
+    "store": "Dropout Store",
+    "name": "Game Changer Playing Cards",
+    "variant": "DRP-0319",
+    "url": "https://store.dropout.tv/products/game-changer-playing-cards?variant=47881286582517",
+    "price": 14.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://store.dropout.tv/products/game-changer-playing-cards.js",
+    "variantId": "47881286582517",
+    "image": "img/variant-f16e502d22d85a06.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://store.dropout.tv/collections/jr-best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 14.0,
+        "reference": null,
+        "source": "https://store.dropout.tv/products/game-changer-playing-cards.js"
+      }
+    ]
+  },
+  {
+    "store": "Dropout Store",
+    "name": "Talking Sam Plush",
+    "variant": "DRP-0197-GC",
+    "url": "https://store.dropout.tv/products/talking-sam-plush?variant=48580507140341",
+    "price": 40.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://store.dropout.tv/products/talking-sam-plush.js",
+    "variantId": "48580507140341",
+    "image": "img/variant-b0ee9bf317fc3138.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://store.dropout.tv/collections/jr-best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 40.0,
+        "reference": null,
+        "source": "https://store.dropout.tv/products/talking-sam-plush.js"
+      }
+    ]
+  },
+  {
+    "store": "Grant Stone",
+    "name": "Diesel Boot Crimson Chromexcel",
+    "variant": "6 / D (Standard)",
+    "url": "https://www.grantstoneshoes.com/products/diesel-boot-crimson-chromexcel?variant=12617336160320",
+    "price": 435.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.grantstoneshoes.com/products/diesel-boot-crimson-chromexcel.js",
+    "variantId": "12617336160320",
+    "image": "img/variant-f20051b5639e3852.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.grantstoneshoes.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 435.0,
+        "reference": null,
+        "source": "https://www.grantstoneshoes.com/products/diesel-boot-crimson-chromexcel.js"
+      }
+    ]
+  },
+  {
+    "store": "Grant Stone",
+    "name": "Diesel Boot Black Chromexcel",
+    "variant": "6 / D (Standard)",
+    "url": "https://www.grantstoneshoes.com/products/diesel-boot-black-chromexcel-rubber-sole?variant=15397512937558",
+    "price": 435.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.grantstoneshoes.com/products/diesel-boot-black-chromexcel-rubber-sole.js",
+    "variantId": "15397512937558",
+    "image": "img/variant-6e11739449001161.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.grantstoneshoes.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 435.0,
+        "reference": null,
+        "source": "https://www.grantstoneshoes.com/products/diesel-boot-black-chromexcel-rubber-sole.js"
+      }
+    ]
+  },
+  {
+    "store": "Grant Stone",
+    "name": "Diesel Boot Dune Chromexcel",
+    "variant": "6 / D (Standard)",
+    "url": "https://www.grantstoneshoes.com/products/diesel-boot-dune-chromexcel?variant=15397513396310",
+    "price": 435.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.grantstoneshoes.com/products/diesel-boot-dune-chromexcel.js",
+    "variantId": "15397513396310",
+    "image": "img/variant-1cf62a433a1623d5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.grantstoneshoes.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 435.0,
+        "reference": null,
+        "source": "https://www.grantstoneshoes.com/products/diesel-boot-dune-chromexcel.js"
+      }
+    ]
+  },
+  {
+    "store": "Timbuk2",
+    "name": "Authority Laptop Backpack Deluxe",
+    "variant": "OS / Eco Black Deluxe",
+    "url": "https://timbuk2.com/products/1825-authority-laptop-backpack-deluxe?variant=39495774142506",
+    "price": 143.0,
+    "reference": 179.0,
+    "observed": "2026-11-30T02:58:01+00:00",
+    "source": "https://timbuk2.com/products/1825-authority-laptop-backpack-deluxe.js",
+    "variantId": "39495774142506",
+    "image": "img/variant-91999370822a8add.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://timbuk2.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:01+00:00",
+        "price": 143.0,
+        "reference": 179.0,
+        "source": "https://timbuk2.com/products/1825-authority-laptop-backpack-deluxe.js"
+      }
+    ]
+  },
+  {
+    "store": "Timbuk2",
+    "name": "FreeStyle Carry-On Plus",
+    "variant": "Black / OS",
+    "url": "https://timbuk2.com/products/1067-freestyle-carry-on-plus?variant=43806284480554",
+    "price": 258.0,
+    "reference": 345.0,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://timbuk2.com/products/1067-freestyle-carry-on-plus.js",
+    "variantId": "43806284480554",
+    "image": "img/variant-2d606f9a4d332e89.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://timbuk2.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 258.0,
+        "reference": 345.0,
+        "source": "https://timbuk2.com/products/1067-freestyle-carry-on-plus.js"
+      }
+    ]
+  },
+  {
+    "store": "Timbuk2",
+    "name": "Classic Messenger Bag",
+    "variant": "M / Army",
+    "url": "https://timbuk2.com/products/2023-classic-messenger-bag?variant=40578608234538",
+    "price": 126.0,
+    "reference": 149.0,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://timbuk2.com/products/2023-classic-messenger-bag.js",
+    "variantId": "40578608234538",
+    "image": "img/variant-aa73edd147502166.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://timbuk2.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 126.0,
+        "reference": 149.0,
+        "source": "https://timbuk2.com/products/2023-classic-messenger-bag.js"
+      }
+    ]
+  },
+  {
+    "store": "Sock It to Me",
+    "name": "Constellation Men's Crew Socks",
+    "variant": "MEF0064",
+    "url": "https://www.sockittome.com/products/constellation-mens-crew-socks-mef0064?variant=44250447315102",
+    "price": 14.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.sockittome.com/products/constellation-mens-crew-socks-mef0064.js",
+    "variantId": "44250447315102",
+    "image": "img/variant-87b1996deae1141f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.sockittome.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 14.0,
+        "reference": null,
+        "source": "https://www.sockittome.com/products/constellation-mens-crew-socks-mef0064.js"
+      }
+    ]
+  },
+  {
+    "store": "Sock It to Me",
+    "name": "Space Cats Women's Crew Socks",
+    "variant": "W0262",
+    "url": "https://www.sockittome.com/products/space-cats-womens-crew-socks-w0262?variant=44250482049182",
+    "price": 12.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.sockittome.com/products/space-cats-womens-crew-socks-w0262.js",
+    "variantId": "44250482049182",
+    "image": "img/variant-e78aa566ff2c903e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.sockittome.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 12.0,
+        "reference": null,
+        "source": "https://www.sockittome.com/products/space-cats-womens-crew-socks-w0262.js"
+      }
+    ]
+  },
+  {
+    "store": "Sock It to Me",
+    "name": "STRETCH-IT\u2122 Super Juicy Socks",
+    "variant": "S0082",
+    "url": "https://www.sockittome.com/products/stretch-it-super-juicy-socks-s0082?variant=44250478477470",
+    "price": 15.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:47+00:00",
+    "source": "https://www.sockittome.com/products/stretch-it-super-juicy-socks-s0082.js",
+    "variantId": "44250478477470",
+    "image": "img/variant-7cb3997c6d33276f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.sockittome.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:47+00:00",
+        "price": 15.0,
+        "reference": null,
+        "source": "https://www.sockittome.com/products/stretch-it-super-juicy-socks-s0082.js"
+      }
+    ]
+  },
+  {
+    "store": "Studs",
+    "name": "CZ Studs Set",
+    "variant": "Gold/Clear",
+    "url": "https://studs.com/products/cz-stud-fam?variant=31108830036077",
+    "price": 108.0,
+    "reference": 132.0,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://studs.com/products/cz-stud-fam.js",
+    "variantId": "31108830036077",
+    "image": "img/variant-21d7d7048cd6847b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://studs.com/collections/best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 108.0,
+        "reference": 132.0,
+        "source": "https://studs.com/products/cz-stud-fam.js"
+      }
+    ]
+  },
+  {
+    "store": "Studs",
+    "name": "Pave Hoop Set",
+    "variant": "Gold",
+    "url": "https://studs.com/products/pave-hoop-fam?variant=39562580852845",
+    "price": 148.0,
+    "reference": 180.0,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://studs.com/products/pave-hoop-fam.js",
+    "variantId": "39562580852845",
+    "image": "img/variant-7ecc64aae18f70bb.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://studs.com/collections/best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 148.0,
+        "reference": 180.0,
+        "source": "https://studs.com/products/pave-hoop-fam.js"
+      }
+    ]
+  },
+  {
+    "store": "Studs",
+    "name": "Slim Hoops Set",
+    "variant": "Gold",
+    "url": "https://studs.com/products/hoop-fam?variant=31109345116269",
+    "price": 138.0,
+    "reference": 168.0,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://studs.com/products/hoop-fam.js",
+    "variantId": "31109345116269",
+    "image": "img/variant-47f0f43d58df0ed6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://studs.com/collections/best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 138.0,
+        "reference": 168.0,
+        "source": "https://studs.com/products/hoop-fam.js"
+      }
+    ]
+  },
+  {
+    "store": "GSI Outdoors",
+    "name": "MicroLite 500 Twist",
+    "variant": "White",
+    "url": "https://gsioutdoors.com/products/microlite-500-twist-1?variant=43788008947944",
+    "price": 27.95,
+    "reference": null,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://gsioutdoors.com/products/microlite-500-twist-1.js",
+    "variantId": "43788008947944",
+    "image": "img/variant-bbc96969c312d241.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://gsioutdoors.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 27.95,
+        "reference": null,
+        "source": "https://gsioutdoors.com/products/microlite-500-twist-1.js"
+      }
+    ]
+  },
+  {
+    "store": "GSI Outdoors",
+    "name": "MicroLite 720 Twist",
+    "variant": "Orangeade",
+    "url": "https://gsioutdoors.com/products/microlite-720-twist?variant=43788009210088",
+    "price": 29.95,
+    "reference": null,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://gsioutdoors.com/products/microlite-720-twist.js",
+    "variantId": "43788009210088",
+    "image": "img/variant-656c66dc4aeae972.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://gsioutdoors.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 29.95,
+        "reference": null,
+        "source": "https://gsioutdoors.com/products/microlite-720-twist.js"
+      }
+    ]
+  },
+  {
+    "store": "GSI Outdoors",
+    "name": "Infinity Backpacker Mug",
+    "variant": "Forest",
+    "url": "https://gsioutdoors.com/products/infinity-backpacker-mug?variant=45093542592744",
+    "price": 14.95,
+    "reference": null,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://gsioutdoors.com/products/infinity-backpacker-mug.js",
+    "variantId": "45093542592744",
+    "image": "img/variant-cefcdaef814e2c03.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://gsioutdoors.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 14.95,
+        "reference": null,
+        "source": "https://gsioutdoors.com/products/infinity-backpacker-mug.js"
+      }
+    ]
+  },
+  {
+    "store": "GLDN",
+    "name": "Getty Bar Bracelet",
+    "variant": "14k Gold Fill / Smooth / 6-7\u2033",
+    "url": "https://gldn.com/products/byo-getty-bracelet?variant=33599867879555",
+    "price": 88.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://gldn.com/products/byo-getty-bracelet.js",
+    "variantId": "33599867879555",
+    "image": "img/variant-8f25d96b86a39928.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://gldn.com/collections/best-selling-bracelets",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 88.0,
+        "reference": null,
+        "source": "https://gldn.com/products/byo-getty-bracelet.js"
+      }
+    ]
+  },
+  {
+    "store": "GLDN",
+    "name": "Basquiat Bar Bracelet",
+    "variant": "14k Gold Fill / Smooth / 6-7\u2033",
+    "url": "https://gldn.com/products/byo-basquiat-bracelet?variant=33599868207235",
+    "price": 88.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://gldn.com/products/byo-basquiat-bracelet.js",
+    "variantId": "33599868207235",
+    "image": "img/variant-ad42e48ea9245894.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://gldn.com/collections/best-selling-bracelets",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 88.0,
+        "reference": null,
+        "source": "https://gldn.com/products/byo-basquiat-bracelet.js"
+      }
+    ]
+  },
+  {
+    "store": "GLDN",
+    "name": "Flora Mila Bracelet",
+    "variant": "14k Gold Fill / Aster / 6-7\u2033",
+    "url": "https://gldn.com/products/flora-mila-bracelet?variant=39701007204483",
+    "price": 78.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://gldn.com/products/flora-mila-bracelet.js",
+    "variantId": "39701007204483",
+    "image": "img/variant-6100d085997bb76d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://gldn.com/collections/best-selling-bracelets",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 78.0,
+        "reference": null,
+        "source": "https://gldn.com/products/flora-mila-bracelet.js"
+      }
+    ]
+  },
+  {
+    "store": "Megababe",
+    "name": "Thigh Rescue Anti-Friction Stick",
+    "variant": "010000",
+    "url": "https://megababebeauty.com/products/thigh-chafe?variant=1523142819867",
+    "price": 14.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://megababebeauty.com/products/thigh-chafe.js",
+    "variantId": "1523142819867",
+    "image": "img/variant-2b21351ca747824a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://megababebeauty.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 14.0,
+        "reference": null,
+        "source": "https://megababebeauty.com/products/thigh-chafe.js"
+      }
+    ]
+  },
+  {
+    "store": "Megababe",
+    "name": "Bust Dust",
+    "variant": "010001",
+    "url": "https://megababebeauty.com/products/bust-dust?variant=8197872287845",
+    "price": 16.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://megababebeauty.com/products/bust-dust.js",
+    "variantId": "8197872287845",
+    "image": "img/variant-d86e62f5ca6fb9df.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://megababebeauty.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 16.0,
+        "reference": null,
+        "source": "https://megababebeauty.com/products/bust-dust.js"
+      }
+    ]
+  },
+  {
+    "store": "Megababe",
+    "name": "Apr\u00e8s Shave",
+    "variant": "010071",
+    "url": "https://megababebeauty.com/products/apres-shave?variant=44126535286952",
+    "price": 14.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://megababebeauty.com/products/apres-shave.js",
+    "variantId": "44126535286952",
+    "image": "img/variant-3cd27fd02fc52fbb.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://megababebeauty.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 14.0,
+        "reference": null,
+        "source": "https://megababebeauty.com/products/apres-shave.js"
+      }
+    ]
+  },
+  {
+    "store": "Ridge",
+    "name": "Ridge Wallet - Atomic Purple",
+    "variant": "Atomic Purple",
+    "url": "https://ridge.com/products/atomic-purple?variant=43803029307466",
+    "price": 95.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://ridge.com/products/atomic-purple.js",
+    "variantId": "43803029307466",
+    "image": "img/variant-26f23fbb9bba5571.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ridge.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 95.0,
+        "reference": null,
+        "source": "https://ridge.com/products/atomic-purple.js"
+      }
+    ]
+  },
+  {
+    "store": "Ridge",
+    "name": "8mm Beveled Ring Set - Gunmetal",
+    "variant": "7",
+    "url": "https://ridge.com/products/gunmetal-beveled-ring?variant=40093237968970",
+    "price": 140.0,
+    "reference": 175.0,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://ridge.com/products/gunmetal-beveled-ring.js",
+    "variantId": "40093237968970",
+    "image": "img/variant-2e2e9b0b8dfb24b7.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ridge.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 140.0,
+        "reference": 175.0,
+        "source": "https://ridge.com/products/gunmetal-beveled-ring.js"
+      }
+    ]
+  },
+  {
+    "store": "Ridge",
+    "name": "Ridge KeyCase - Gunmetal",
+    "variant": "Gunmetal",
+    "url": "https://ridge.com/products/gunmetal-keycase?variant=39617009778762",
+    "price": 59.0,
+    "reference": 75.0,
+    "observed": "2026-11-30T02:58:06+00:00",
+    "source": "https://ridge.com/products/gunmetal-keycase.js",
+    "variantId": "39617009778762",
+    "image": "img/variant-0d8d61b649c6e562.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ridge.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:06+00:00",
+        "price": 59.0,
+        "reference": 75.0,
+        "source": "https://ridge.com/products/gunmetal-keycase.js"
+      }
+    ]
+  },
+  {
+    "store": "MOTHER",
+    "name": "The Mid Rise Dazzler Ankle - We The Animals",
+    "variant": "Medium Blue / 24",
+    "url": "https://www.motherdenim.com/products/the-mid-rise-dazzler-ankle-we-the-animals?variant=33147836498008",
+    "price": 238.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.motherdenim.com/products/the-mid-rise-dazzler-ankle-we-the-animals.js",
+    "variantId": "33147836498008",
+    "image": "img/variant-acb2fb7dbe267222.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.motherdenim.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 238.0,
+        "reference": null,
+        "source": "https://www.motherdenim.com/products/the-mid-rise-dazzler-ankle-we-the-animals.js"
+      }
+    ]
+  },
+  {
+    "store": "MOTHER",
+    "name": "The Hustler Roller Sneak - Heirloom",
+    "variant": "Dark Blue / 23",
+    "url": "https://www.motherdenim.com/products/the-hustler-roller-sneak-heirloom?variant=40144300867672",
+    "price": 258.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.motherdenim.com/products/the-hustler-roller-sneak-heirloom.js",
+    "variantId": "40144300867672",
+    "image": "img/variant-380425894b285eb3.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.motherdenim.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 258.0,
+        "reference": null,
+        "source": "https://www.motherdenim.com/products/the-hustler-roller-sneak-heirloom.js"
+      }
+    ]
+  },
+  {
+    "store": "MOTHER",
+    "name": "The Reifler - Early Blue",
+    "variant": "Early Blue / 24",
+    "url": "https://www.motherdenim.com/products/the-reifler-early-blue?variant=42251478597720",
+    "price": 288.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.motherdenim.com/products/the-reifler-early-blue.js",
+    "variantId": "42251478597720",
+    "image": "img/variant-8ad2a048bae82d5d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.motherdenim.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 288.0,
+        "reference": null,
+        "source": "https://www.motherdenim.com/products/the-reifler-early-blue.js"
+      }
+    ]
+  },
+  {
+    "store": "The M Jewelers",
+    "name": "The Nameplate Necklace",
+    "variant": "GOLD VERMEIL / 16\"",
+    "url": "https://themjewelersny.com/products/the-nameplate-necklace?variant=31398431195198",
+    "price": 98.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://themjewelersny.com/products/the-nameplate-necklace.js",
+    "variantId": "31398431195198",
+    "image": "img/variant-f278cdeee8dd6c15.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://themjewelersny.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 98.0,
+        "reference": null,
+        "source": "https://themjewelersny.com/products/the-nameplate-necklace.js"
+      }
+    ]
+  },
+  {
+    "store": "The M Jewelers",
+    "name": "The Pear Cut Studs",
+    "variant": "6x8MM",
+    "url": "https://themjewelersny.com/products/the-cz-pear-studs?variant=68116005388350",
+    "price": 48.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://themjewelersny.com/products/the-cz-pear-studs.js",
+    "variantId": "68116005388350",
+    "image": "img/variant-c4168b4dd4330031.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://themjewelersny.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 48.0,
+        "reference": null,
+        "source": "https://themjewelersny.com/products/the-cz-pear-studs.js"
+      }
+    ]
+  },
+  {
+    "store": "The M Jewelers",
+    "name": "The Pav\u00e9 Tennis Bracelet",
+    "variant": "SILVER / 6\"",
+    "url": "https://themjewelersny.com/products/the-pave-tennis-bracelet?variant=31408670441534",
+    "price": 72.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://themjewelersny.com/products/the-pave-tennis-bracelet.js",
+    "variantId": "31408670441534",
+    "image": "img/variant-8e340c8b4ea2ea93.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://themjewelersny.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 72.0,
+        "reference": null,
+        "source": "https://themjewelersny.com/products/the-pave-tennis-bracelet.js"
+      }
+    ]
+  },
+  {
+    "store": "Peace Coffee",
+    "name": "Birchwood",
+    "variant": "12oz / Whole Bean",
+    "url": "https://peacecoffee.com/products/birchwood-breakfast-blend?variant=50920825028926",
+    "price": 18.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://peacecoffee.com/products/birchwood-breakfast-blend.js",
+    "variantId": "50920825028926",
+    "image": "img/variant-ed9f5a5820609ea1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://peacecoffee.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 18.0,
+        "reference": null,
+        "source": "https://peacecoffee.com/products/birchwood-breakfast-blend.js"
+      }
+    ]
+  },
+  {
+    "store": "Peace Coffee",
+    "name": "Black Squirrel",
+    "variant": "12oz / Whole Bean",
+    "url": "https://peacecoffee.com/products/black-squirrel-espresso-blend?variant=50920828731710",
+    "price": 18.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://peacecoffee.com/products/black-squirrel-espresso-blend.js",
+    "variantId": "50920828731710",
+    "image": "img/variant-1e53f93839085753.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://peacecoffee.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 18.0,
+        "reference": null,
+        "source": "https://peacecoffee.com/products/black-squirrel-espresso-blend.js"
+      }
+    ]
+  },
+  {
+    "store": "Peace Coffee",
+    "name": "Guatemala",
+    "variant": "12oz / Whole Bean",
+    "url": "https://peacecoffee.com/products/guatemala-single-origin?variant=50920831680830",
+    "price": 18.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://peacecoffee.com/products/guatemala-single-origin.js",
+    "variantId": "50920831680830",
+    "image": "img/variant-902114a35f45163d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://peacecoffee.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 18.0,
+        "reference": null,
+        "source": "https://peacecoffee.com/products/guatemala-single-origin.js"
+      }
+    ]
+  },
+  {
+    "store": "RMS Beauty",
+    "name": "ReEvolve Radiance Locking Primer",
+    "variant": "Full-Size - 30ml",
+    "url": "https://www.rmsbeauty.com/products/re-evolve-radiance-locking-primer?variant=39484614639713",
+    "price": 45.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.rmsbeauty.com/products/re-evolve-radiance-locking-primer.js",
+    "variantId": "39484614639713",
+    "image": "img/variant-648e9b298dde3ba1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.rmsbeauty.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.rmsbeauty.com/products/re-evolve-radiance-locking-primer.js"
+      }
+    ]
+  },
+  {
+    "store": "RMS Beauty",
+    "name": "ReDimension Hydra Powder Blush",
+    "variant": "Full-Size / French Ros\u00e9",
+    "url": "https://www.rmsbeauty.com/products/redimension-hydra-powder-blush?variant=40045392461921",
+    "price": 38.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.rmsbeauty.com/products/redimension-hydra-powder-blush.js",
+    "variantId": "40045392461921",
+    "image": "img/variant-6eb5e495ed8a9592.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.rmsbeauty.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 38.0,
+        "reference": null,
+        "source": "https://www.rmsbeauty.com/products/redimension-hydra-powder-blush.js"
+      }
+    ]
+  },
+  {
+    "store": "RMS Beauty",
+    "name": "Supernatural Radiance Serum Broad Spectrum SPF 30 Sunscreen",
+    "variant": "light aura",
+    "url": "https://www.rmsbeauty.com/products/supernatural-radiance-serum-spf-30?variant=40866362032225",
+    "price": 49.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://www.rmsbeauty.com/products/supernatural-radiance-serum-spf-30.js",
+    "variantId": "40866362032225",
+    "image": "img/variant-84019b1362cfe4cb.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.rmsbeauty.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 49.0,
+        "reference": null,
+        "source": "https://www.rmsbeauty.com/products/supernatural-radiance-serum-spf-30.js"
+      }
+    ]
+  },
+  {
+    "store": "Rough Linen",
+    "name": "Orkney Linen Sheet Set",
+    "variant": "forest / twin / 1 standard fitted sheet + 1 flat sheet",
+    "url": "https://roughlinen.com/products/orkney-linen-sheet-set?variant=41055293177953",
+    "price": 395.0,
+    "reference": 436.0,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://roughlinen.com/products/orkney-linen-sheet-set.js",
+    "variantId": "41055293177953",
+    "image": "img/variant-2033fa36ae72c1f6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://roughlinen.com/collections/best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 395.0,
+        "reference": 436.0,
+        "source": "https://roughlinen.com/products/orkney-linen-sheet-set.js"
+      }
+    ]
+  },
+  {
+    "store": "Rough Linen",
+    "name": "The Original Linen Pinafore-Apron",
+    "variant": "forest / petite",
+    "url": "https://roughlinen.com/products/linen-pinafore?variant=41055748096097",
+    "price": 97.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://roughlinen.com/products/linen-pinafore.js",
+    "variantId": "41055748096097",
+    "image": "img/variant-2e941bfee385a3a8.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://roughlinen.com/collections/best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 97.0,
+        "reference": null,
+        "source": "https://roughlinen.com/products/linen-pinafore.js"
+      }
+    ]
+  },
+  {
+    "store": "Rough Linen",
+    "name": "St. Barts Linen Robe",
+    "variant": "off-white / M",
+    "url": "https://roughlinen.com/products/st-barts-linen-robe?variant=41055874908257",
+    "price": 188.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://roughlinen.com/products/st-barts-linen-robe.js",
+    "variantId": "41055874908257",
+    "image": "img/variant-e58a2d9e18185e96.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://roughlinen.com/collections/best-selling",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 188.0,
+        "reference": null,
+        "source": "https://roughlinen.com/products/st-barts-linen-robe.js"
+      }
+    ]
+  },
+  {
+    "store": "State Bicycle Co.",
+    "name": "Core-Line - Wulf",
+    "variant": "Extra Small (46 cm- Riders 5'0\"-5'4\") / Riser Bars",
+    "url": "https://statebicycle.com/products/wulf-core-line?variant=29508066050135",
+    "price": 395.0,
+    "reference": 449.99,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://statebicycle.com/products/wulf-core-line.js",
+    "variantId": "29508066050135",
+    "image": "img/variant-4dbbb4a198f72956.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://statebicycle.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 395.0,
+        "reference": 449.99,
+        "source": "https://statebicycle.com/products/wulf-core-line.js"
+      }
+    ]
+  },
+  {
+    "store": "State Bicycle Co.",
+    "name": "4130 - Matte Black / Mirror \u2013 (Fixed Gear / Single-Speed)",
+    "variant": "46 cm (Riders 5'3\"-5'6\") / Wide Riser Bars",
+    "url": "https://statebicycle.com/products/4130-matte-black-mirror-fixed-gear-single-speed?variant=39648911327319",
+    "price": 495.0,
+    "reference": 579.99,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://statebicycle.com/products/4130-matte-black-mirror-fixed-gear-single-speed.js",
+    "variantId": "39648911327319",
+    "image": "img/variant-ab1a834ff14e5059.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://statebicycle.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 495.0,
+        "reference": 579.99,
+        "source": "https://statebicycle.com/products/4130-matte-black-mirror-fixed-gear-single-speed.js"
+      }
+    ]
+  },
+  {
+    "store": "State Bicycle Co.",
+    "name": "4130 Road - Black & Metallic - (8-Speed)",
+    "variant": "52 cm (Riders 5'4\"-5'7\")",
+    "url": "https://statebicycle.com/products/4130-road-black-metallic?variant=27863824891991",
+    "price": 525.0,
+    "reference": 629.99,
+    "observed": "2026-11-30T02:58:06+00:00",
+    "source": "https://statebicycle.com/products/4130-road-black-metallic.js",
+    "variantId": "27863824891991",
+    "image": "img/variant-2873a08720dc5008.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://statebicycle.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:06+00:00",
+        "price": 525.0,
+        "reference": 629.99,
+        "source": "https://statebicycle.com/products/4130-road-black-metallic.js"
+      }
+    ]
+  },
+  {
+    "store": "Brightland",
+    "name": "The Artist Series Set",
+    "variant": "RD26-ARTIST-GIFTSET",
+    "url": "https://brightland.co/products/the-artist-series-set-2026?variant=44105076080703",
+    "price": 160.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://brightland.co/products/the-artist-series-set-2026.js",
+    "variantId": "44105076080703",
+    "image": "img/variant-f3f30ad0881eb35f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://brightland.co/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 160.0,
+        "reference": null,
+        "source": "https://brightland.co/products/the-artist-series-set-2026.js"
+      }
+    ]
+  },
+  {
+    "store": "Brightland",
+    "name": "The Duo Set",
+    "variant": "RD26-DUO-GIFTSET",
+    "url": "https://brightland.co/products/the-duo-set-2026?variant=44105071558719",
+    "price": 89.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://brightland.co/products/the-duo-set-2026.js",
+    "variantId": "44105071558719",
+    "image": "img/variant-cb1f82e25fe6c98c.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://brightland.co/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 89.0,
+        "reference": null,
+        "source": "https://brightland.co/products/the-duo-set-2026.js"
+      }
+    ]
+  },
+  {
+    "store": "Brightland",
+    "name": "The Mini Olive Oil Set",
+    "variant": "MINI-GIFTSET",
+    "url": "https://brightland.co/products/the-mini-olive-oil-set?variant=42467957014591",
+    "price": 89.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://brightland.co/products/the-mini-olive-oil-set.js",
+    "variantId": "42467957014591",
+    "image": "img/variant-25e0a508b4153606.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://brightland.co/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 89.0,
+        "reference": null,
+        "source": "https://brightland.co/products/the-mini-olive-oil-set.js"
+      }
+    ]
+  },
+  {
+    "store": "JVN Hair",
+    "name": "Trusted Trio Travel Essentials",
+    "variant": "3002126",
+    "url": "https://jvnhair.com/products/trusted-trio-travel-essentials?variant=45024747389117",
+    "price": 42.0,
+    "reference": 62.0,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://jvnhair.com/products/trusted-trio-travel-essentials.js",
+    "variantId": "45024747389117",
+    "image": "img/variant-99f841219a3a674b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://jvnhair.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 42.0,
+        "reference": 62.0,
+        "source": "https://jvnhair.com/products/trusted-trio-travel-essentials.js"
+      }
+    ]
+  },
+  {
+    "store": "JVN Hair",
+    "name": "Complete Air Dry Cream",
+    "variant": "3001192",
+    "url": "https://jvnhair.com/products/complete-air-dry-cream?variant=40357339889853",
+    "price": 28.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://jvnhair.com/products/complete-air-dry-cream.js",
+    "variantId": "40357339889853",
+    "image": "img/variant-9cbe5ddc4479a577.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://jvnhair.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 28.0,
+        "reference": null,
+        "source": "https://jvnhair.com/products/complete-air-dry-cream.js"
+      }
+    ]
+  },
+  {
+    "store": "JVN Hair",
+    "name": "Instant Style To-Go Kit",
+    "variant": "3005068",
+    "url": "https://jvnhair.com/products/instant-style-to-go-kit?variant=48340745945277",
+    "price": 28.0,
+    "reference": 43.0,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://jvnhair.com/products/instant-style-to-go-kit.js",
+    "variantId": "48340745945277",
+    "image": "img/variant-29c3b5ebb34bcb71.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://jvnhair.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 28.0,
+        "reference": 43.0,
+        "source": "https://jvnhair.com/products/instant-style-to-go-kit.js"
+      }
+    ]
+  },
+  {
+    "store": "Oaktown Spice Shop",
+    "name": "Umami Sea Salt",
+    "variant": "1/2 cup jar",
+    "url": "https://oaktownspiceshop.com/products/umami-sea-salt?variant=903706387",
+    "price": 12.75,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://oaktownspiceshop.com/products/umami-sea-salt.js",
+    "variantId": "903706387",
+    "image": "img/variant-bee3878277b23225.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://oaktownspiceshop.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 12.75,
+        "reference": null,
+        "source": "https://oaktownspiceshop.com/products/umami-sea-salt.js"
+      }
+    ]
+  },
+  {
+    "store": "Oaktown Spice Shop",
+    "name": "Persian Lime Curry Rub",
+    "variant": "1/2 cup jar",
+    "url": "https://oaktownspiceshop.com/products/persian-lime-curry-rub?variant=898802287",
+    "price": 9.75,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://oaktownspiceshop.com/products/persian-lime-curry-rub.js",
+    "variantId": "898802287",
+    "image": "img/variant-f632f1f2ae9fead5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://oaktownspiceshop.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 9.75,
+        "reference": null,
+        "source": "https://oaktownspiceshop.com/products/persian-lime-curry-rub.js"
+      }
+    ]
+  },
+  {
+    "store": "Oaktown Spice Shop",
+    "name": "Paprika, Spanish Smoked",
+    "variant": "1/2 cup jar",
+    "url": "https://oaktownspiceshop.com/products/paprika-spanish-smoked?variant=858367743",
+    "price": 8.75,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://oaktownspiceshop.com/products/paprika-spanish-smoked.js",
+    "variantId": "858367743",
+    "image": "img/variant-c767a4d6582fd203.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://oaktownspiceshop.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 8.75,
+        "reference": null,
+        "source": "https://oaktownspiceshop.com/products/paprika-spanish-smoked.js"
+      }
+    ]
+  },
+  {
+    "store": "Little Bipsy",
+    "name": "Short Sleeve Hoodie - Black",
+    "variant": "0-3M",
+    "url": "https://littlebipsy.com/products/short-sleeve-hoodie-black?variant=43639369007169",
+    "price": 27.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://littlebipsy.com/products/short-sleeve-hoodie-black.js",
+    "variantId": "43639369007169",
+    "image": "img/variant-79c43ea5f7eb6fbf.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://littlebipsy.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 27.0,
+        "reference": null,
+        "source": "https://littlebipsy.com/products/short-sleeve-hoodie-black.js"
+      }
+    ]
+  },
+  {
+    "store": "Little Bipsy",
+    "name": "Sock 3-Pack - Mix",
+    "variant": "PREEMIE",
+    "url": "https://littlebipsy.com/products/sock-3-pack-mix?variant=43090880856129",
+    "price": 18.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:49+00:00",
+    "source": "https://littlebipsy.com/products/sock-3-pack-mix.js",
+    "variantId": "43090880856129",
+    "image": "img/variant-3cd6c4a3159b98c5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://littlebipsy.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:49+00:00",
+        "price": 18.0,
+        "reference": null,
+        "source": "https://littlebipsy.com/products/sock-3-pack-mix.js"
+      }
+    ]
+  },
+  {
+    "store": "Little Bipsy",
+    "name": "Elevated Crewneck - Light Heather Grey",
+    "variant": "0-3M",
+    "url": "https://littlebipsy.com/products/elevated-crewneck-grey?variant=43275851825217",
+    "price": 28.0,
+    "reference": 36.0,
+    "observed": "2026-11-30T02:57:49+00:00",
+    "source": "https://littlebipsy.com/products/elevated-crewneck-grey.js",
+    "variantId": "43275851825217",
+    "image": "img/variant-db5fe6b781aacefc.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://littlebipsy.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:49+00:00",
+        "price": 28.0,
+        "reference": 36.0,
+        "source": "https://littlebipsy.com/products/elevated-crewneck-grey.js"
+      }
+    ]
+  },
+  {
+    "store": "Sunday Citizen",
+    "name": "Snug Blanket Hoodie",
+    "variant": "Deep Burgundy / One Size",
+    "url": "https://sundaycitizen.co/products/snug-blanket-hoodie?variant=53972348666219",
+    "price": 63.0,
+    "reference": 90.0,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://sundaycitizen.co/products/snug-blanket-hoodie.js",
+    "variantId": "53972348666219",
+    "image": "img/variant-2f93055ae0443b5f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sundaycitizen.co/collections/apparel-best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 63.0,
+        "reference": 90.0,
+        "source": "https://sundaycitizen.co/products/snug-blanket-hoodie.js"
+      }
+    ]
+  },
+  {
+    "store": "Sunday Citizen",
+    "name": "Muslin Cotton Kimono",
+    "variant": "Clear White / XL/XXL",
+    "url": "https://sundaycitizen.co/products/muslin-cotton-kimono?variant=41213914710114",
+    "price": 76.3,
+    "reference": 109.0,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://sundaycitizen.co/products/muslin-cotton-kimono.js",
+    "variantId": "41213914710114",
+    "image": "img/variant-8e3b3cb922e36c6b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sundaycitizen.co/collections/apparel-best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 76.3,
+        "reference": 109.0,
+        "source": "https://sundaycitizen.co/products/muslin-cotton-kimono.js"
+      }
+    ]
+  },
+  {
+    "store": "Sunday Citizen",
+    "name": "Light French Terry Lounge Pant",
+    "variant": "Sahara Tan / M",
+    "url": "https://sundaycitizen.co/products/organic-french-terry-lounge-pant?variant=53134302609771",
+    "price": 57.0,
+    "reference": 95.0,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://sundaycitizen.co/products/organic-french-terry-lounge-pant.js",
+    "variantId": "53134302609771",
+    "image": "img/variant-487ba80f47d5e998.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sundaycitizen.co/collections/apparel-best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 57.0,
+        "reference": 95.0,
+        "source": "https://sundaycitizen.co/products/organic-french-terry-lounge-pant.js"
+      }
+    ]
+  },
+  {
+    "store": "Kammok",
+    "name": "Crosswing",
+    "variant": "7 Ft / Charcoal Gray",
+    "url": "https://kammok.com/products/crosswing-instant-car-awning?variant=40185019662390",
+    "price": 999.95,
+    "reference": 1299.95,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://kammok.com/products/crosswing-instant-car-awning.js",
+    "variantId": "40185019662390",
+    "image": "img/variant-4d4bc34475709983.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kammok.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 999.95,
+        "reference": 1299.95,
+        "source": "https://kammok.com/products/crosswing-instant-car-awning.js"
+      }
+    ]
+  },
+  {
+    "store": "Kammok",
+    "name": "Swiftlet",
+    "variant": "Limestone White",
+    "url": "https://kammok.com/products/swiftlet-portable-hammock-stand?variant=42815877283894",
+    "price": 289.95,
+    "reference": 339.95,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://kammok.com/products/swiftlet-portable-hammock-stand.js",
+    "variantId": "42815877283894",
+    "image": "img/variant-f53ae2805ebbb953.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kammok.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 289.95,
+        "reference": 339.95,
+        "source": "https://kammok.com/products/swiftlet-portable-hammock-stand.js"
+      }
+    ]
+  },
+  {
+    "store": "Kammok",
+    "name": "Field Blanket",
+    "variant": "Mist Blue",
+    "url": "https://kammok.com/products/field-camping-blanket?variant=19072331218998",
+    "price": 71.97,
+    "reference": 119.95,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://kammok.com/products/field-camping-blanket.js",
+    "variantId": "19072331218998",
+    "image": "img/variant-933496fc69743f03.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kammok.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 71.97,
+        "reference": 119.95,
+        "source": "https://kammok.com/products/field-camping-blanket.js"
+      }
+    ]
+  },
+  {
+    "store": "Sigma Beauty",
+    "name": "F80 Flat Kabuki\u2122 Brush",
+    "variant": "F80-1",
+    "url": "https://sigmabeauty.com/products/f80-flatkabuki-chrome?variant=43062640246937",
+    "price": 19.0,
+    "reference": 38.0,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://sigmabeauty.com/products/f80-flatkabuki-chrome.js",
+    "variantId": "43062640246937",
+    "image": "img/variant-7f373b30b7530ea7.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sigmabeauty.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 19.0,
+        "reference": 38.0,
+        "source": "https://sigmabeauty.com/products/f80-flatkabuki-chrome.js"
+      }
+    ]
+  },
+  {
+    "store": "Sigma Beauty",
+    "name": "F43 Soft Angled Cheek Brush",
+    "variant": "F43",
+    "url": "https://sigmabeauty.com/products/f43-soft-angled-cheek?variant=43843930882201",
+    "price": 18.0,
+    "reference": 36.0,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://sigmabeauty.com/products/f43-soft-angled-cheek.js",
+    "variantId": "43843930882201",
+    "image": "img/variant-35cb4321e14dafaa.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sigmabeauty.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 18.0,
+        "reference": 36.0,
+        "source": "https://sigmabeauty.com/products/f43-soft-angled-cheek.js"
+      }
+    ]
+  },
+  {
+    "store": "Sigma Beauty",
+    "name": "F11 Soft Sculpt Brush",
+    "variant": "F11",
+    "url": "https://sigmabeauty.com/products/f11-soft-sculpt?variant=43843927867545",
+    "price": 18.0,
+    "reference": 36.0,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://sigmabeauty.com/products/f11-soft-sculpt.js",
+    "variantId": "43843927867545",
+    "image": "img/variant-7c9e2f5e91a3ad02.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://sigmabeauty.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 18.0,
+        "reference": 36.0,
+        "source": "https://sigmabeauty.com/products/f11-soft-sculpt.js"
+      }
+    ]
+  },
+  {
+    "store": "Versed",
+    "name": "Day Dissolve",
+    "variant": "2.3 oz",
+    "url": "https://versedskin.com/products/day-dissolve?variant=40842226171939",
+    "price": 29.5,
+    "reference": 31.0,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://versedskin.com/products/day-dissolve.js",
+    "variantId": "40842226171939",
+    "image": "img/variant-985deb33c8917db1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://versedskin.com/collections/add-a-best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 29.5,
+        "reference": 31.0,
+        "source": "https://versedskin.com/products/day-dissolve.js"
+      }
+    ]
+  },
+  {
+    "store": "Versed",
+    "name": "Dew Point",
+    "variant": "V013-01-0000-02",
+    "url": "https://versedskin.com/products/dew-point?variant=40674410561571",
+    "price": 14.99,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://versedskin.com/products/dew-point.js",
+    "variantId": "40674410561571",
+    "image": "img/variant-b85bcc699ccbbf23.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://versedskin.com/collections/add-a-best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 14.99,
+        "reference": null,
+        "source": "https://versedskin.com/products/dew-point.js"
+      }
+    ]
+  },
+  {
+    "store": "Versed",
+    "name": "Press Restart",
+    "variant": "V040-01-0000-02",
+    "url": "https://versedskin.com/products/press-restart-lotion?variant=40674412265507",
+    "price": 17.99,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://versedskin.com/products/press-restart-lotion.js",
+    "variantId": "40674412265507",
+    "image": "img/variant-0e67b94088f2ba5d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://versedskin.com/collections/add-a-best-seller",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 17.99,
+        "reference": null,
+        "source": "https://versedskin.com/products/press-restart-lotion.js"
+      }
+    ]
+  },
+  {
+    "store": "Nooworks",
+    "name": "Workwear Jacket Wolverine",
+    "variant": "XS / Wolverine",
+    "url": "https://nooworks.com/products/canvas-jacket-wolverine?variant=67979357716611",
+    "price": 266.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://nooworks.com/products/canvas-jacket-wolverine.js",
+    "variantId": "67979357716611",
+    "image": "img/variant-859bbd346bebd67a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://nooworks.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 266.0,
+        "reference": null,
+        "source": "https://nooworks.com/products/canvas-jacket-wolverine.js"
+      }
+    ]
+  },
+  {
+    "store": "Nooworks",
+    "name": "The Diner Puzzle",
+    "variant": "LEPUZZ-009",
+    "url": "https://nooworks.com/products/the-diner-puzzle?variant=68288387678339",
+    "price": 42.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://nooworks.com/products/the-diner-puzzle.js",
+    "variantId": "68288387678339",
+    "image": "img/variant-c83cfbe46a735b24.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://nooworks.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://nooworks.com/products/the-diner-puzzle.js"
+      }
+    ]
+  },
+  {
+    "store": "Nooworks",
+    "name": "Twill Shorty Jacket Sondler Cat",
+    "variant": "XS / Sondler Cat",
+    "url": "https://nooworks.com/products/twill-shorty-jacket-sondler-cat?variant=46325566537859",
+    "price": 218.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://nooworks.com/products/twill-shorty-jacket-sondler-cat.js",
+    "variantId": "46325566537859",
+    "image": "img/variant-33e7545c76002753.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://nooworks.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 218.0,
+        "reference": null,
+        "source": "https://nooworks.com/products/twill-shorty-jacket-sondler-cat.js"
+      }
+    ]
+  },
+  {
+    "store": "Birdies",
+    "name": "The Starling - Black Velvet",
+    "variant": "6",
+    "url": "https://birdies.com/products/womens-flats-new-starling-black-velvet?variant=40858180288592",
+    "price": 104.0,
+    "reference": 130.0,
+    "observed": "2026-11-30T02:57:49+00:00",
+    "source": "https://birdies.com/products/womens-flats-new-starling-black-velvet.js",
+    "variantId": "40858180288592",
+    "image": "img/variant-b7aaa20036a3187d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://birdies.com/collections/best-selling-womens-shoes",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:49+00:00",
+        "price": 104.0,
+        "reference": 130.0,
+        "source": "https://birdies.com/products/womens-flats-new-starling-black-velvet.js"
+      }
+    ]
+  },
+  {
+    "store": "Birdies",
+    "name": "The Hummingbird Mary Jane - Tan Openweave",
+    "variant": "6",
+    "url": "https://birdies.com/products/womens-flats-hummingbird-tan-openweave?variant=41140456456272",
+    "price": 128.0,
+    "reference": 160.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://birdies.com/products/womens-flats-hummingbird-tan-openweave.js",
+    "variantId": "41140456456272",
+    "image": "img/variant-aa0d8cbffd8a6f62.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://birdies.com/collections/best-selling-womens-shoes",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 128.0,
+        "reference": 160.0,
+        "source": "https://birdies.com/products/womens-flats-hummingbird-tan-openweave.js"
+      }
+    ]
+  },
+  {
+    "store": "Birdies",
+    "name": "The Hummingbird - Noir Leather",
+    "variant": "5",
+    "url": "https://birdies.com/products/womens-flats-hummingbird-noir-leather?variant=40151312760912",
+    "price": 150.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://birdies.com/products/womens-flats-hummingbird-noir-leather.js",
+    "variantId": "40151312760912",
+    "image": "img/variant-edc5fdb5e8dcf58e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://birdies.com/collections/best-selling-womens-shoes",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 150.0,
+        "reference": null,
+        "source": "https://birdies.com/products/womens-flats-hummingbird-noir-leather.js"
+      }
+    ]
+  },
+  {
+    "store": "Crankbrothers",
+    "name": "M20",
+    "variant": "Gold",
+    "url": "https://crankbrothers.com/products/m20?variant=32611783016544",
+    "price": 42.99,
+    "reference": null,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://crankbrothers.com/products/m20.js",
+    "variantId": "32611783016544",
+    "image": "img/variant-25be2e13a6a492e5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://crankbrothers.com/collections/best-sellers-in-stock",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 42.99,
+        "reference": null,
+        "source": "https://crankbrothers.com/products/m20.js"
+      }
+    ]
+  },
+  {
+    "store": "Crankbrothers",
+    "name": "M19",
+    "variant": "Gold",
+    "url": "https://crankbrothers.com/products/m19?variant=53958754055",
+    "price": 39.99,
+    "reference": null,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://crankbrothers.com/products/m19.js",
+    "variantId": "53958754055",
+    "image": "img/variant-1970b186335ce137.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://crankbrothers.com/collections/best-sellers-in-stock",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 39.99,
+        "reference": null,
+        "source": "https://crankbrothers.com/products/m19.js"
+      }
+    ]
+  },
+  {
+    "store": "Crankbrothers",
+    "name": "Stamp 1 Gen 2 Large Composite Flat Pedals",
+    "variant": "Black",
+    "url": "https://crankbrothers.com/products/stamp-1-gen-2-large?variant=39728703963232",
+    "price": 64.99,
+    "reference": null,
+    "observed": "2026-11-30T02:58:06+00:00",
+    "source": "https://crankbrothers.com/products/stamp-1-gen-2-large.js",
+    "variantId": "39728703963232",
+    "image": "img/variant-cd22ee517b4ee8a2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://crankbrothers.com/collections/best-sellers-in-stock",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:06+00:00",
+        "price": 64.99,
+        "reference": null,
+        "source": "https://crankbrothers.com/products/stamp-1-gen-2-large.js"
+      }
+    ]
+  },
+  {
+    "store": "DL1961",
+    "name": "Bridget Boot High Rise Instasculpt\u2122 33\" Jeans | Hail",
+    "variant": "23 / Hail",
+    "url": "https://www.dl1961.com/products/bridget-mid-rise-bootcut-33-hail?variant=12435760021603",
+    "price": 239.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.dl1961.com/products/bridget-mid-rise-bootcut-33-hail.js",
+    "variantId": "12435760021603",
+    "image": "img/variant-bea0edeb72fde812.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.dl1961.com/collections/best-selling-products",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 239.0,
+        "reference": null,
+        "source": "https://www.dl1961.com/products/bridget-mid-rise-bootcut-33-hail.js"
+      }
+    ]
+  },
+  {
+    "store": "DL1961",
+    "name": "Brady Slim | Birch",
+    "variant": "2 / Birch",
+    "url": "https://www.dl1961.com/products/brady-b-slim-birch?variant=33013717303395",
+    "price": 45.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:47+00:00",
+    "source": "https://www.dl1961.com/products/brady-b-slim-birch.js",
+    "variantId": "33013717303395",
+    "image": "img/variant-51b9e1afbad8737f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.dl1961.com/collections/best-selling-products",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:47+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.dl1961.com/products/brady-b-slim-birch.js"
+      }
+    ]
+  },
+  {
+    "store": "DL1961",
+    "name": "Brady Slim Jeans | Ferret",
+    "variant": "2 / Ferret",
+    "url": "https://www.dl1961.com/products/brady-b-slim-ferret?variant=33013718188131",
+    "price": 49.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:47+00:00",
+    "source": "https://www.dl1961.com/products/brady-b-slim-ferret.js",
+    "variantId": "33013718188131",
+    "image": "img/variant-2ef340d67a5a8a03.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.dl1961.com/collections/best-selling-products",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:47+00:00",
+        "price": 49.0,
+        "reference": null,
+        "source": "https://www.dl1961.com/products/brady-b-slim-ferret.js"
+      }
+    ]
+  },
+  {
+    "store": "Kizik",
+    "name": "Men's Athens - Blackout",
+    "variant": "Standard / 4.5",
+    "url": "https://kizik.com/products/mens-athens-blackout?variant=40483799695517",
+    "price": 64.99,
+    "reference": 129.95,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://kizik.com/products/mens-athens-blackout.js",
+    "variantId": "40483799695517",
+    "image": "img/variant-3fab85d12f6864e1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kizik.com/collections/mens-top-styles",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 64.99,
+        "reference": 129.95,
+        "source": "https://kizik.com/products/mens-athens-blackout.js"
+      }
+    ]
+  },
+  {
+    "store": "Kizik",
+    "name": "Men's Lima - Black",
+    "variant": "Standard / 5.5",
+    "url": "https://kizik.com/products/mens-lima-black?variant=40485656920221",
+    "price": 59.99,
+    "reference": 109.95,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://kizik.com/products/mens-lima-black.js",
+    "variantId": "40485656920221",
+    "image": "img/variant-ceff463aa402131a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kizik.com/collections/mens-top-styles",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 59.99,
+        "reference": 109.95,
+        "source": "https://kizik.com/products/mens-lima-black.js"
+      }
+    ]
+  },
+  {
+    "store": "Kizik",
+    "name": "Women's Milan - Bone",
+    "variant": "Standard / 10.5",
+    "url": "https://kizik.com/products/womens-milan-bone?variant=43853735624861",
+    "price": 49.99,
+    "reference": 119.99,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://kizik.com/products/womens-milan-bone.js",
+    "variantId": "43853735624861",
+    "image": "img/variant-35eaa2b9adacb406.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://kizik.com/collections/mens-top-styles",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 49.99,
+        "reference": 119.99,
+        "source": "https://kizik.com/products/womens-milan-bone.js"
+      }
+    ]
+  },
+  {
+    "store": "Rumpl",
+    "name": "Original Puffy Blanket - Grand Teton",
+    "variant": "1-Person",
+    "url": "https://rumpl.com/products/original-puffy-blanket-grand-teton-national-park?variant=52777586196843",
+    "price": 74.96,
+    "reference": 99.95,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://rumpl.com/products/original-puffy-blanket-grand-teton-national-park.js",
+    "variantId": "52777586196843",
+    "image": "img/variant-172573a6ac74cae4.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://rumpl.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 74.96,
+        "reference": 99.95,
+        "source": "https://rumpl.com/products/original-puffy-blanket-grand-teton-national-park.js"
+      }
+    ]
+  },
+  {
+    "store": "Rumpl",
+    "name": "Pack Mat - Puzzled Blue",
+    "variant": "Large",
+    "url": "https://rumpl.com/products/pack-mat-puzzled-blue?variant=53375266914667",
+    "price": 52.46,
+    "reference": 69.95,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://rumpl.com/products/pack-mat-puzzled-blue.js",
+    "variantId": "53375266914667",
+    "image": "img/variant-f8ee9ab67a2a706e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://rumpl.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 52.46,
+        "reference": 69.95,
+        "source": "https://rumpl.com/products/pack-mat-puzzled-blue.js"
+      }
+    ]
+  },
+  {
+    "store": "Rumpl",
+    "name": "Gametime Puffy Blanket - Blue / Blue",
+    "variant": "Stadium",
+    "url": "https://rumpl.com/products/gametime-puffy-blanket-blue?variant=53375263015275",
+    "price": 99.95,
+    "reference": null,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://rumpl.com/products/gametime-puffy-blanket-blue.js",
+    "variantId": "53375263015275",
+    "image": "img/variant-15b2ef1a7f275e41.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://rumpl.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 99.95,
+        "reference": null,
+        "source": "https://rumpl.com/products/gametime-puffy-blanket-blue.js"
+      }
+    ]
+  },
+  {
+    "store": "Flamingo Estate",
+    "name": "Heirloom Tomato Candle",
+    "variant": "CA00003",
+    "url": "https://flamingoestate.com/products/roma-heirloom-tomato-soy-wax-candle?variant=41922573467816",
+    "price": 68.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://flamingoestate.com/products/roma-heirloom-tomato-soy-wax-candle.js",
+    "variantId": "41922573467816",
+    "image": "img/variant-56f28b8a02a55598.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://flamingoestate.com/collections/essentials",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 68.0,
+        "reference": null,
+        "source": "https://flamingoestate.com/products/roma-heirloom-tomato-soy-wax-candle.js"
+      }
+    ]
+  },
+  {
+    "store": "Flamingo Estate",
+    "name": "Heritage Extra Virgin Olive Oil",
+    "variant": "PA00009",
+    "url": "https://flamingoestate.com/products/heritage-extra-virgin-olive-oil?variant=41551252947112",
+    "price": 50.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://flamingoestate.com/products/heritage-extra-virgin-olive-oil.js",
+    "variantId": "41551252947112",
+    "image": "img/variant-8fe71b40103c14c1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://flamingoestate.com/collections/essentials",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 50.0,
+        "reference": null,
+        "source": "https://flamingoestate.com/products/heritage-extra-virgin-olive-oil.js"
+      }
+    ]
+  },
+  {
+    "store": "Flamingo Estate",
+    "name": "The Tablemates",
+    "variant": "Standard Box",
+    "url": "https://flamingoestate.com/products/the-tablemates?variant=47902050123944",
+    "price": 92.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://flamingoestate.com/products/the-tablemates.js",
+    "variantId": "47902050123944",
+    "image": "img/variant-8ff95c9a9b9f006e.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://flamingoestate.com/collections/essentials",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 92.0,
+        "reference": null,
+        "source": "https://flamingoestate.com/products/the-tablemates.js"
+      }
+    ]
+  },
+  {
+    "store": "N\u00e9cessaire",
+    "name": "The Body Retinol | 0.1% Retinol",
+    "variant": "Fragrance-Free / 150 ml",
+    "url": "https://necessaire.com/products/the-body-retinol?variant=40158138925169",
+    "price": 65.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://necessaire.com/products/the-body-retinol.js",
+    "variantId": "40158138925169",
+    "image": "img/variant-c8cc30bb6e60ce95.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://necessaire.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 65.0,
+        "reference": null,
+        "source": "https://necessaire.com/products/the-body-retinol.js"
+      }
+    ]
+  },
+  {
+    "store": "N\u00e9cessaire",
+    "name": "The Body Lotion 450 ml | Multi-Peptide",
+    "variant": "Fragrance-Free / 450 ml",
+    "url": "https://necessaire.com/products/the-body-lotion-450-ml-multi-peptide?variant=41316236066929",
+    "price": 52.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://necessaire.com/products/the-body-lotion-450-ml-multi-peptide.js",
+    "variantId": "41316236066929",
+    "image": "img/variant-8f14063a7b4d53ab.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://necessaire.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 52.0,
+        "reference": null,
+        "source": "https://necessaire.com/products/the-body-lotion-450-ml-multi-peptide.js"
+      }
+    ]
+  },
+  {
+    "store": "N\u00e9cessaire",
+    "name": "The Body Wash | Multi-Oil",
+    "variant": "Eucalyptus / 500 ml",
+    "url": "https://necessaire.com/products/the-body-wash-pump-eucalyptus?variant=41467975434353",
+    "price": 42.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://necessaire.com/products/the-body-wash-pump-eucalyptus.js",
+    "variantId": "41467975434353",
+    "image": "img/variant-dddd35d2d50b0d93.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://necessaire.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://necessaire.com/products/the-body-wash-pump-eucalyptus.js"
+      }
+    ]
+  },
+  {
+    "store": "Citizens of Humanity",
+    "name": "Adler Slim Cotton Silk Denim in Indio",
+    "variant": "28 / Indio / 30\"",
+    "url": "https://citizensofhumanity.com/products/adler-slim-cotton-silk-denim-indio?variant=48261257003206",
+    "price": 248.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://citizensofhumanity.com/products/adler-slim-cotton-silk-denim-indio.js",
+    "variantId": "48261257003206",
+    "image": "img/variant-c18de161c04aa741.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://citizensofhumanity.com/collections/mens-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 248.0,
+        "reference": null,
+        "source": "https://citizensofhumanity.com/products/adler-slim-cotton-silk-denim-indio.js"
+      }
+    ]
+  },
+  {
+    "store": "Citizens of Humanity",
+    "name": "Elijah Straight Cotton Silk Denim in Indio",
+    "variant": "28 / Indio / 30\"",
+    "url": "https://citizensofhumanity.com/products/elijah-straight-cotton-silk-denim-indio?variant=48261459771590",
+    "price": 268.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://citizensofhumanity.com/products/elijah-straight-cotton-silk-denim-indio.js",
+    "variantId": "48261459771590",
+    "image": "img/variant-f55084941a3b766d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://citizensofhumanity.com/collections/mens-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 268.0,
+        "reference": null,
+        "source": "https://citizensofhumanity.com/products/elijah-straight-cotton-silk-denim-indio.js"
+      }
+    ]
+  },
+  {
+    "store": "Citizens of Humanity",
+    "name": "Everyday Short Sleeve Tee in White",
+    "variant": "M / White",
+    "url": "https://citizensofhumanity.com/products/everyday-short-sleeve-tee-white?variant=44562870337734",
+    "price": 98.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://citizensofhumanity.com/products/everyday-short-sleeve-tee-white.js",
+    "variantId": "44562870337734",
+    "image": "img/variant-e8529a7bbddec2db.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://citizensofhumanity.com/collections/mens-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 98.0,
+        "reference": null,
+        "source": "https://citizensofhumanity.com/products/everyday-short-sleeve-tee-white.js"
+      }
+    ]
+  },
+  {
+    "store": "Kopari",
+    "name": "Sun Shield Body Glow Sunscreen SPF 50",
+    "variant": "SSG-R150",
+    "url": "https://koparibeauty.com/products/sun-shield-body-glow-broad-spectrum-spf-50-sunscreen?variant=39633045061719",
+    "price": 42.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://koparibeauty.com/products/sun-shield-body-glow-broad-spectrum-spf-50-sunscreen.js",
+    "variantId": "39633045061719",
+    "image": "img/variant-81ec15a4af4968f3.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://koparibeauty.com/collections/2022-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://koparibeauty.com/products/sun-shield-body-glow-broad-spectrum-spf-50-sunscreen.js"
+      }
+    ]
+  },
+  {
+    "store": "Kopari",
+    "name": "Ultra Restore Body Butter",
+    "variant": "OG Coconut",
+    "url": "https://koparibeauty.com/products/ultra-restore-body-butter-with-hyaluronic-acid?variant=39975605928023",
+    "price": 42.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://koparibeauty.com/products/ultra-restore-body-butter-with-hyaluronic-acid.js",
+    "variantId": "39975605928023",
+    "image": "img/variant-0e1eb96627e4fc01.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://koparibeauty.com/collections/2022-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://koparibeauty.com/products/ultra-restore-body-butter-with-hyaluronic-acid.js"
+      }
+    ]
+  },
+  {
+    "store": "Kopari",
+    "name": "Pink Glow Exfoliating Body Polish",
+    "variant": "PGS-0236",
+    "url": "https://koparibeauty.com/products/pink-glow-exfoliating-body-polish?variant=39974363234391",
+    "price": 39.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://koparibeauty.com/products/pink-glow-exfoliating-body-polish.js",
+    "variantId": "39974363234391",
+    "image": "img/variant-fc49b028802890cb.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://koparibeauty.com/collections/2022-best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 39.0,
+        "reference": null,
+        "source": "https://koparibeauty.com/products/pink-glow-exfoliating-body-polish.js"
+      }
+    ]
+  },
+  {
+    "store": "Spicewalla",
+    "name": "Classic Chicken Seasoning",
+    "variant": "Big Tin",
+    "url": "https://spicewallabrand.com/products/classic-chicken-seasoning?variant=41364794277946",
+    "price": 8.99,
+    "reference": 11.99,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://spicewallabrand.com/products/classic-chicken-seasoning.js",
+    "variantId": "41364794277946",
+    "image": "img/variant-68d7e315bfbfe4da.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://spicewallabrand.com/collections/best-selling-blends",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 8.99,
+        "reference": 11.99,
+        "source": "https://spicewallabrand.com/products/classic-chicken-seasoning.js"
+      }
+    ]
+  },
+  {
+    "store": "Spicewalla",
+    "name": "Jugaad It!",
+    "variant": "Big Tin",
+    "url": "https://spicewallabrand.com/products/jugaad-it?variant=41285267423290",
+    "price": 8.99,
+    "reference": 11.99,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://spicewallabrand.com/products/jugaad-it.js",
+    "variantId": "41285267423290",
+    "image": "img/variant-1f85212ed61b8450.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://spicewallabrand.com/collections/best-selling-blends",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 8.99,
+        "reference": 11.99,
+        "source": "https://spicewallabrand.com/products/jugaad-it.js"
+      }
+    ]
+  },
+  {
+    "store": "Spicewalla",
+    "name": "Chef Shuai Wang\u2019s Sichuan Hot Chicken Spice",
+    "variant": "Big Tin",
+    "url": "https://spicewallabrand.com/products/chef-shuai-wang-sichuan-hot-chicken-spice?variant=41072919969850",
+    "price": 8.99,
+    "reference": 11.99,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://spicewallabrand.com/products/chef-shuai-wang-sichuan-hot-chicken-spice.js",
+    "variantId": "41072919969850",
+    "image": "img/variant-a506fa891115542b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://spicewallabrand.com/collections/best-selling-blends",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 8.99,
+        "reference": 11.99,
+        "source": "https://spicewallabrand.com/products/chef-shuai-wang-sichuan-hot-chicken-spice.js"
+      }
+    ]
+  },
+  {
+    "store": "Stasher",
+    "name": "$40 Bowls 3-Pack Steal",
+    "variant": "MP273A",
+    "url": "https://stasherbag.com/products/steal-bowls-3-pack?variant=44381982523571",
+    "price": 40.0,
+    "reference": 94.99,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://stasherbag.com/products/steal-bowls-3-pack.js",
+    "variantId": "44381982523571",
+    "image": "img/variant-875a1dc2258c9e9a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://stasherbag.com/collections/best-sellers-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 40.0,
+        "reference": 94.99,
+        "source": "https://stasherbag.com/products/steal-bowls-3-pack.js"
+      }
+    ]
+  },
+  {
+    "store": "Stasher",
+    "name": "$5 Sandwich Steal",
+    "variant": "Aqua / Sandwich",
+    "url": "https://stasherbag.com/products/5-sandwich-steal?variant=46489907626163",
+    "price": 5.0,
+    "reference": 13.99,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://stasherbag.com/products/5-sandwich-steal.js",
+    "variantId": "46489907626163",
+    "image": "img/variant-a800429ad5070ee1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://stasherbag.com/collections/best-sellers-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 5.0,
+        "reference": 13.99,
+        "source": "https://stasherbag.com/products/5-sandwich-steal.js"
+      }
+    ]
+  },
+  {
+    "store": "Stasher",
+    "name": "$7 Stand-Up Mini Steal",
+    "variant": "Clear / Stand-Up Mini",
+    "url": "https://stasherbag.com/products/7-stand-up-mini-warehouse-steal?variant=44383641370803",
+    "price": 7.0,
+    "reference": 20.99,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://stasherbag.com/products/7-stand-up-mini-warehouse-steal.js",
+    "variantId": "44383641370803",
+    "image": "img/variant-60dc37890ed9bf30.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://stasherbag.com/collections/best-sellers-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 7.0,
+        "reference": 20.99,
+        "source": "https://stasherbag.com/products/7-stand-up-mini-warehouse-steal.js"
+      }
+    ]
+  },
+  {
+    "store": "Draper James",
+    "name": "Short Sleeve Linda in Shell Fan",
+    "variant": "Green Multi / XS",
+    "url": "https://draperjames.com/products/short-sleeve-linda-in-seashells?variant=46708393246889",
+    "price": 54.0,
+    "reference": 68.0,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://draperjames.com/products/short-sleeve-linda-in-seashells.js",
+    "variantId": "46708393246889",
+    "image": "img/variant-d1f2a9f9a79dd063.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://draperjames.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 54.0,
+        "reference": 68.0,
+        "source": "https://draperjames.com/products/short-sleeve-linda-in-seashells.js"
+      }
+    ]
+  },
+  {
+    "store": "Draper James",
+    "name": "Cynthia Dress in Floral Embroidery",
+    "variant": "Nassau Navy Multi / XS",
+    "url": "https://draperjames.com/products/cynthia-dress-in-floral-embroidery?variant=46708380467369",
+    "price": 148.0,
+    "reference": 198.0,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://draperjames.com/products/cynthia-dress-in-floral-embroidery.js",
+    "variantId": "46708380467369",
+    "image": "img/variant-b846bef940793b13.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://draperjames.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 148.0,
+        "reference": 198.0,
+        "source": "https://draperjames.com/products/cynthia-dress-in-floral-embroidery.js"
+      }
+    ]
+  },
+  {
+    "store": "Draper James",
+    "name": "Linda Pajama Set in Hydrangeas",
+    "variant": "Pink Multi / 1X",
+    "url": "https://draperjames.com/products/linda-pajama-set-in-hydrangeas?variant=46787842146473",
+    "price": 68.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:48+00:00",
+    "source": "https://draperjames.com/products/linda-pajama-set-in-hydrangeas.js",
+    "variantId": "46787842146473",
+    "image": "img/variant-6cd69eeda57ee073.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://draperjames.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:48+00:00",
+        "price": 68.0,
+        "reference": null,
+        "source": "https://draperjames.com/products/linda-pajama-set-in-hydrangeas.js"
+      }
+    ]
+  },
+  {
+    "store": "Diaspora Co.",
+    "name": "Padma Lakshmi's Gunpowder",
+    "variant": "CMGP-55-B-M",
+    "url": "https://diasporaco.com/products/padma-lakshmis-gunpowder-podi?variant=52025178030447",
+    "price": 14.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://diasporaco.com/products/padma-lakshmis-gunpowder-podi.js",
+    "variantId": "52025178030447",
+    "image": "img/variant-95aea54b7d6b2cf2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://diasporaco.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 14.0,
+        "reference": null,
+        "source": "https://diasporaco.com/products/padma-lakshmis-gunpowder-podi.js"
+      }
+    ]
+  },
+  {
+    "store": "Diaspora Co.",
+    "name": "The Cookbook 6-pack",
+    "variant": "VP-6pk-CKBK",
+    "url": "https://diasporaco.com/products/the-diaspora-spice-co-essentials-6-pack?variant=52629957378415",
+    "price": 70.0,
+    "reference": 76.0,
+    "observed": "2026-11-30T02:57:58+00:00",
+    "source": "https://diasporaco.com/products/the-diaspora-spice-co-essentials-6-pack.js",
+    "variantId": "52629957378415",
+    "image": "img/variant-ca741d8cc8ce4162.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://diasporaco.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:58+00:00",
+        "price": 70.0,
+        "reference": 76.0,
+        "source": "https://diasporaco.com/products/the-diaspora-spice-co-essentials-6-pack.js"
+      }
+    ]
+  },
+  {
+    "store": "Diaspora Co.",
+    "name": "The Diaspora Spice Co. Cookbook (signed)",
+    "variant": "M-Cookbk",
+    "url": "https://diasporaco.com/products/the-diaspora-co-cookbook?variant=51768136728943",
+    "price": 35.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://diasporaco.com/products/the-diaspora-co-cookbook.js",
+    "variantId": "51768136728943",
+    "image": "img/variant-0c580d35ba26e98b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://diasporaco.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 35.0,
+        "reference": null,
+        "source": "https://diasporaco.com/products/the-diaspora-co-cookbook.js"
+      }
+    ]
+  },
+  {
+    "store": "Taft",
+    "name": "The Tommy in Duskwood Floral",
+    "variant": "8.5 / Duskwood Floral",
+    "url": "https://taftclothing.com/products/the-tommy-in-duskwood-floral?variant=44497415667781",
+    "price": 221.25,
+    "reference": 295.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://taftclothing.com/products/the-tommy-in-duskwood-floral.js",
+    "variantId": "44497415667781",
+    "image": "img/variant-e46f24a3b47aedd8.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://taftclothing.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 221.25,
+        "reference": 295.0,
+        "source": "https://taftclothing.com/products/the-tommy-in-duskwood-floral.js"
+      }
+    ]
+  },
+  {
+    "store": "Taft",
+    "name": "The Rome Boot in Black Floral",
+    "variant": "9 / Black Floral",
+    "url": "https://taftclothing.com/products/the-rome-dress-boot-in-black-floral?variant=42838133145669",
+    "price": 288.75,
+    "reference": 385.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://taftclothing.com/products/the-rome-dress-boot-in-black-floral.js",
+    "variantId": "42838133145669",
+    "image": "img/variant-a8d02d11878c414b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://taftclothing.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 288.75,
+        "reference": 385.0,
+        "source": "https://taftclothing.com/products/the-rome-dress-boot-in-black-floral.js"
+      }
+    ]
+  },
+  {
+    "store": "Taft",
+    "name": "The James Sneaker in White",
+    "variant": "9",
+    "url": "https://taftclothing.com/products/the-james-sneaker-in-white?variant=42838110076997",
+    "price": 168.75,
+    "reference": 225.0,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://taftclothing.com/products/the-james-sneaker-in-white.js",
+    "variantId": "42838110076997",
+    "image": "img/variant-896fe6d6be4a1e5f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://taftclothing.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 168.75,
+        "reference": 225.0,
+        "source": "https://taftclothing.com/products/the-james-sneaker-in-white.js"
+      }
+    ]
+  },
+  {
+    "store": "Fenix Store",
+    "name": "Fenix PD36R Pro 2800 Lumen Flashlight",
+    "variant": "FX-PD36R-PRO",
+    "url": "https://fenix-store.com/products/fenix-pd36r-pro-2800-lumen-flashlight?variant=50787766731048",
+    "price": 119.95,
+    "reference": 144.9,
+    "observed": "2026-11-30T02:58:04+00:00",
+    "source": "https://fenix-store.com/products/fenix-pd36r-pro-2800-lumen-flashlight.js",
+    "variantId": "50787766731048",
+    "image": "img/variant-458ae9d92676fd66.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://fenix-store.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:04+00:00",
+        "price": 119.95,
+        "reference": 144.9,
+        "source": "https://fenix-store.com/products/fenix-pd36r-pro-2800-lumen-flashlight.js"
+      }
+    ]
+  },
+  {
+    "store": "Fenix Store",
+    "name": "Fenix HM70R Rechargeable LED Headlamp - 1600 Lumens",
+    "variant": "HM70R + FREE E03R V2.0 (Grey)",
+    "url": "https://fenix-store.com/products/fenix-hm70r-21700-rechargeable-headlamp-1600-lumens?variant=52855203103016",
+    "price": 99.95,
+    "reference": 129.9,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://fenix-store.com/products/fenix-hm70r-21700-rechargeable-headlamp-1600-lumens.js",
+    "variantId": "52855203103016",
+    "image": "img/variant-334f8e206d8ebc97.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://fenix-store.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 99.95,
+        "reference": 129.9,
+        "source": "https://fenix-store.com/products/fenix-hm70r-21700-rechargeable-headlamp-1600-lumens.js"
+      }
+    ]
+  },
+  {
+    "store": "Fenix Store",
+    "name": "Fenix PD35 V3.0 Everyday Carry Flashlight - 1700 Lumens",
+    "variant": "Tropic Green",
+    "url": "https://fenix-store.com/products/fenix-pd35-v3-0-everyday-carry-flashlight-1700-lumens?variant=46940056453416",
+    "price": 79.95,
+    "reference": null,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://fenix-store.com/products/fenix-pd35-v3-0-everyday-carry-flashlight-1700-lumens.js",
+    "variantId": "46940056453416",
+    "image": "img/variant-63a9f765ef8c6091.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://fenix-store.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 79.95,
+        "reference": null,
+        "source": "https://fenix-store.com/products/fenix-pd35-v3-0-everyday-carry-flashlight-1700-lumens.js"
+      }
+    ]
+  },
+  {
+    "store": "Dae",
+    "name": "Mini Vegan Detangle + Style Brush",
+    "variant": "16007",
+    "url": "https://daehair.com/products/mini-vegan-detangle-style-brush?variant=42397902078007",
+    "price": 20.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://daehair.com/products/mini-vegan-detangle-style-brush.js",
+    "variantId": "42397902078007",
+    "image": "img/variant-d26efc023276340a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://daehair.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://daehair.com/products/mini-vegan-detangle-style-brush.js"
+      }
+    ]
+  },
+  {
+    "store": "Dae",
+    "name": "Cactus Fruit 3-in-1 Styling Cream - Vanilla Dae Beam",
+    "variant": "19012",
+    "url": "https://daehair.com/products/cactus-fruit-3-in-1-styling-cream-vanilla-dae-beam?variant=42090986700855",
+    "price": 30.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://daehair.com/products/cactus-fruit-3-in-1-styling-cream-vanilla-dae-beam.js",
+    "variantId": "42090986700855",
+    "image": "img/variant-7cfb39b51446faf7.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://daehair.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 30.0,
+        "reference": null,
+        "source": "https://daehair.com/products/cactus-fruit-3-in-1-styling-cream-vanilla-dae-beam.js"
+      }
+    ]
+  },
+  {
+    "store": "Dae",
+    "name": "3-in-1 Taming Wand Duo",
+    "variant": "15037",
+    "url": "https://daehair.com/products/taming-wand-duo?variant=41949355769911",
+    "price": 36.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://daehair.com/products/taming-wand-duo.js",
+    "variantId": "41949355769911",
+    "image": "img/variant-2fdda127623408ba.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://daehair.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 36.0,
+        "reference": null,
+        "source": "https://daehair.com/products/taming-wand-duo.js"
+      }
+    ]
+  },
+  {
+    "store": "Fly By Jing",
+    "name": "Mini Sampler Set",
+    "variant": "ST4PK_2026",
+    "url": "https://flybyjing.com/products/mini-spice-set?variant=39631495200826",
+    "price": 18.75,
+    "reference": 25.0,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://flybyjing.com/products/mini-spice-set.js",
+    "variantId": "39631495200826",
+    "image": "img/variant-bd532aee37040efc.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://flybyjing.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 18.75,
+        "reference": 25.0,
+        "source": "https://flybyjing.com/products/mini-spice-set.js"
+      }
+    ]
+  },
+  {
+    "store": "Fly By Jing",
+    "name": "Ultimate Noodle Variety Pack",
+    "variant": "Ultimate_Noodle_Pk",
+    "url": "https://flybyjing.com/products/ultimate-noodle-variety-pack?variant=40980647936058",
+    "price": 54.0,
+    "reference": 90.0,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://flybyjing.com/products/ultimate-noodle-variety-pack.js",
+    "variantId": "40980647936058",
+    "image": "img/variant-1888e8915e8773c6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://flybyjing.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 54.0,
+        "reference": 90.0,
+        "source": "https://flybyjing.com/products/ultimate-noodle-variety-pack.js"
+      }
+    ]
+  },
+  {
+    "store": "Fly By Jing",
+    "name": "Jing's Favorites",
+    "variant": "ByJingBundle_2025_6",
+    "url": "https://flybyjing.com/products/sichuan-flavor-set?variant=39721123414074",
+    "price": 84.0,
+    "reference": 120.0,
+    "observed": "2026-11-30T02:57:57+00:00",
+    "source": "https://flybyjing.com/products/sichuan-flavor-set.js",
+    "variantId": "39721123414074",
+    "image": "img/variant-18ddee2c391555c9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://flybyjing.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:57+00:00",
+        "price": 84.0,
+        "reference": 120.0,
+        "source": "https://flybyjing.com/products/sichuan-flavor-set.js"
+      }
+    ]
+  },
+  {
+    "store": "Cosabella",
+    "name": "Cropped Cami",
+    "variant": "Black / S",
+    "url": "https://www.cosabella.com/products/allure-cropped-cami-black-en?variant=39960815403186",
+    "price": 110.0,
+    "reference": 110.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://www.cosabella.com/products/allure-cropped-cami-black-en.js",
+    "variantId": "39960815403186",
+    "image": "img/variant-c5969f2e39528945.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.cosabella.com/collections/best-selling-bras",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 110.0,
+        "reference": 110.0,
+        "source": "https://www.cosabella.com/products/allure-cropped-cami-black-en.js"
+      }
+    ]
+  },
+  {
+    "store": "Cosabella",
+    "name": "Bandeau Bra",
+    "variant": "Mandorla / M",
+    "url": "https://www.cosabella.com/products/paradiso-bandeau-bra-mandorla-en?variant=42478144585906",
+    "price": 95.0,
+    "reference": 95.0,
+    "observed": "2026-11-30T02:57:47+00:00",
+    "source": "https://www.cosabella.com/products/paradiso-bandeau-bra-mandorla-en.js",
+    "variantId": "42478144585906",
+    "image": "img/variant-b6d98bfa685d794f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.cosabella.com/collections/best-selling-bras",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:47+00:00",
+        "price": 95.0,
+        "reference": 95.0,
+        "source": "https://www.cosabella.com/products/paradiso-bandeau-bra-mandorla-en.js"
+      }
+    ]
+  },
+  {
+    "store": "Cosabella",
+    "name": "Curvy Bralette",
+    "variant": "Mandorla / M",
+    "url": "https://www.cosabella.com/products/paradiso-curvy-bralette-mandorla-en?variant=42478155497650",
+    "price": 110.0,
+    "reference": 110.0,
+    "observed": "2026-11-30T02:57:47+00:00",
+    "source": "https://www.cosabella.com/products/paradiso-curvy-bralette-mandorla-en.js",
+    "variantId": "42478155497650",
+    "image": "img/variant-b806f11f4977fed2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.cosabella.com/collections/best-selling-bras",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:47+00:00",
+        "price": 110.0,
+        "reference": 110.0,
+        "source": "https://www.cosabella.com/products/paradiso-curvy-bralette-mandorla-en.js"
+      }
+    ]
+  },
+  {
+    "store": "Lems Shoes",
+    "name": "Men's Trail Blazer",
+    "variant": "Juniper / 4.5",
+    "url": "https://www.lemsshoes.com/products/mens-trail-blazer?variant=40811906531386",
+    "price": 108.75,
+    "reference": 145.0,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://www.lemsshoes.com/products/mens-trail-blazer.js",
+    "variantId": "40811906531386",
+    "image": "img/variant-6b5220df8095ab6f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.lemsshoes.com/collections/bestsellers-for-fall",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 108.75,
+        "reference": 145.0,
+        "source": "https://www.lemsshoes.com/products/mens-trail-blazer.js"
+      }
+    ]
+  },
+  {
+    "store": "Lems Shoes",
+    "name": "Women's Trail Blazer",
+    "variant": "Kodiak / 7",
+    "url": "https://www.lemsshoes.com/products/womens-trail-blazer?variant=40808144568378",
+    "price": 108.75,
+    "reference": 145.0,
+    "observed": "2026-11-30T02:57:51+00:00",
+    "source": "https://www.lemsshoes.com/products/womens-trail-blazer.js",
+    "variantId": "40808144568378",
+    "image": "img/variant-22aa18e015a830c9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.lemsshoes.com/collections/bestsellers-for-fall",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:51+00:00",
+        "price": 108.75,
+        "reference": 145.0,
+        "source": "https://www.lemsshoes.com/products/womens-trail-blazer.js"
+      }
+    ]
+  },
+  {
+    "store": "Lems Shoes",
+    "name": "Men's Boulder Summit Waterproof",
+    "variant": "Rugged Bark / 5",
+    "url": "https://www.lemsshoes.com/products/mens-boulder-summit-waterproof?variant=39751081459770",
+    "price": 157.5,
+    "reference": 210.0,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.lemsshoes.com/products/mens-boulder-summit-waterproof.js",
+    "variantId": "39751081459770",
+    "image": "img/variant-219234ec2cb264e5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.lemsshoes.com/collections/bestsellers-for-fall",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 157.5,
+        "reference": 210.0,
+        "source": "https://www.lemsshoes.com/products/mens-boulder-summit-waterproof.js"
+      }
+    ]
+  },
+  {
+    "store": "PT's Coffee",
+    "name": "Flying Monkey",
+    "variant": "10oz / Whole Bean",
+    "url": "https://ptscoffee.com/products/flying-monkey-espresso?variant=652344885253",
+    "price": 17.5,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://ptscoffee.com/products/flying-monkey-espresso.js",
+    "variantId": "652344885253",
+    "image": "img/variant-0cb4cedf5eb78f23.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ptscoffee.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 17.5,
+        "reference": null,
+        "source": "https://ptscoffee.com/products/flying-monkey-espresso.js"
+      }
+    ]
+  },
+  {
+    "store": "PT's Coffee",
+    "name": "Ad Astra",
+    "variant": "10oz / Whole Bean",
+    "url": "https://ptscoffee.com/products/ad-astra?variant=624406822917",
+    "price": 18.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://ptscoffee.com/products/ad-astra.js",
+    "variantId": "624406822917",
+    "image": "img/variant-c5dee6508f49d2c9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ptscoffee.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 18.0,
+        "reference": null,
+        "source": "https://ptscoffee.com/products/ad-astra.js"
+      }
+    ]
+  },
+  {
+    "store": "PT's Coffee",
+    "name": "John Brown",
+    "variant": "10oz / Whole Bean",
+    "url": "https://ptscoffee.com/products/john-brown?variant=624414195717",
+    "price": 17.5,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://ptscoffee.com/products/john-brown.js",
+    "variantId": "624414195717",
+    "image": "img/variant-8cf480619a6c1d3d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://ptscoffee.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 17.5,
+        "reference": null,
+        "source": "https://ptscoffee.com/products/john-brown.js"
+      }
+    ]
+  },
+  {
+    "store": "Kinship",
+    "name": "Self Reflect Probiotic Moisturizing Sunscreen Zinc Oxide SPF 32",
+    "variant": "1.75 oz",
+    "url": "https://lovekinship.com/products/self-reflect-zinc-oxide-mineral-sunscreen?variant=38464132972713",
+    "price": 20.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://lovekinship.com/products/self-reflect-zinc-oxide-mineral-sunscreen.js",
+    "variantId": "38464132972713",
+    "image": "img/variant-dbf56ca5b37d801d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://lovekinship.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 20.0,
+        "reference": null,
+        "source": "https://lovekinship.com/products/self-reflect-zinc-oxide-mineral-sunscreen.js"
+      }
+    ]
+  },
+  {
+    "store": "Kinship",
+    "name": "Supermello Hyaluronic Gel Cream Moisturizer",
+    "variant": "1.75 oz",
+    "url": "https://lovekinship.com/products/supermello-gel-cream-moisturizer?variant=43090986762409",
+    "price": 24.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://lovekinship.com/products/supermello-gel-cream-moisturizer.js",
+    "variantId": "43090986762409",
+    "image": "img/variant-e12f15becb3043f5.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://lovekinship.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 24.0,
+        "reference": null,
+        "source": "https://lovekinship.com/products/supermello-gel-cream-moisturizer.js"
+      }
+    ]
+  },
+  {
+    "store": "Kinship",
+    "name": "Naked Papaya Gentle Enzyme Milky Cleanser",
+    "variant": "K0001",
+    "url": "https://lovekinship.com/products/naked-papaya-gentle-enzyme-cleanser?variant=30350947582032",
+    "price": 16.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:54+00:00",
+    "source": "https://lovekinship.com/products/naked-papaya-gentle-enzyme-cleanser.js",
+    "variantId": "30350947582032",
+    "image": "img/variant-f6b2bf4b98864431.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://lovekinship.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:54+00:00",
+        "price": 16.0,
+        "reference": null,
+        "source": "https://lovekinship.com/products/naked-papaya-gentle-enzyme-cleanser.js"
+      }
+    ]
+  },
+  {
+    "store": "Loog Guitars",
+    "name": "loog mini acoustic",
+    "variant": "Red",
+    "url": "https://loogguitars.com/products/loog-mini-kids-guitar?variant=33698086093",
+    "price": 94.0,
+    "reference": 119.0,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://loogguitars.com/products/loog-mini-kids-guitar.js",
+    "variantId": "33698086093",
+    "image": "img/variant-b51b20b1198974f8.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://loogguitars.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 94.0,
+        "reference": 119.0,
+        "source": "https://loogguitars.com/products/loog-mini-kids-guitar.js"
+      }
+    ]
+  },
+  {
+    "store": "Loog Guitars",
+    "name": "loog piano",
+    "variant": "loog piano",
+    "url": "https://loogguitars.com/products/loog-piano?variant=40428272484414",
+    "price": 199.0,
+    "reference": 299.0,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://loogguitars.com/products/loog-piano.js",
+    "variantId": "40428272484414",
+    "image": "img/variant-92f584f196df0a67.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://loogguitars.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 199.0,
+        "reference": 299.0,
+        "source": "https://loogguitars.com/products/loog-piano.js"
+      }
+    ]
+  },
+  {
+    "store": "Loog Guitars",
+    "name": "loog pro 6 acoustic",
+    "variant": "Natural",
+    "url": "https://loogguitars.com/products/loog-pro-6-acoustic-natural?variant=41623271538750",
+    "price": 129.0,
+    "reference": 169.0,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://loogguitars.com/products/loog-pro-6-acoustic-natural.js",
+    "variantId": "41623271538750",
+    "image": "img/variant-8058ac4c5def89ca.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://loogguitars.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 129.0,
+        "reference": 169.0,
+        "source": "https://loogguitars.com/products/loog-pro-6-acoustic-natural.js"
+      }
+    ]
+  },
+  {
+    "store": "Thrive Causemetics",
+    "name": "Liquid Lash\u2122 Extensions Tubing Mascara",
+    "variant": "Brynn (Rich Black)",
+    "url": "https://thrivecausemetics.com/products/liquid-lash-extensions-mascara?variant=39096501196",
+    "price": 20.8,
+    "reference": 26.0,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://thrivecausemetics.com/products/liquid-lash-extensions-mascara.js",
+    "variantId": "39096501196",
+    "image": "img/variant-88f6d278ce4ac52f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thrivecausemetics.com/collections/5-star-best-sellers-email",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 20.8,
+        "reference": 26.0,
+        "source": "https://thrivecausemetics.com/products/liquid-lash-extensions-mascara.js"
+      }
+    ]
+  },
+  {
+    "store": "Thrive Causemetics",
+    "name": "Brilliant Eye Brightener\u2122",
+    "variant": "Muna (Mauve Taupe Shimmer)",
+    "url": "https://thrivecausemetics.com/products/brilliant-eye-brightener?variant=32456620245082",
+    "price": 20.8,
+    "reference": 26.0,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://thrivecausemetics.com/products/brilliant-eye-brightener.js",
+    "variantId": "32456620245082",
+    "image": "img/variant-b048148692176652.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thrivecausemetics.com/collections/5-star-best-sellers-email",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 20.8,
+        "reference": 26.0,
+        "source": "https://thrivecausemetics.com/products/brilliant-eye-brightener.js"
+      }
+    ]
+  },
+  {
+    "store": "Thrive Causemetics",
+    "name": "Infinity Waterproof\u2122 Eyeliner",
+    "variant": "Lauren (Black Matte)",
+    "url": "https://thrivecausemetics.com/products/waterproof-eyeliner?variant=1486995075",
+    "price": 19.2,
+    "reference": 24.0,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://thrivecausemetics.com/products/waterproof-eyeliner.js",
+    "variantId": "1486995075",
+    "image": "img/variant-e3e404078b9f7f89.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://thrivecausemetics.com/collections/5-star-best-sellers-email",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 19.2,
+        "reference": 24.0,
+        "source": "https://thrivecausemetics.com/products/waterproof-eyeliner.js"
+      }
+    ]
+  },
+  {
+    "store": "Milani",
+    "name": "Fruit Fetish Lip Oils",
+    "variant": "110 Passion Fruit Coconut",
+    "url": "https://www.milanicosmetics.com/products/fruit-fetish-lip-oils?variant=41029634687152",
+    "price": 12.99,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.milanicosmetics.com/products/fruit-fetish-lip-oils.js",
+    "variantId": "41029634687152",
+    "image": "img/variant-83f24b7162038212.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.milanicosmetics.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 12.99,
+        "reference": null,
+        "source": "https://www.milanicosmetics.com/products/fruit-fetish-lip-oils.js"
+      }
+    ]
+  },
+  {
+    "store": "Milani",
+    "name": "Conceal + Perfect Blur Out Skin Tint",
+    "variant": "01",
+    "url": "https://www.milanicosmetics.com/products/conceal-perfect-blur-out-skin-tint?variant=44106312646832",
+    "price": 18.49,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.milanicosmetics.com/products/conceal-perfect-blur-out-skin-tint.js",
+    "variantId": "44106312646832",
+    "image": "img/variant-a3f57c2c2a19aad1.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.milanicosmetics.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 18.49,
+        "reference": null,
+        "source": "https://www.milanicosmetics.com/products/conceal-perfect-blur-out-skin-tint.js"
+      }
+    ]
+  },
+  {
+    "store": "Milani",
+    "name": "Make It Last Original - Natural Finish Setting Spray",
+    "variant": "03 Make It Last",
+    "url": "https://www.milanicosmetics.com/products/make-it-last-setting-spray-prime-correct-set?variant=47991664399",
+    "price": 13.99,
+    "reference": null,
+    "observed": "2026-11-30T02:57:52+00:00",
+    "source": "https://www.milanicosmetics.com/products/make-it-last-setting-spray-prime-correct-set.js",
+    "variantId": "47991664399",
+    "image": "img/variant-bdbe98c9afe86f77.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.milanicosmetics.com/collections/best-sellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:52+00:00",
+        "price": 13.99,
+        "reference": null,
+        "source": "https://www.milanicosmetics.com/products/make-it-last-setting-spray-prime-correct-set.js"
+      }
+    ]
+  },
+  {
+    "store": "ENO",
+    "name": "Parklite\u00ae Hammock Chair Stand",
+    "variant": "Sky",
+    "url": "https://eaglesnestoutfittersinc.com/products/parklite-hammock-chair-stand?variant=47991817797781",
+    "price": 131.21,
+    "reference": 174.95,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://eaglesnestoutfittersinc.com/products/parklite-hammock-chair-stand.js",
+    "variantId": "47991817797781",
+    "image": "img/variant-49124017aae9ec90.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://eaglesnestoutfittersinc.com/collections/best-selling-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 131.21,
+        "reference": 174.95,
+        "source": "https://eaglesnestoutfittersinc.com/products/parklite-hammock-chair-stand.js"
+      }
+    ]
+  },
+  {
+    "store": "ENO",
+    "name": "Parkway\u00ae Adjustable Hammock Stand",
+    "variant": "ENOPKWY039",
+    "url": "https://eaglesnestoutfittersinc.com/products/parkway-adjustable-hammock-stand?variant=43819420713109",
+    "price": 187.46,
+    "reference": 249.95,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://eaglesnestoutfittersinc.com/products/parkway-adjustable-hammock-stand.js",
+    "variantId": "43819420713109",
+    "image": "img/variant-903ad70c540151e2.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://eaglesnestoutfittersinc.com/collections/best-selling-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 187.46,
+        "reference": 249.95,
+        "source": "https://eaglesnestoutfittersinc.com/products/parkway-adjustable-hammock-stand.js"
+      }
+    ]
+  },
+  {
+    "store": "ENO",
+    "name": "Nomad\u2122 Hammock Stand",
+    "variant": "ENONMD027",
+    "url": "https://eaglesnestoutfittersinc.com/products/nomad-hammock-stand?variant=45513004449941",
+    "price": 262.46,
+    "reference": 349.95,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://eaglesnestoutfittersinc.com/products/nomad-hammock-stand.js",
+    "variantId": "45513004449941",
+    "image": "img/variant-ce2f9ed658dd82f9.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://eaglesnestoutfittersinc.com/collections/best-selling-collection",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 262.46,
+        "reference": 349.95,
+        "source": "https://eaglesnestoutfittersinc.com/products/nomad-hammock-stand.js"
+      }
+    ]
+  },
+  {
+    "store": "Burley",
+    "name": "D'Lite\u2122 X",
+    "variant": "Single",
+    "url": "https://burley.com/products/dlite-x?variant=42006630596804",
+    "price": 799.95,
+    "reference": 999.95,
+    "observed": "2026-11-30T02:58:04+00:00",
+    "source": "https://burley.com/products/dlite-x.js",
+    "variantId": "42006630596804",
+    "image": "img/variant-a8313458e9895237.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://burley.com/collections/bestsellers-favorites",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:04+00:00",
+        "price": 799.95,
+        "reference": 999.95,
+        "source": "https://burley.com/products/dlite-x.js"
+      }
+    ]
+  },
+  {
+    "store": "Burley",
+    "name": "Hopper\u2122",
+    "variant": "953101",
+    "url": "https://burley.com/products/hopper-bike-trailer-wagon?variant=44635207336132",
+    "price": 479.96,
+    "reference": 599.95,
+    "observed": "2026-11-30T02:58:04+00:00",
+    "source": "https://burley.com/products/hopper-bike-trailer-wagon.js",
+    "variantId": "44635207336132",
+    "image": "img/variant-b3709450acd4c57a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://burley.com/collections/bestsellers-favorites",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:04+00:00",
+        "price": 479.96,
+        "reference": 599.95,
+        "source": "https://burley.com/products/hopper-bike-trailer-wagon.js"
+      }
+    ]
+  },
+  {
+    "store": "Burley",
+    "name": "Bark Ranger\u00ae",
+    "variant": "Bark Ranger",
+    "url": "https://burley.com/products/bark-ranger?variant=41283543630020",
+    "price": 519.96,
+    "reference": 649.95,
+    "observed": "2026-11-30T02:58:05+00:00",
+    "source": "https://burley.com/products/bark-ranger.js",
+    "variantId": "41283543630020",
+    "image": "img/variant-dfceb652135027c0.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://burley.com/collections/bestsellers-favorites",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:05+00:00",
+        "price": 519.96,
+        "reference": 649.95,
+        "source": "https://burley.com/products/bark-ranger.js"
+      }
+    ]
+  },
+  {
+    "store": "Swiftwick",
+    "name": "Aspire No Show",
+    "variant": "1 / Olive Gray / SM",
+    "url": "https://swiftwick.com/products/aspire-zero?variant=45709549731909",
+    "price": 12.75,
+    "reference": 17.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://swiftwick.com/products/aspire-zero.js",
+    "variantId": "45709549731909",
+    "image": "img/variant-74f6ed18c2df8898.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://swiftwick.com/collections/bsc",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 12.75,
+        "reference": 17.0,
+        "source": "https://swiftwick.com/products/aspire-zero.js"
+      }
+    ]
+  },
+  {
+    "store": "Swiftwick",
+    "name": "Aspire Ankle",
+    "variant": "1 / Pewter / SM",
+    "url": "https://swiftwick.com/products/aspire-ankle-run?variant=41908406714437",
+    "price": 12.75,
+    "reference": 17.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://swiftwick.com/products/aspire-ankle-run.js",
+    "variantId": "41908406714437",
+    "image": "img/variant-9de17e34f6cb1c90.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://swiftwick.com/collections/bsc",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 12.75,
+        "reference": 17.0,
+        "source": "https://swiftwick.com/products/aspire-ankle-run.js"
+      }
+    ]
+  },
+  {
+    "store": "Swiftwick",
+    "name": "Flite XT Mid-Crew",
+    "variant": "1 / Crimson Red / MD",
+    "url": "https://swiftwick.com/products/flite-xt-five?variant=45708903284805",
+    "price": 18.0,
+    "reference": 24.0,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://swiftwick.com/products/flite-xt-five.js",
+    "variantId": "45708903284805",
+    "image": "img/variant-aad846e524118e84.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://swiftwick.com/collections/bsc",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 18.0,
+        "reference": 24.0,
+        "source": "https://swiftwick.com/products/flite-xt-five.js"
+      }
+    ]
+  },
+  {
+    "store": "JLab",
+    "name": "Epic Lux Lab Edition ANC Over-Ear Headphones Black",
+    "variant": "HBELUXLABBLK5WEB",
+    "url": "https://jlab.com/products/epic-lux-lab-edition-anc-over-ear-headphones-black?variant=40494563622984",
+    "price": 209.99,
+    "reference": 209.99,
+    "observed": "2026-11-30T02:58:02+00:00",
+    "source": "https://jlab.com/products/epic-lux-lab-edition-anc-over-ear-headphones-black.js",
+    "variantId": "40494563622984",
+    "image": "img/variant-e33347f30acc3c89.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://jlab.com/collections/best-selling-headphones",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:02+00:00",
+        "price": 209.99,
+        "reference": 209.99,
+        "source": "https://jlab.com/products/epic-lux-lab-edition-anc-over-ear-headphones-black.js"
+      }
+    ]
+  },
+  {
+    "store": "JLab",
+    "name": "JBuds Lux ANC Headphones Sage",
+    "variant": "Sage",
+    "url": "https://jlab.com/products/jbuds-lux-anc-headphones-sage?variant=40342907420744",
+    "price": 40.99,
+    "reference": 84.99,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://jlab.com/products/jbuds-lux-anc-headphones-sage.js",
+    "variantId": "40342907420744",
+    "image": "img/variant-7c5315dc8de128f6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://jlab.com/collections/best-selling-headphones",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 40.99,
+        "reference": 84.99,
+        "source": "https://jlab.com/products/jbuds-lux-anc-headphones-sage.js"
+      }
+    ]
+  },
+  {
+    "store": "JLab",
+    "name": "JBuds Lux ANC Jelle Headphones Royal Caviar",
+    "variant": "HBJLUXANCBLUJEL10WEB",
+    "url": "https://jlab.com/products/jbuds-lux-anc-jelle-headphones-royal-caviar?variant=41163856248904",
+    "price": 45.99,
+    "reference": 99.99,
+    "observed": "2026-11-30T02:58:03+00:00",
+    "source": "https://jlab.com/products/jbuds-lux-anc-jelle-headphones-royal-caviar.js",
+    "variantId": "41163856248904",
+    "image": "img/variant-b3f38103db2d922d.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://jlab.com/collections/best-selling-headphones",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:03+00:00",
+        "price": 45.99,
+        "reference": 99.99,
+        "source": "https://jlab.com/products/jbuds-lux-anc-jelle-headphones-royal-caviar.js"
+      }
+    ]
+  },
+  {
+    "store": "Aurate",
+    "name": "Lab Grown White Sapphire Tennis Necklace",
+    "variant": "Vermeil / White / 15in",
+    "url": "https://auratenewyork.com/products/white-sapphire-tennis-necklace?variant=43936698728620",
+    "price": 688.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:55+00:00",
+    "source": "https://auratenewyork.com/products/white-sapphire-tennis-necklace.js",
+    "variantId": "43936698728620",
+    "image": "img/variant-dec67bf5709703c6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://auratenewyork.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:55+00:00",
+        "price": 688.0,
+        "reference": null,
+        "source": "https://auratenewyork.com/products/white-sapphire-tennis-necklace.js"
+      }
+    ]
+  },
+  {
+    "store": "Aurate",
+    "name": "Lab Grown White Sapphire Tennis Bracelet",
+    "variant": "Vermeil / White / 6in (XS)",
+    "url": "https://auratenewyork.com/products/white-sapphire-tennis-bracelet?variant=44763482063020",
+    "price": 388.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://auratenewyork.com/products/white-sapphire-tennis-bracelet.js",
+    "variantId": "44763482063020",
+    "image": "img/variant-30cc97f7431cea7f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://auratenewyork.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 388.0,
+        "reference": null,
+        "source": "https://auratenewyork.com/products/white-sapphire-tennis-bracelet.js"
+      }
+    ]
+  },
+  {
+    "store": "Aurate",
+    "name": "Connection Necklace",
+    "variant": "14k / Yellow",
+    "url": "https://auratenewyork.com/products/connection-necklace?variant=5038549991456",
+    "price": 498.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:56+00:00",
+    "source": "https://auratenewyork.com/products/connection-necklace.js",
+    "variantId": "5038549991456",
+    "image": "img/variant-d40ca54375d95176.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://auratenewyork.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:56+00:00",
+        "price": 498.0,
+        "reference": null,
+        "source": "https://auratenewyork.com/products/connection-necklace.js"
+      }
+    ]
+  },
+  {
+    "store": "Dieux",
+    "name": "Instant Angel Lipid-Rich Firming Moisturizer",
+    "variant": "50mL",
+    "url": "https://www.dieuxskin.com/products/instant-angel?variant=40687678193757",
+    "price": 45.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://www.dieuxskin.com/products/instant-angel.js",
+    "variantId": "40687678193757",
+    "image": "img/variant-004cfa88138156ef.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.dieuxskin.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 45.0,
+        "reference": null,
+        "source": "https://www.dieuxskin.com/products/instant-angel.js"
+      }
+    ]
+  },
+  {
+    "store": "Dieux",
+    "name": "Star-Powered Skin Kit",
+    "variant": "K-000-400-1042",
+    "url": "https://www.dieuxskin.com/products/star-powered-skin-gift-set?variant=44913732681821",
+    "price": 64.0,
+    "reference": 87.0,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://www.dieuxskin.com/products/star-powered-skin-gift-set.js",
+    "variantId": "44913732681821",
+    "image": "img/variant-e5c840ee8d242dbb.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.dieuxskin.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 64.0,
+        "reference": 87.0,
+        "source": "https://www.dieuxskin.com/products/star-powered-skin-gift-set.js"
+      }
+    ]
+  },
+  {
+    "store": "Dieux",
+    "name": "Firm Revival HydroRetinal Firming Serum",
+    "variant": "S-000-000-983",
+    "url": "https://www.dieuxskin.com/products/firm-revival-hydroretinal-firming-serum?variant=45097931472989",
+    "price": 42.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:53+00:00",
+    "source": "https://www.dieuxskin.com/products/firm-revival-hydroretinal-firming-serum.js",
+    "variantId": "45097931472989",
+    "image": "img/variant-dcfd247e3798dd2f.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.dieuxskin.com/collections/bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:53+00:00",
+        "price": 42.0,
+        "reference": null,
+        "source": "https://www.dieuxskin.com/products/firm-revival-hydroretinal-firming-serum.js"
+      }
+    ]
+  },
+  {
+    "store": "KicKee Pants",
+    "name": "Print Layette Ruffle Footie with Snaps in Feather Contrast Stripe",
+    "variant": "NB",
+    "url": "https://www.kickeepants.com/products/print-layette-ruffle-footie-with-snaps-in-feather-contrast-stripe?variant=46935897571566",
+    "price": 26.4,
+    "reference": 44.0,
+    "observed": "2026-11-30T02:57:49+00:00",
+    "source": "https://www.kickeepants.com/products/print-layette-ruffle-footie-with-snaps-in-feather-contrast-stripe.js",
+    "variantId": "46935897571566",
+    "image": "img/variant-1a632a3a18836c81.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.kickeepants.com/collections/best-sellers-babies",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:49+00:00",
+        "price": 26.4,
+        "reference": 44.0,
+        "source": "https://www.kickeepants.com/products/print-layette-ruffle-footie-with-snaps-in-feather-contrast-stripe.js"
+      }
+    ]
+  },
+  {
+    "store": "KicKee Pants",
+    "name": "Long Sleeve Full Graphic Pajama Set in Midnight Skeleton",
+    "variant": "8",
+    "url": "https://www.kickeepants.com/products/long-sleeve-full-graphic-pajama-set-in-midnight-skeleton?variant=46936476614894",
+    "price": 27.6,
+    "reference": 46.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.kickeepants.com/products/long-sleeve-full-graphic-pajama-set-in-midnight-skeleton.js",
+    "variantId": "46936476614894",
+    "image": "img/variant-b1690d722e3b62c6.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.kickeepants.com/collections/best-sellers-babies",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 27.6,
+        "reference": 46.0,
+        "source": "https://www.kickeepants.com/products/long-sleeve-full-graphic-pajama-set-in-midnight-skeleton.js"
+      }
+    ]
+  },
+  {
+    "store": "KicKee Pants",
+    "name": "Print Long Sleeve Pajama Set in Melody Sugar Plum",
+    "variant": "12-18 M",
+    "url": "https://www.kickeepants.com/products/print-long-sleeve-pajama-set-in-melody-sugar-plum?variant=46937470238958",
+    "price": 22.08,
+    "reference": 46.0,
+    "observed": "2026-11-30T02:57:50+00:00",
+    "source": "https://www.kickeepants.com/products/print-long-sleeve-pajama-set-in-melody-sugar-plum.js",
+    "variantId": "46937470238958",
+    "image": "img/variant-3a6c135b1b2c1e89.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://www.kickeepants.com/collections/best-sellers-babies",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:50+00:00",
+        "price": 22.08,
+        "reference": 46.0,
+        "source": "https://www.kickeepants.com/products/print-long-sleeve-pajama-set-in-melody-sugar-plum.js"
+      }
+    ]
+  },
+  {
+    "store": "AGOLDE",
+    "name": "Low Curve Jean in Force",
+    "variant": "24 / Force",
+    "url": "https://agolde.com/products/low-curve-jean-force?variant=42274682896477",
+    "price": 238.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://agolde.com/products/low-curve-jean-force.js",
+    "variantId": "42274682896477",
+    "image": "img/variant-062328c77f63561a.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://agolde.com/collections/back-in-stock-best-sellers-1",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 238.0,
+        "reference": null,
+        "source": "https://agolde.com/products/low-curve-jean-force.js"
+      }
+    ]
+  },
+  {
+    "store": "AGOLDE",
+    "name": "Ren Jean in Fortune Cookie",
+    "variant": "22 / Fortune Cookie",
+    "url": "https://agolde.com/products/ren-jean-fortune-cookie?variant=42882334818397",
+    "price": 238.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:46+00:00",
+    "source": "https://agolde.com/products/ren-jean-fortune-cookie.js",
+    "variantId": "42882334818397",
+    "image": "img/variant-2c4969cc4e3895de.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://agolde.com/collections/back-in-stock-best-sellers-1",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:46+00:00",
+        "price": 238.0,
+        "reference": null,
+        "source": "https://agolde.com/products/ren-jean-fortune-cookie.js"
+      }
+    ]
+  },
+  {
+    "store": "AGOLDE",
+    "name": "Harper Straight Jean (Weightless Stretch) in Hush",
+    "variant": "23 / Hush",
+    "url": "https://agolde.com/products/harper-jean-mid-rise-relaxed-straight-hush?variant=41053490217053",
+    "price": 218.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:47+00:00",
+    "source": "https://agolde.com/products/harper-jean-mid-rise-relaxed-straight-hush.js",
+    "variantId": "41053490217053",
+    "image": "img/variant-1089561bf450f272.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://agolde.com/collections/back-in-stock-best-sellers-1",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:47+00:00",
+        "price": 218.0,
+        "reference": null,
+        "source": "https://agolde.com/products/harper-jean-mid-rise-relaxed-straight-hush.js"
+      }
+    ]
+  },
+  {
+    "store": "Schoolhouse",
+    "name": "Stillwater Quilt",
+    "variant": "Alder Green / Full/Queen",
+    "url": "https://schoolhouse.com/products/stillwater-quilt?variant=49922347892888",
+    "price": 359.0,
+    "reference": null,
+    "observed": "2026-11-30T02:57:59+00:00",
+    "source": "https://schoolhouse.com/products/stillwater-quilt.js",
+    "variantId": "49922347892888",
+    "image": "img/variant-c2ddcf21a1596df7.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://schoolhouse.com/collections/bed-bath-bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:57:59+00:00",
+        "price": 359.0,
+        "reference": null,
+        "source": "https://schoolhouse.com/products/stillwater-quilt.js"
+      }
+    ]
+  },
+  {
+    "store": "Schoolhouse",
+    "name": "Stillwater Sham",
+    "variant": "Alder Green / Standard",
+    "url": "https://schoolhouse.com/products/stillwater-sham?variant=49922330689688",
+    "price": 99.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://schoolhouse.com/products/stillwater-sham.js",
+    "variantId": "49922330689688",
+    "image": "img/variant-d57395e07b25439b.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://schoolhouse.com/collections/bed-bath-bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 99.0,
+        "reference": null,
+        "source": "https://schoolhouse.com/products/stillwater-sham.js"
+      }
+    ]
+  },
+  {
+    "store": "Schoolhouse",
+    "name": "Peak Stitch Duvet",
+    "variant": "Slate / Twin",
+    "url": "https://schoolhouse.com/products/peak-stitch-duvet?variant=49922353397912",
+    "price": 229.0,
+    "reference": null,
+    "observed": "2026-11-30T02:58:00+00:00",
+    "source": "https://schoolhouse.com/products/peak-stitch-duvet.js",
+    "variantId": "49922353397912",
+    "image": "img/variant-5ec7a4a11388a5fd.webp",
+    "currency": "USD",
+    "selection": "Retailer bestseller collection",
+    "selectionSource": "https://schoolhouse.com/collections/bed-bath-bestsellers",
+    "history": [
+      {
+        "date": "2026-11-30T02:58:00+00:00",
+        "price": 229.0,
+        "reference": null,
+        "source": "https://schoolhouse.com/products/peak-stitch-duvet.js"
+      }
+    ]
   }
 ];
