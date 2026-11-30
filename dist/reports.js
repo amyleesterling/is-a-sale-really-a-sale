@@ -98,5 +98,10 @@ const shopperReports = [
     "store": "Xero Shoes",
     "url": "https://www.reddit.com/r/BarefootRunning/comments/1fsxx7v/xero_sale_going_on_right_now/",
     "summary": "During a 2024 sale, one commenter questioned what a 70% markdown implied about regular pricing. Another said they had paid about $100 for the HFS II with a 20% discount a week earlier and thought they could now reorder for $49. They did not identify the size or color."
+  },
+  {
+    "store": "Michaels",
+    "url": "https://www.reddit.com/r/MichaelsEmployees/comments/1w4oc2z/70_custom_framing/",
+    "summary": "In September 2026, commenters questioned when a 70% custom-framing promotion applied. Others described overlapping offers and store-specific terms. The watchlist follows separately priced retail products."
   }
 ];

@@ -22765,5 +22765,73 @@ const products = [
         "source": "https://schoolhouse.com/products/peak-stitch-duvet.js"
       }
     ]
+  },
+  {
+    "store": "Michaels",
+    "name": "Black Belmont Frame by Studio D\u00e9cor\u00ae",
+    "variant": "16\" x 20\" \u00b7 Item 10392885",
+    "url": "https://www.michaels.com/product/black-belmont-frame-by-studio-decor-10392885",
+    "image": "https://imgs.michaels.com/2a5e466f-f2f9-40d4-a29a-2fced80aa611.jpg?fit=inside|540:540",
+    "observed": "2026-11-30T03:36:16+00:00",
+    "price": 29.99,
+    "reference": null,
+    "currency": "USD",
+    "source": "https://www.michaels.com/product/black-belmont-frame-by-studio-decor-10392885",
+    "history": [
+      {
+        "date": "2026-11-30T03:36:16+00:00",
+        "price": 29.99,
+        "reference": null,
+        "source": "https://www.michaels.com/product/black-belmont-frame-by-studio-decor-10392885",
+        "note": "Listed price. Michaels marked this exact size out of stock."
+      }
+    ],
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://www.michaels.com/product/black-belmont-frame-by-studio-decor-10392885"
+  },
+  {
+    "store": "Michaels",
+    "name": "5 Pack 16\" x 20\" Black Canvas Super Value Pack by Artist's Loft\u00ae",
+    "variant": " \u00b7 Item 10574552",
+    "url": "https://www.michaels.com/product/5-pack-16-x-20-black-canvas-super-value-pack-by-artist's-loft-10574552",
+    "image": "https://imgs.michaels.com/6eb259be-6a64-4cd4-8513-a75f457757e0.jpg?fit=inside|540:540",
+    "observed": "2026-11-30T03:36:16+00:00",
+    "price": 10,
+    "reference": 12.99,
+    "currency": "USD",
+    "source": "https://www.michaels.com/product/5-pack-16-x-20-black-canvas-super-value-pack-by-artist's-loft-10574552",
+    "history": [
+      {
+        "date": "2026-11-30T03:36:16+00:00",
+        "price": 10,
+        "reference": 12.99,
+        "source": "https://www.michaels.com/product/5-pack-16-x-20-black-canvas-super-value-pack-by-artist's-loft-10574552",
+        "referenceSource": "https://www.michaels.com/shop/seo/art-supplies/artist-canvas/super-value-pack-canvas?size=16%22+x+20%22"
+      }
+    ],
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://www.michaels.com/product/5-pack-16-x-20-black-canvas-super-value-pack-by-artist's-loft-10574552"
+  },
+  {
+    "store": "Michaels",
+    "name": "12\" x 12\" Latching Storage Case by Simply Tidy\u2122",
+    "variant": " \u00b7 Item 10158883",
+    "url": "https://www.michaels.com/product/12-x-12-latching-storage-case-by-simply-tidy-10158883",
+    "image": "https://imgs.michaels.com/9443f5d9-b4b6-427a-8886-cacb0bf5b2aa.jpg?fit=inside|540:540",
+    "observed": "2026-11-30T03:36:16+00:00",
+    "price": 14.99,
+    "reference": null,
+    "currency": "USD",
+    "source": "https://www.michaels.com/product/12-x-12-latching-storage-case-by-simply-tidy-10158883",
+    "history": [
+      {
+        "date": "2026-11-30T03:36:16+00:00",
+        "price": 14.99,
+        "reference": null,
+        "source": "https://www.michaels.com/product/12-x-12-latching-storage-case-by-simply-tidy-10158883"
+      }
+    ],
+    "selection": "Retailer catalog pick; sales rank unverified",
+    "selectionSource": "https://www.michaels.com/product/12-x-12-latching-storage-case-by-simply-tidy-10158883"
   }
 ];
