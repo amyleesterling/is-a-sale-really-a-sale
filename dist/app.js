@@ -2,11 +2,15 @@ const byId=id=>document.getElementById(id), fmt=n=>typeof n==='number'?new Intl.
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 byId('itemCount').textContent = products.length;
 byId('retailerCount').textContent = new Set(products.map(p => p.store)).size;
-let logView=false;
+let logView=false, trendView=location.hash==='#scatter';
 const history=p=>p.history??(typeof p.price==='number'?[{date:p.observed,price:p.price,reference:p.reference}]:[]);
 for(const name of [...new Set(products.map(p=>p.store))].sort())byId('stores').add(new Option(name));
 function render(){
  const matches=products.filter(p=>(byId('stores').selectedIndex===0||p.store===byId('stores').value)&&[p.store,p.name,p.variant].join(' ').toLowerCase().includes(byId('query').value.toLowerCase()));
+ byId('trendPanel').hidden=!trendView;
+ byId('rows').hidden=trendView;
+ for(const [id,active] of [['watch',!logView&&!trendView],['log',logView],['scatter',trendView]])byId(id).classList.toggle('active',active);
+ if(trendView){byId('heading').textContent='Price trends';renderTrends(matches);return;}
  const headings=logView?['Observation','Product','Retailer','Price','Listed reference']:['Product','Retailer','Latest price','Observed change'];
  const rows=matches.flatMap(p=>{
  const h=history(p),last=h.at(-1),delta=h.length>1?last.price-h[0].price:null;
@@ -16,7 +20,7 @@ function render(){
  });
  byId('rows').innerHTML=rows.length?'<table><thead><tr>'+headings.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>':'<p style="padding:10px 20px">No matching '+(logView?'observations':'products')+'.</p>';
  byId('heading').textContent=logView?'Price log':'Product watchlist';
- for(const [id,active] of [['watch',!logView],['log',logView]])byId(id).classList.toggle('active',active)
+
 }
 function referenceChange(product) {
  const observations = history(product).filter(entry => typeof entry.reference === 'number');
@@ -30,7 +34,7 @@ function selectionInfo(product) {
  return '<p>'+esc(product.selection)+' · <a href="'+esc(product.selectionSource)+'" target="_blank" rel="noopener">Selection source ↗</a></p>';
 }
 byId('rows').onclick=e=>{const btn=e.target.closest('[data-id]');if(!btn)return;const p=products[btn.dataset.id];byId('detail').innerHTML='<small>'+esc(p.store)+'</small><h2>'+esc(p.name)+'</h2><p>'+esc(p.variant)+'</p>'+selectionInfo(p)+referenceChange(p)+'<h3>Price history</h3>'+ (history(p).map(o=>'<p>'+esc(o.date)+' · <b>'+fmt(o.price)+'</b>'+(typeof o.reference==='number'?' · Listed reference '+fmt(o.reference):'')+(o.note?'<br>'+esc(o.note):'')+'</p>').join('')||'<p>Awaiting a verified price.</p>')+'<p>A listed reference is the retailer’s comparison price. Changes are measured between recorded prices for this variant.</p><a target="_blank" rel="noopener" href="'+esc(p.url)+'">Visit retailer ↗</a>';document.querySelector('dialog').showModal()};
-byId('close').onclick=()=>document.querySelector('dialog').close();byId('watch').onclick=()=>{logView=false;render()};byId('log').onclick=()=>{logView=true;render()};byId('query').oninput=byId('stores').onchange=render;render();
+byId('close').onclick=()=>document.querySelector('dialog').close();byId('watch').onclick=()=>{trendView=false;logView=false;render()};byId('log').onclick=()=>{trendView=false;logView=true;render()};byId('scatter').onclick=()=>{trendView=true;logView=false;render()};byId('metric').onchange=render;byId('query').oninput=byId('stores').onchange=render;render();
 
 const reportList = byId('reportList');
 for (const report of shopperReports) {
@@ -41,6 +45,7 @@ for (const report of shopperReports) {
   filter.onclick = () => {
     byId('stores').value = report.store;
     byId('query').value = '';
+    trendView = false;
     logView = false;
     render();
     byId('heading').scrollIntoView();
