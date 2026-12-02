@@ -5,20 +5,33 @@ byId('retailerCount').textContent = new Set(products.map(p => p.store)).size;
 let logView=false, trendView=location.hash==='#scatter';
 const history=p=>p.history??(typeof p.price==='number'?[{date:p.observed,price:p.price,reference:p.reference}]:[]);
 for(const name of [...new Set(products.map(p=>p.store))].sort())byId('stores').add(new Option(name));
-function render(){
+let page=0;
+function render(reset=true){
+ if(reset)page=0;
  const matches=products.filter(p=>(byId('stores').selectedIndex===0||p.store===byId('stores').value)&&[p.store,p.name,p.variant].join(' ').toLowerCase().includes(byId('query').value.toLowerCase()));
  byId('trendPanel').hidden=!trendView;
  byId('rows').hidden=trendView;
  for(const [id,active] of [['watch',!logView&&!trendView],['log',logView],['scatter',trendView]])byId(id).classList.toggle('active',active);
  if(trendView){byId('heading').textContent='Price trends';renderTrends(matches);return;}
  const headings=logView?['Observation','Product','Retailer','Price','Listed reference']:['Product','Retailer','Latest price','Observed change'];
- const rows=matches.flatMap(p=>{
+ const pageSize=75;
+ const rows=matches.slice(page*pageSize,(page+1)*pageSize).flatMap(p=>{
  const h=history(p),last=h.at(-1),delta=h.length>1?last.price-h[0].price:null;
  const title='<button class="product" data-id="'+products.indexOf(p)+'"><span class="thumb">'+(p.image?'<img loading="lazy" alt="" src="'+esc(p.image)+'">':esc(p.store[0]))+'</span><span>'+esc(p.name)+'<span class="variant">'+esc(p.variant)+'</span></span></button>';
  if(logView)return h.slice().reverse().map(o=>[esc(o.date),title,esc(p.store),fmt(o.price),fmt(o.reference)]);
  return [[title,esc(p.store),last?fmt(last.price):'Unverified','<span class="tag">'+(delta===null?'Awaiting comparison':delta===0?'Unchanged':(delta>0?'+':'−')+fmt(Math.abs(delta)))+'</span>']];
  });
  byId('rows').innerHTML=rows.length?'<table><thead><tr>'+headings.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>':'<p style="padding:10px 20px">No matching '+(logView?'observations':'products')+'.</p>';
+ if(matches.length>pageSize){
+   const pager=document.createElement('div');
+   const previous=document.createElement('button'),next=document.createElement('button');
+   previous.textContent='Previous';next.textContent='Next';
+   previous.disabled=page===0;next.disabled=(page+1)*pageSize>=matches.length;
+   const move=step=>{page+=step;render(false);byId('heading').scrollIntoView()};
+   previous.onclick=()=>move(-1);next.onclick=()=>move(1);
+   pager.append(previous,' Page '+(page+1)+' of '+Math.ceil(matches.length/pageSize)+' ',next);
+   byId('rows').append(pager);
+ }
  byId('heading').textContent=logView?'Price log':'Product watchlist';
 
 }

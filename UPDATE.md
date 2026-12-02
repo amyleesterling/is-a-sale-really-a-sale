@@ -2,3 +2,5 @@ Open the linked Price Ledger Site source. Run python3 refresh.py from its root w
 For Hanna items labeled 'advertised before size selection', compare the displayed price for that same style and color before choosing a size. Record the observation date and retailer URL.
 
 For forum-nominated stores, use the retailer listing for each price observation. Preserve the listed product, seller, finish, pack size and price scope. Shopper reports in dist/reports.js explain why a store was selected and are not dated price observations. For items added after November 29, compare against their own earliest verified observation.
+
+The December 2 expansion adds one in-stock variant per newly selected product from retailer catalogs requested in best-selling order. refresh.py batches these checks by retailer, checks the storefront currency, and matches the saved variant ID. Report successful observations and missing coverage separately. Include an item in a holiday comparison only when both dates have verified observations.

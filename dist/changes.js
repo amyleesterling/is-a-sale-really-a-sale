@@ -9,7 +9,7 @@ const rows = products.map(product => {
   }
   return {product,days};
 });
-const dates = [...new Set(rows.flatMap(row=>[...row.days.keys()].filter(d=>d>baseline)))].sort().reverse();
+const dates = [...new Set(rows.filter(row=>row.days.has(baseline)).flatMap(row=>[...row.days.keys()].filter(d=>d>baseline)))].sort().reverse();
 const retailers = [...new Set(products.map(p=>p.store))].sort();
 for (const name of retailers) el('retailer').add(new Option(name,name));
 for (const day of dates) el('day').add(new Option(labelDate(day),day));

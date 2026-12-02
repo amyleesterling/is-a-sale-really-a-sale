@@ -1,4 +1,6 @@
 """Append a verified US Shopify variant observation once per UTC day."""
+from collections import defaultdict
+from urllib.parse import urlsplit
 import concurrent.futures
 import datetime
 import json
@@ -52,8 +54,50 @@ def observe(item):
     except Exception as error:
         print(item["name"], type(error).__name__)
 
-with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-    list(pool.map(observe, products))
+def read_json(url):
+    request = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(request, timeout=25) as response:
+        return json.load(response)
+
+
+def refresh_catalog(group):
+    feed, items = group
+    origin = urlsplit(feed)
+    try:
+        if read_json(f"{origin.scheme}://{origin.netloc}/cart.js").get("currency") != "USD":
+            raise ValueError("USD storefront unavailable")
+        listed = read_json(feed)["products"]
+    except Exception as error:
+        print("Catalog check unavailable:", origin.netloc, len(items), type(error).__name__)
+        return
+    variants = {str(v["id"]): v for product in listed for v in product["variants"]}
+    for item in items:
+        variant = variants.get(item["variantId"])
+        if variant is None:
+            # A product can move off the bestseller page between checks.
+            observe(item)
+            continue
+        if not variant.get("available"):
+            continue
+        price = float(variant.get("price") or 0)
+        if price > 0:
+            reference = variant.get("compare_at_price")
+            item["history"].append(dict(date=now, price=price, reference=float(reference) if reference else None, source=feed))
+
+
+catalogs = defaultdict(list)
+individual = []
+for item in products:
+    if any(already_checked(entry) for entry in item.get("history", [])):
+        continue
+    if item.get("selection") == "Retailer catalog sorted by best selling":
+        catalogs[item["selectionSource"]].append(item)
+    else:
+        individual.append(item)
+
+with concurrent.futures.ThreadPoolExecutor(max_workers=18) as pool:
+    list(pool.map(refresh_catalog, catalogs.items()))
+    list(pool.map(observe, individual))
 temporary = path.with_suffix(".tmp")
-temporary.write_text(prefix + json.dumps(products, indent=2) + ";\n")
+temporary.write_text(prefix + json.dumps(products, separators=(",", ":"), ensure_ascii=False) + ";\n")
 temporary.replace(path)
