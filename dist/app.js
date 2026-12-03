@@ -5,6 +5,8 @@ byId('retailerCount').textContent = new Set(products.map(p => p.store)).size;
 let logView=false, trendView=location.hash==='#scatter';
 const history=p=>p.history??(typeof p.price==='number'?[{date:p.observed,price:p.price,reference:p.reference}]:[]);
 for(const name of [...new Set(products.map(p=>p.store))].sort())byId('stores').add(new Option(name));
+const selectedStore = new URLSearchParams(location.search).get('retailer');
+if ([...byId('stores').options].some(option=>option.value===selectedStore)) byId('stores').value=selectedStore;
 let page=0;
 function render(reset=true){
  if(reset)page=0;
