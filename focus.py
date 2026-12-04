@@ -8,6 +8,7 @@ import random
 import re
 import urllib.request
 from collections import Counter
+from urllib.parse import urlsplit
 
 DATA = pathlib.Path(__file__).parent / 'dist/data.js'
 PREFIX = 'const products = '
@@ -81,8 +82,56 @@ def collect(job):
         return url,[]
 
 
+def shopify_watch(item):
+    """Verify an exact saved Shopify variant tagged for daily follow-up."""
+    try:
+        base, variant_id = item['url'].split('?variant=', 1)
+        origin = urlsplit(base)
+        currency = json.loads(fetch(f'{origin.scheme}://{origin.netloc}/cart.js')).get('currency')
+        if currency != 'USD':
+            raise ValueError('USD storefront unavailable')
+        product = json.loads(fetch(base + '.js'))
+        variant = next(v for v in product['variants']
+                       if str(v['id']) == variant_id and v.get('available'))
+        price = variant.get('price')
+        if not isinstance(price, int) or price <= 0:
+            raise ValueError('Unexpected price')
+        reference = variant.get('compare_at_price')
+        return item, price / 100, reference / 100 if reference else None, base + '.js'
+    except (ValueError, OSError, KeyError, TypeError, StopIteration) as exc:
+        print('Daily', item['store'], item['name'], type(exc).__name__, flush=True)
+        return item, None, None, None
+
+
+def promote_daily_matches(items):
+    """Retain exact identifiers and the lead that qualified a variant for daily checks."""
+    promoted = 0
+    for item in items:
+        reasons = []
+        for previous, current in zip(item.get('history', []), item.get('history', [])[1:]):
+            old_price, price = previous.get('price'), current.get('price')
+            old_reference, reference = previous.get('reference'), current.get('reference')
+            if not all(isinstance(value, (int, float)) for value in (old_price, price)):
+                continue
+            if (isinstance(old_reference, (int, float)) and old_reference > 0
+                    and isinstance(reference, (int, float)) and reference > old_reference
+                    and price >= old_price):
+                reasons.append('advertised regular/list price rose while selling price stayed flat or rose')
+            elif isinstance(reference, (int, float)) and reference > price > old_price:
+                reasons.append('selling price rose while the exact variant remained advertised below its reference price')
+        identifier = item.get('variantId') or item.get('focusKey')
+        if not reasons or not identifier:
+            continue
+        if not item.get('dailyCheckReason'):
+            promoted += 1
+        item['dailyCheckIdentifier'] = str(identifier)
+        item['dailyCheckReason'] = reasons[-1]
+    return promoted
+
+
 def run(seed):
     items=json.loads(DATA.read_text().removeprefix(PREFIX).rstrip(';\n'))
+    promoted = promote_daily_matches(items)
     existing={}
     for row in items:
         if row['store'] in [*HOSTS,'Aerie']:
@@ -117,11 +166,22 @@ def run(seed):
                 row['history'].append(dict(date=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
                     price=price,reference=reference,source=url))
                 counts[key[0]]+=1
-    if counts:
+        daily = [row for row in items
+                 if row.get('dailyCheckReason') and '?variant=' in row.get('url', '')
+                 and not any(o['date'][:10] == today for o in row.get('history', []))]
+        for row, price, reference, source in pool.map(shopify_watch, daily):
+            if price is None:
+                continue
+            row['history'].append(dict(date=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
+                                       price=price, reference=reference, source=source))
+            counts[row['store']] += 1
+    # Today's new comparisons should join the daily panel immediately, not one run later.
+    promoted += promote_daily_matches(items)
+    if counts or promoted:
         temp=DATA.with_suffix('.focus.tmp')
         temp.write_text(PREFIX+json.dumps(items,separators=(',',':'),ensure_ascii=False)+';\n')
         temp.replace(DATA)
-    print('Observations:',dict(counts),flush=True)
+    print('Observations:',dict(counts),'New daily matches:',promoted,flush=True)
 
 
 if __name__=='__main__':
